@@ -1,6 +1,19 @@
 {
-  "Galaxy Note 8": {
+  "Galaxy A70": {
     "image": "original/Samsung/1.png",
+    "url": "https://lh3.googleusercontent.com/AeI33YcV9h_6TLKHjP9KB3VAAvo7ppZClowLJcDoOkLh8wDrqgILaxyOG53t-_42Q2H2BxKkXXw",
+    "family": [
+      "SM-A7050",
+      "SM-A705F",
+      "SM-A705FN",
+      "SM-A705GM",
+      "SM-A705MN",
+      "SM-A705W",
+      "SM-A705YN"
+    ]
+  },
+  "Galaxy Note 8": {
+    "image": "original/Samsung/2.png",
     "url": "https://lh3.googleusercontent.com/AIr41VULzFF0iruDUWNZ8xoDP9cAORKW25G8cNz48mbWU9UOXM0h9aaw_oOoCKoP3d6tnuxA_XDG",
     "family": [
       "SC-01K",
@@ -15,7 +28,7 @@
     ]
   },
   "Galaxy S10": {
-    "image": "original/Samsung/2.png",
+    "image": "original/Samsung/3.png",
     "url": "https://lh3.googleusercontent.com/_m0jRYxEEM5sBp4_oUl--gA3wuJRC8O0KE4--u2CuwRbfjvMuDEjoUVSAA9YlcvgwjXoMqghCt3JnA",
     "family": [
       "SC-03L",
@@ -30,7 +43,7 @@
     ]
   },
   "Galaxy S21": {
-    "image": "original/Samsung/3.png",
+    "image": "original/Samsung/4.png",
     "url": "https://lh3.googleusercontent.com/WRj6gDaZnQgOVVrKLg5GC95bhDAJi7Wp-19dOo87de09Gy09cBnd7eKpPQNmtTemBJ-VvmGONFGZ",
     "family": [
       "SC-51B",
@@ -47,7 +60,7 @@
     ]
   },
   "Galaxy S21 FE": {
-    "image": "original/Samsung/4.png",
+    "image": "original/Samsung/5.png",
     "url": "https://lh3.googleusercontent.com/vYYasbU9WmAPPtDKssTzEblS11tzG9ZOccNuzXTdlqLfL3Uncam2f0a8kyF2dEA0mHhSdxDl7jo",
     "family": [
       "SM-G9900",
@@ -59,7 +72,7 @@
     ]
   },
   "Galaxy S8": {
-    "image": "original/Samsung/5.png",
+    "image": "original/Samsung/6.png",
     "url": "https://lh3.googleusercontent.com/05r0yPMGNnmgxgOop_j5jn85arZO-Xgr0a7OrKLzv5XD7jarBHDAHmq_nEubDs0PEJH6beX4bBbl",
     "family": [
       "SC-02J",
