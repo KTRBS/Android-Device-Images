@@ -8,7 +8,7 @@ Android 端末の画像（Google の Find Hub「デバイスを探す」で使�
 画像は機種ごとに共通です。URL はアカウントや個体には紐づきません（同じ機種なら誰でも同じ URL になります）。カラーバリエーションでも画像は共通です。
 
 <details>
-<summary>対応機種 (27)</summary>
+<summary>対応機種 (30)</summary>
 
 BlackBerry:  
 KEYone  
@@ -47,6 +47,8 @@ BIG
 Hand  
 
 Sharp:  
+AQUOS R5G  
+AQUOS R7  
 AQUOS wish2  
 シンプルスマホ3  
 
@@ -62,6 +64,9 @@ Xperia:
 X Compact  
 XZ Premium  
 XZ1  
+
+ZTE:  
+Z-01K  
 
 </details>
 
@@ -79,7 +84,7 @@ original/
 `index.json`:
 
 ```json
-{ "version": 1, "makers": ["BlackBerry", "Fujitsu", "Google", "Honor", "Kyocera", "Nothing", "OPPO", "Rakuten", "Samsung", "Sharp", "Sony", "Vivo", "Xiaomi"] }
+{ "version": 1, "makers": ["BlackBerry", "Fujitsu", "Google", "Honor", "Kyocera", "Nothing", "OPPO", "Rakuten", "Samsung", "Sharp", "Sony", "Vivo", "Xiaomi", "ZTE"] }
 ```
 
 `<Maker>/config.json` — 1 機種 1 エントリ。`family` は同じ画像を使う型番の全列挙（キャリア版・グローバル版）、`aliases` は別名の表示名です:

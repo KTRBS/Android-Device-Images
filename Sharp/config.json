@@ -1,6 +1,24 @@
 {
-  "AQUOS wish2": {
+  "AQUOS R5G": {
     "image": "original/Sharp/1.png",
+    "url": "https://lh3.googleusercontent.com/dLHVMmp0kBrGoWnKKmoy4TBj0p59nkM2lMti5Abcr5c8bDLOM5qbgNpxPT8fon5s6N5FJ6mymWvH",
+    "family": [
+      "908SH",
+      "SH-51A",
+      "SHG01"
+    ]
+  },
+  "AQUOS R7": {
+    "image": "original/Sharp/2.png",
+    "url": "https://lh3.googleusercontent.com/nDdosGuvBg7ziP0fJMK0n56MzwBB3XSaYri7l9O2-6FfMZYeO4KRrk9lH3tYGQEEb7eBokveXH1C",
+    "family": [
+      "A202SH",
+      "SH-52C",
+      "SHG07"
+    ]
+  },
+  "AQUOS wish2": {
+    "image": "original/Sharp/3.png",
     "url": "https://lh3.googleusercontent.com/iBzJkVagEeNnjJEkTqzsGHJFHLR54IujCUEs8thUpcT9Ko0VldmdIj6TsCCeCk_VUrNM547vy1k",
     "family": [
       "A204SH",
@@ -8,7 +26,7 @@
     ]
   },
   "シンプルスマホ3": {
-    "image": "original/Sharp/2.png",
+    "image": "original/Sharp/4.png",
     "url": "https://lh3.googleusercontent.com/FYPoHA0p2BO8pljSth37VL9i58Lv3oDhKs9EQIj__F8P-XWYT4pTIURb8X2MwSQtDhNi7u2sYZ0mTw",
     "family": [
       "509SH"
