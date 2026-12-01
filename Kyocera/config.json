@@ -8,5 +8,12 @@
     "aliases": [
       "あんしんスマホ"
     ]
+  },
+  "かんたんスマホ": {
+    "image": "original/Kyocera/2.png",
+    "url": "https://lh3.googleusercontent.com/i5y76Uq9FBkzta6GsEGvBVCYyRzAyAklUYWDHOd0VOo1W1b990nZsbmM24tPnvFL9Xw2ePFf4dA",
+    "family": [
+      "705KC"
+    ]
   }
 }
