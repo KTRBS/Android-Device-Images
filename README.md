@@ -47,18 +47,15 @@ That's all you need — with that URL and the device's info, the image can be ad
 
 ## Adding a device
 
-### Option 1: Open an issue (easy)
+Anyone can add a device by opening an Issue. That is all you need to do — a maintainer adds the image file and the config entry for you.
 
-Use the "Add device image" issue template and paste in:
+1. Get the image URL, following "How to get an image URL" above.
+2. Open the issue form:
+   - [Add device image (English)](https://github.com/KTRBS/Android-Device-Images/issues/new?template=add-device-image.md)
+   - [端末画像の追加 (Japanese)](https://github.com/KTRBS/Android-Device-Images/issues/new?template=add-device-image-ja.md)
+3. Fill in the three things the form asks for and submit:
+   - **Image URL** — the `https://lh3.googleusercontent.com/...` link you copied
+   - **Device name** — e.g. Galaxy S10
+   - **Model numbers** — every variant you know, e.g. SCV41, SC-03L, SM-G973F
 
-- the image URL (from the steps above)
-- the device name (e.g. Galaxy S10)
-- the model numbers (e.g. SCV41, SC-03L, SM-G973F)
-
-A maintainer will download the image, save it under `original/`, and add the config entry.
-
-### Option 2: Send a pull request
-
-1. Download the image at the largest size (append `=s1600` to the URL; if the original is smaller, that smaller size is the limit) and save it as `original/<Maker>/<next number>.png`.
-2. Add an entry to `<Maker>/config.json`: the display name as the key, with `image` (the path from step 1), `url` (the source URL) and `family` (every model-number variant).
-3. For a new maker, also create its folder and `config.json`, and add the maker name to `makers` in `index.json`.
+Once the issue is in, you are done. The maintainer downloads the image at the largest size, saves it under `original/`, and adds the entry to the maker's `config.json`.

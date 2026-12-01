@@ -47,18 +47,15 @@ original/
 
 ## 端末の追加
 
-### 方法 1: Issue を立てる（簡単）
+端末の追加は Issue を立てるだけです。画像ファイルの保存や config への追加はメンテナが行います。
 
-「端末画像の追加」Issue テンプレートに、次を貼ってください。
+1. 上の「画像 URL の取り方」の手順で、画像 URL をコピーします。
+2. Issue のフォームを開きます:
+   - [端末画像の追加 (Japanese)](https://github.com/KTRBS/Android-Device-Images/issues/new?template=add-device-image-ja.md)
+   - [Add device image (English)](https://github.com/KTRBS/Android-Device-Images/issues/new?template=add-device-image.md)
+3. フォームの 3 項目を埋めて送信します:
+   - **画像 URL** — コピーした `https://lh3.googleusercontent.com/...` のリンク
+   - **機種名** — 例: Galaxy S10
+   - **型番** — 分かるバリエーション全部。例: SCV41、SC-03L、SM-G973F
 
-- 画像 URL（上の手順でコピーしたもの）
-- 機種名（例: Galaxy S10）
-- 型番（例: SCV41、SC-03L、SM-G973F）
-
-メンテナが画像をダウンロードして `original/` に保存し、config に追加します。
-
-### 方法 2: Pull Request を送る
-
-1. 画像を最大サイズでダウンロードし（URL の末尾に `=s1600` を付けます。原画が小さい場合はそのサイズが上限です）、`original/<Maker>/<次の番号>.png` に保存します。
-2. `<Maker>/config.json` にエントリを追加します。キーは表示名、`image`（手順 1 のパス）、`url`（出典 URL）、`family`（型番の全バリエーション）を書きます。
-3. 新しいメーカーの場合はフォルダと `config.json` を作り、`index.json` の `makers` にメーカー名を追加します。
+Issue を送れば完了です。メンテナが画像を最大サイズでダウンロードして `original/` に保存し、そのメーカーの `config.json` に追加します。
