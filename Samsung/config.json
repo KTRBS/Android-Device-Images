@@ -42,8 +42,27 @@
       "SM-G973W"
     ]
   },
-  "Galaxy S20 FE": {
+  "Galaxy S10+": {
     "image": "original/Samsung/4.png",
+    "url": "https://lh3.googleusercontent.com/1x1oedkl5-XhHvTGYz3wsRjmeZ4wxrm_Tl9Vwe4k0xaBjHm2oLOP9KcqchSU_nL9QPnDLvLhzQhlaQ",
+    "family": [
+      "SC-04L",
+      "SC-05L",
+      "SCV42",
+      "SM-G9750",
+      "SM-G9758",
+      "SM-G975F",
+      "SM-G975N",
+      "SM-G975U",
+      "SM-G975U1",
+      "SM-G975W"
+    ],
+    "aliases": [
+      "Galaxy S10+ Olympic Games Edition"
+    ]
+  },
+  "Galaxy S20 FE": {
+    "image": "original/Samsung/5.png",
     "url": "https://lh3.googleusercontent.com/OzPLHEKkzWN3GaTVIptFt21Y3H4lltuW9BVu0yz5vVCl8wGLRj2ecPOUw6yYGu9Q3ki6cAlZ-QN1EQ",
     "family": [
       "SM-G780F",
@@ -58,7 +77,7 @@
     ]
   },
   "Galaxy S21": {
-    "image": "original/Samsung/5.png",
+    "image": "original/Samsung/6.png",
     "url": "https://lh3.googleusercontent.com/WRj6gDaZnQgOVVrKLg5GC95bhDAJi7Wp-19dOo87de09Gy09cBnd7eKpPQNmtTemBJ-VvmGONFGZ",
     "family": [
       "SC-51B",
@@ -75,7 +94,7 @@
     ]
   },
   "Galaxy S21 FE": {
-    "image": "original/Samsung/6.png",
+    "image": "original/Samsung/7.png",
     "url": "https://lh3.googleusercontent.com/vYYasbU9WmAPPtDKssTzEblS11tzG9ZOccNuzXTdlqLfL3Uncam2f0a8kyF2dEA0mHhSdxDl7jo",
     "family": [
       "SM-G9900",
@@ -87,7 +106,7 @@
     ]
   },
   "Galaxy S8": {
-    "image": "original/Samsung/7.png",
+    "image": "original/Samsung/8.png",
     "url": "https://lh3.googleusercontent.com/05r0yPMGNnmgxgOop_j5jn85arZO-Xgr0a7OrKLzv5XD7jarBHDAHmq_nEubDs0PEJH6beX4bBbl",
     "family": [
       "SC-02J",
