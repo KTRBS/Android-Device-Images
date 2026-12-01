@@ -1,0 +1,16 @@
+{
+  "Rakuten BIG": {
+    "image": "original/Rakuten/1.png",
+    "url": "https://lh3.googleusercontent.com/d13P6wVVT4mzORIom-cFK7kCrjH9y6sR4EERallqbcYo88ECBUKjzZ_zYff_Xfb7vHiG2EZ1Z3c",
+    "family": [
+      "ZR01"
+    ]
+  },
+  "Rakuten Hand": {
+    "image": "original/Rakuten/2.png",
+    "url": "https://lh3.googleusercontent.com/eM5SWs_vbmRDPeNG9g0MlNCcmAurLE8FNCQHXlYZsFqoLjfMR2L1kMK19-RpCf8Bg9wQWcNIm-yn",
+    "family": [
+      "P710"
+    ]
+  }
+}
