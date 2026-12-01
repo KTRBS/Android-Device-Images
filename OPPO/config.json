@@ -1,6 +1,13 @@
 {
-  "OPPO Reno3 Pro": {
+  "OPPO Reno 10x Zoom": {
     "image": "original/OPPO/1.png",
+    "url": "https://lh3.googleusercontent.com/God3GkBJ5vFbKoI7GzlzEVNc-xTUU8m8HGrA_P2C7xdC-XZqUufz0AB60Saz5ZqTdUrT9uxhzfw4KA",
+    "family": [
+      "CPH1919"
+    ]
+  },
+  "OPPO Reno3 Pro": {
+    "image": "original/OPPO/2.png",
     "url": "https://lh3.googleusercontent.com/rJc7A_S-LaYI9LW4kTx7A0eWM-kBppqG5HSOSyGyiv7PmInFU2ZKSk1FRhE87Osqw6g1mfcYl1eC",
     "family": [
       "A001OP",
