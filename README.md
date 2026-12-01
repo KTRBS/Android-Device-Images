@@ -2,8 +2,10 @@ English | [日本語](README.ja.md)
 
 # Android Device Images
 
-A shared collection of Android device images used by DroidTool (an Android device collection app).
-The image files and the index live in this repository so anyone can help grow the collection.
+A shared collection of Android device images — the official renders used by Google's Find Hub ("Find My Device").
+Anyone can add devices.
+
+The images are shared by model: the URL is not tied to any account or individual device (the same model yields the same URL for everyone), and colour variants share one image.
 
 ## Layout
 
@@ -34,29 +36,29 @@ original/
 }
 ```
 
-The images are the official renders used by Google's Find Hub ("Find My Device"). Each URL is shared by model — it is not tied to any account or individual device (the same model yields the same URL for everyone), and colour variants share one image.
+## How to get an image URL
+
+1. Open https://myaccount.google.com/find-your-phone and sign in with the Google account the device is registered to.
+2. **Long-press the device's icon** (on a computer, right-click it).
+3. Choose **"Open image in new tab"**.
+4. Copy the URL from the new tab's address bar. It starts with `https://lh3.googleusercontent.com/`.
+
+That's all you need — with that URL and the device's info, the image can be added here.
 
 ## Adding a device
 
-Anyone can contribute.
-
 ### Option 1: Open an issue (easy)
 
-Use the "Add device image" issue template and write the device name, model numbers and image URL. A maintainer will add the image file and the config entry.
+Use the "Add device image" issue template and paste in:
+
+- the image URL (from the steps above)
+- the device name (e.g. Galaxy S10)
+- the model numbers (e.g. SCV41, SC-03L, SM-G973F)
+
+A maintainer will download the image, save it under `original/`, and add the config entry.
 
 ### Option 2: Send a pull request
 
-1. Save the image as `original/<Maker>/<next number>.png`, at the largest size you can get.
+1. Download the image at the largest size (append `=s1600` to the URL; if the original is smaller, that smaller size is the limit) and save it as `original/<Maker>/<next number>.png`.
 2. Add an entry to `<Maker>/config.json`: the display name as the key, with `image` (the path from step 1), `url` (the source URL) and `family` (every model-number variant).
 3. For a new maker, also create its folder and `config.json`, and add the maker name to `makers` in `index.json`.
-
-## Getting an image URL
-
-- Look up the image URL of a device registered in Find Hub.
-- Or dump your device list with [GoogleFindMyTools](https://github.com/leonboe1/GoogleFindMyTools) — each device has an `imageUrl` field.
-
-To download the largest size, append `=s1600` to the URL (if the original is smaller, that smaller size is the limit).
-
-## How the app uses this
-
-DroidTool fetches `index.json` on startup (and from a "Refresh image table" button in Settings), then each maker's `config.json`, and builds its lookup table: the display name, every `family` model number and every alias all resolve to that entry's image, which is downloaded from this repository. New devices appear without an app update.
