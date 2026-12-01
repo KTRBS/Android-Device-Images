@@ -5,6 +5,8 @@
 Android 端末の画像（Google の Find Hub「デバイスを探す」で使われている公式レンダー）の共有コレクションです。
 誰でも端末を追加できます。
 
+**[対応機種を画像つきで一覧する](https://ktrbs.github.io/Android-Device-Images/supported.html)**
+
 画像は機種ごとに共通です。URL はアカウントや個体には紐づきません（同じ機種なら誰でも同じ URL になります）。カラーバリエーションでも画像は共通です。
 
 <details>
