@@ -5,5 +5,19 @@
     "family": [
       "F-03H"
     ]
+  },
+  "らくらくスマートフォン F-42A": {
+    "image": "original/Fujitsu/2.png",
+    "url": "https://lh3.googleusercontent.com/Oc58oAE3sCb2sHIVjkhBKbNEXqhGTNNbeZ-qspwhf4_VZa30fbUpl7PihoT71LXYSS_1-9sYzHI7",
+    "family": [
+      "F-42A"
+    ]
+  },
+  "らくらくスマートフォン me F-03K": {
+    "image": "original/Fujitsu/3.png",
+    "url": "https://lh3.googleusercontent.com/FIH6QYVYThJ4m1gsZcLukYNtGxS8FdwFQbbQDW9N0RZnowqIgKgaO01-KFWm1yF7qGf1iO0cAbOg",
+    "family": [
+      "F-03K"
+    ]
   }
 }

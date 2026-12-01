@@ -25,22 +25,31 @@
       "SH-51C"
     ]
   },
-  "シンプルスマホ3": {
+  "AQUOS wish3": {
     "image": "original/Sharp/4.png",
+    "url": "https://lh3.googleusercontent.com/5meVjzqZqZwPodP7PhzGTEoqXSad-4wF_hXDWeV9LBNqQHr10J2ZqYukylPrrWkzeYgUFKs8pLN6",
+    "family": [
+      "A302SH",
+      "SH-53D",
+      "SH-M25"
+    ]
+  },
+  "シンプルスマホ3": {
+    "image": "original/Sharp/5.png",
     "url": "https://lh3.googleusercontent.com/FYPoHA0p2BO8pljSth37VL9i58Lv3oDhKs9EQIj__F8P-XWYT4pTIURb8X2MwSQtDhNi7u2sYZ0mTw",
     "family": [
       "509SH"
     ]
   },
   "シンプルスマホ4": {
-    "image": "original/Sharp/5.png",
+    "image": "original/Sharp/6.png",
     "url": "https://lh3.googleusercontent.com/eA41equqfUBFTjMARMncE_mihS2Bzlbz3uYEQ08572rSLRF3Gz63zNd95RiOG-Nm-C4Ux3pMPvqCug",
     "family": [
       "907SH"
     ]
   },
   "シンプルスマホ5": {
-    "image": "original/Sharp/6.png",
+    "image": "original/Sharp/7.png",
     "url": "https://lh3.googleusercontent.com/JjALJhumHtA9r6iDFPVUoZxgu07Kw2PTQXh-iEGTSKzXM8YIC6irEX-Q8qHWXFXPKXGhm8mbESo3Hw",
     "family": [
       "A001SH"

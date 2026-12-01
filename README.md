@@ -8,13 +8,15 @@ Anyone can add devices.
 The images are shared by model: the URL is not tied to any account or individual device (the same model yields the same URL for everyone), and colour variants share one image.
 
 <details>
-<summary>Covered devices (38)</summary>
+<summary>Covered devices (42)</summary>
 
 BlackBerry:  
 KEYone  
 
 Fujitsu:  
 arrows Fit F-03H  
+らくらくスマートフォン F-42A  
+らくらくスマートフォン me F-03K  
 
 Galaxy:  
 A70  
@@ -57,6 +59,7 @@ Sharp:
 AQUOS R5G  
 AQUOS R7  
 AQUOS wish2  
+AQUOS wish3  
 シンプルスマホ3  
 シンプルスマホ4  
 シンプルスマホ5  
@@ -71,6 +74,7 @@ Redmi Pad Pro
 Pad 5  
 
 Xperia:  
+Ace II  
 X Compact  
 XZ Premium  
 XZ1  
