@@ -34,22 +34,31 @@
       "SH-M25"
     ]
   },
-  "シンプルスマホ3": {
+  "AQUOS zero2": {
     "image": "original/Sharp/5.png",
+    "url": "https://lh3.googleusercontent.com/CAuEdY60hbb-RTn2yzTYHyOoZ5qged1ykAr3HsfhLQlO_BXcdlnTUsk-HFJHqIL9J6LnvRrm-39K",
+    "family": [
+      "906SH",
+      "SH-M13",
+      "SHV47"
+    ]
+  },
+  "シンプルスマホ3": {
+    "image": "original/Sharp/6.png",
     "url": "https://lh3.googleusercontent.com/FYPoHA0p2BO8pljSth37VL9i58Lv3oDhKs9EQIj__F8P-XWYT4pTIURb8X2MwSQtDhNi7u2sYZ0mTw",
     "family": [
       "509SH"
     ]
   },
   "シンプルスマホ4": {
-    "image": "original/Sharp/6.png",
+    "image": "original/Sharp/7.png",
     "url": "https://lh3.googleusercontent.com/eA41equqfUBFTjMARMncE_mihS2Bzlbz3uYEQ08572rSLRF3Gz63zNd95RiOG-Nm-C4Ux3pMPvqCug",
     "family": [
       "907SH"
     ]
   },
   "シンプルスマホ5": {
-    "image": "original/Sharp/7.png",
+    "image": "original/Sharp/8.png",
     "url": "https://lh3.googleusercontent.com/JjALJhumHtA9r6iDFPVUoZxgu07Kw2PTQXh-iEGTSKzXM8YIC6irEX-Q8qHWXFXPKXGhm8mbESo3Hw",
     "family": [
       "A001SH"

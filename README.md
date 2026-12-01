@@ -8,7 +8,7 @@ Anyone can add devices.
 The images are shared by model: the URL is not tied to any account or individual device (the same model yields the same URL for everyone), and colour variants share one image.
 
 <details>
-<summary>Covered devices (42)</summary>
+<summary>Covered devices (44)</summary>
 
 BlackBerry:  
 KEYone  
@@ -48,6 +48,7 @@ Nothing:
 Phone (2a)  
 
 OPPO:  
+Find X  
 Reno 10x Zoom  
 Reno3 Pro  
 
@@ -60,6 +61,7 @@ AQUOS R5G
 AQUOS R7  
 AQUOS wish2  
 AQUOS wish3  
+AQUOS zero2  
 シンプルスマホ3  
 シンプルスマホ4  
 シンプルスマホ5  
