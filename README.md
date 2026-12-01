@@ -8,7 +8,7 @@ Anyone can add devices.
 The images are shared by model: the URL is not tied to any account or individual device (the same model yields the same URL for everyone), and colour variants share one image.
 
 <details>
-<summary>Covered devices (33)</summary>
+<summary>Covered devices (34)</summary>
 
 BlackBerry:  
 KEYone  
@@ -36,6 +36,9 @@ Honor:
 
 Kyocera:  
 あんしんスマホ  
+
+LG:  
+G8X ThinQ  
 
 Nothing:  
 Phone (2a)  
@@ -87,7 +90,7 @@ original/
 `index.json`:
 
 ```json
-{ "version": 1, "makers": ["BlackBerry", "Fujitsu", "Google", "Honor", "Kyocera", "Nothing", "OPPO", "Rakuten", "Samsung", "Sharp", "Sony", "Vivo", "Xiaomi", "ZTE"] }
+{ "version": 1, "makers": ["BlackBerry", "Fujitsu", "Google", "Honor", "Kyocera", "LG", "Nothing", "OPPO", "Rakuten", "Samsung", "Sharp", "Sony", "Vivo", "Xiaomi", "ZTE"] }
 ```
 
 `<Maker>/config.json` — one entry per model. `family` lists every model number that shares the same image (carrier and global variants); `aliases` holds alternate display names:
