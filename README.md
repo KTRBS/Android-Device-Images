@@ -8,7 +8,7 @@ Anyone can add devices.
 The images are shared by model: the URL is not tied to any account or individual device (the same model yields the same URL for everyone), and colour variants share one image.
 
 <details>
-<summary>Covered devices (32)</summary>
+<summary>Covered devices (33)</summary>
 
 BlackBerry:  
 KEYone  
@@ -58,6 +58,7 @@ Vivo:
 X300 Pro  
 
 Xiaomi:  
+Mi MIX 2S  
 Redmi Note 14 5G  
 Redmi Pad Pro  
 Pad 5  

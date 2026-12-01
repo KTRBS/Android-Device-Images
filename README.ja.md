@@ -8,7 +8,7 @@ Android 端末の画像（Google の Find Hub「デバイスを探す」で使�
 画像は機種ごとに共通です。URL はアカウントや個体には紐づきません（同じ機種なら誰でも同じ URL になります）。カラーバリエーションでも画像は共通です。
 
 <details>
-<summary>対応機種 (32)</summary>
+<summary>対応機種 (33)</summary>
 
 BlackBerry:  
 KEYone  
@@ -58,6 +58,7 @@ Vivo:
 X300 Pro  
 
 Xiaomi:  
+Mi MIX 2S  
 Redmi Note 14 5G  
 Redmi Pad Pro  
 Pad 5  
