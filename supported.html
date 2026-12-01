@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Supported devices — Android Device Images</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 24px 16px 48px;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: #f6f7f9; color: #1c1f26;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { background: #121419; color: #e8eaee; }
+  }
+  header, main { max-width: 1200px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  #summary { margin: 0 0 8px; color: #6b7280; font-size: 14px; }
+  h2 {
+    font-size: 17px; margin: 32px 0 12px; padding-bottom: 6px;
+    border-bottom: 2px solid #d4d8de;
+  }
+  @media (prefers-color-scheme: dark) { h2 { border-color: #2c313a; } }
+  h2 .count { color: #6b7280; font-weight: normal; font-size: 14px; }
+  .grid {
+    display: grid; gap: 12px;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  }
+  .card {
+    background: #fff; border: 1px solid #e1e4e9; border-radius: 10px;
+    padding: 10px; display: flex; flex-direction: column; gap: 6px;
+  }
+  @media (prefers-color-scheme: dark) {
+    .card { background: #1c1f26; border-color: #2c313a; }
+  }
+  .imgbox {
+    height: 180px; border-radius: 6px;
+    display: flex; align-items: center; justify-content: center;
+    background: repeating-conic-gradient(#e8eaed 0% 25%, #f4f5f7 0% 50%) 0 0 / 16px 16px;
+  }
+  @media (prefers-color-scheme: dark) {
+    .imgbox { background: repeating-conic-gradient(#262a32 0% 25%, #1a1d23 0% 50%) 0 0 / 16px 16px; }
+  }
+  .imgbox img { max-width: 100%; max-height: 100%; object-fit: contain; }
+  .name { font-weight: 600; font-size: 14px; line-height: 1.3; }
+  .family { font-family: ui-monospace, monospace; font-size: 11px; color: #6b7280; line-height: 1.5; word-break: break-all; }
+  .aliases { font-size: 11px; color: #6b7280; }
+  .file { font-family: ui-monospace, monospace; font-size: 10px; color: #9aa1ab; word-break: break-all; }
+  #error { color: #c0392b; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Supported devices</h1>
+  <p id="summary">Loading…</p>
+</header>
+<main id="app"></main>
+<p id="error"></p>
+<script>
+(async () => {
+  const app = document.getElementById('app');
+  const summary = document.getElementById('summary');
+  try {
+    const index = await (await fetch('index.json')).json();
+    let total = 0;
+    for (const maker of index.makers) {
+      const cfg = await (await fetch(encodeURIComponent(maker) + '/config.json')).json();
+      const names = Object.keys(cfg);
+      total += names.length;
+      const section = document.createElement('section');
+      const h = document.createElement('h2');
+      h.textContent = maker + ' ';
+      const c = document.createElement('span');
+      c.className = 'count';
+      c.textContent = '(' + names.length + ')';
+      h.appendChild(c);
+      section.appendChild(h);
+      const grid = document.createElement('div');
+      grid.className = 'grid';
+      for (const name of names) {
+        const e = cfg[name];
+        const card = document.createElement('div');
+        card.className = 'card';
+        const box = document.createElement('div');
+        box.className = 'imgbox';
+        const img = document.createElement('img');
+        img.src = e.image;
+        img.alt = name;
+        img.loading = 'lazy';
+        box.appendChild(img);
+        card.appendChild(box);
+        const nm = document.createElement('div');
+        nm.className = 'name';
+        nm.textContent = name;
+        card.appendChild(nm);
+        if (e.family && e.family.length) {
+          const fam = document.createElement('div');
+          fam.className = 'family';
+          fam.textContent = e.family.join(' · ');
+          card.appendChild(fam);
+        }
+        if (e.aliases && e.aliases.length) {
+          const al = document.createElement('div');
+          al.className = 'aliases';
+          al.textContent = 'also: ' + e.aliases.join(' · ');
+          card.appendChild(al);
+        }
+        const fl = document.createElement('div');
+        fl.className = 'file';
+        fl.textContent = e.image;
+        card.appendChild(fl);
+        grid.appendChild(card);
+      }
+      section.appendChild(grid);
+      app.appendChild(section);
+    }
+    summary.textContent = total + ' devices · ' + index.makers.length + ' makers';
+  } catch (err) {
+    document.getElementById('error').textContent =
+      'Could not load the device data (' + err.message + ').\n' +
+      'This page reads index.json and each maker\'s config.json, so it needs to be ' +
+      'served over HTTP(S) — e.g. via GitHub Pages — rather than opened as a local file.';
+    summary.textContent = '';
+  }
+})();
+</script>
+</body>
+</html>
