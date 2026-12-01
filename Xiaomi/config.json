@@ -6,5 +6,16 @@
       "2405CRPFDC",
       "2405CRPFDL"
     ]
+  },
+  "Xiaomi Pad 5": {
+    "image": "original/Xiaomi/2.png",
+    "url": "https://lh3.googleusercontent.com/Jkv9HwVUV5QqIxwoBdW14NOaqsJ7tFdttXAKV9382lkl-hIs-_EjddGvwMBQ-5avdBEAgcJxJyl7RQ",
+    "family": [
+      "21051182C",
+      "21051182G"
+    ],
+    "aliases": [
+      "Mi Pad 5"
+    ]
   }
 }
