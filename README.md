@@ -94,7 +94,7 @@ index.json                 ← list of makers
   config.json              ← that maker's models: name → image, source URL, family
 original/
   <Maker>/
-    1.png, 2.png, ...      ← the images themselves (largest size available), numbered per maker
+    findx.png, kantan.png, ...  ← the images themselves (largest size available), named after the device
 ```
 
 `index.json`:
@@ -108,7 +108,7 @@ original/
 ```json
 {
   "Galaxy S10": {
-    "image": "original/Samsung/2.png",
+    "image": "original/Samsung/s10.png",
     "url": "https://lh3.googleusercontent.com/...",
     "family": ["SCV41", "SC-03L", "SM-G973F"]
   }

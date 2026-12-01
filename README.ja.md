@@ -94,7 +94,7 @@ index.json                 ← メーカーの一覧
   config.json              ← そのメーカーの機種: 名前 → 画像・出典 URL・ファミリー
 original/
   <Maker>/
-    1.png, 2.png, ...      ← 画像本体（入手できる最大サイズ）。メーカーごとに連番
+    findx.png, kantan.png, ...  ← 画像本体（入手できる最大サイズ）。機種名のファイル名
 ```
 
 `index.json`:
@@ -108,7 +108,7 @@ original/
 ```json
 {
   "Galaxy S10": {
-    "image": "original/Samsung/2.png",
+    "image": "original/Samsung/s10.png",
     "url": "https://lh3.googleusercontent.com/...",
     "family": ["SCV41", "SC-03L", "SM-G973F"]
   }

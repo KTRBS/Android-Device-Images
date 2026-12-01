@@ -1,6 +1,6 @@
 {
   "AQUOS R5G": {
-    "image": "original/Sharp/1.png",
+    "image": "original/Sharp/r5g.png",
     "url": "https://lh3.googleusercontent.com/dLHVMmp0kBrGoWnKKmoy4TBj0p59nkM2lMti5Abcr5c8bDLOM5qbgNpxPT8fon5s6N5FJ6mymWvH",
     "family": [
       "908SH",
@@ -9,7 +9,7 @@
     ]
   },
   "AQUOS R7": {
-    "image": "original/Sharp/2.png",
+    "image": "original/Sharp/r7.png",
     "url": "https://lh3.googleusercontent.com/nDdosGuvBg7ziP0fJMK0n56MzwBB3XSaYri7l9O2-6FfMZYeO4KRrk9lH3tYGQEEb7eBokveXH1C",
     "family": [
       "A202SH",
@@ -18,7 +18,7 @@
     ]
   },
   "AQUOS wish2": {
-    "image": "original/Sharp/3.png",
+    "image": "original/Sharp/wish2.png",
     "url": "https://lh3.googleusercontent.com/iBzJkVagEeNnjJEkTqzsGHJFHLR54IujCUEs8thUpcT9Ko0VldmdIj6TsCCeCk_VUrNM547vy1k",
     "family": [
       "A204SH",
@@ -26,7 +26,7 @@
     ]
   },
   "AQUOS wish3": {
-    "image": "original/Sharp/4.png",
+    "image": "original/Sharp/wish3.png",
     "url": "https://lh3.googleusercontent.com/5meVjzqZqZwPodP7PhzGTEoqXSad-4wF_hXDWeV9LBNqQHr10J2ZqYukylPrrWkzeYgUFKs8pLN6",
     "family": [
       "A302SH",
@@ -35,7 +35,7 @@
     ]
   },
   "AQUOS zero2": {
-    "image": "original/Sharp/5.png",
+    "image": "original/Sharp/zero2.png",
     "url": "https://lh3.googleusercontent.com/CAuEdY60hbb-RTn2yzTYHyOoZ5qged1ykAr3HsfhLQlO_BXcdlnTUsk-HFJHqIL9J6LnvRrm-39K",
     "family": [
       "906SH",
@@ -44,21 +44,21 @@
     ]
   },
   "シンプルスマホ3": {
-    "image": "original/Sharp/6.png",
+    "image": "original/Sharp/simple3.png",
     "url": "https://lh3.googleusercontent.com/FYPoHA0p2BO8pljSth37VL9i58Lv3oDhKs9EQIj__F8P-XWYT4pTIURb8X2MwSQtDhNi7u2sYZ0mTw",
     "family": [
       "509SH"
     ]
   },
   "シンプルスマホ4": {
-    "image": "original/Sharp/7.png",
+    "image": "original/Sharp/simple4.png",
     "url": "https://lh3.googleusercontent.com/eA41equqfUBFTjMARMncE_mihS2Bzlbz3uYEQ08572rSLRF3Gz63zNd95RiOG-Nm-C4Ux3pMPvqCug",
     "family": [
       "907SH"
     ]
   },
   "シンプルスマホ5": {
-    "image": "original/Sharp/8.png",
+    "image": "original/Sharp/simple5.png",
     "url": "https://lh3.googleusercontent.com/JjALJhumHtA9r6iDFPVUoZxgu07Kw2PTQXh-iEGTSKzXM8YIC6irEX-Q8qHWXFXPKXGhm8mbESo3Hw",
     "family": [
       "A001SH"

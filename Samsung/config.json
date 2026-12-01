@@ -1,6 +1,6 @@
 {
   "Galaxy A70": {
-    "image": "original/Samsung/1.png",
+    "image": "original/Samsung/a70.png",
     "url": "https://lh3.googleusercontent.com/AeI33YcV9h_6TLKHjP9KB3VAAvo7ppZClowLJcDoOkLh8wDrqgILaxyOG53t-_42Q2H2BxKkXXw",
     "family": [
       "SM-A7050",
@@ -13,7 +13,7 @@
     ]
   },
   "Galaxy Note 8": {
-    "image": "original/Samsung/2.png",
+    "image": "original/Samsung/note8.png",
     "url": "https://lh3.googleusercontent.com/AIr41VULzFF0iruDUWNZ8xoDP9cAORKW25G8cNz48mbWU9UOXM0h9aaw_oOoCKoP3d6tnuxA_XDG",
     "family": [
       "SC-01K",
@@ -28,7 +28,7 @@
     ]
   },
   "Galaxy S10": {
-    "image": "original/Samsung/3.png",
+    "image": "original/Samsung/s10.png",
     "url": "https://lh3.googleusercontent.com/_m0jRYxEEM5sBp4_oUl--gA3wuJRC8O0KE4--u2CuwRbfjvMuDEjoUVSAA9YlcvgwjXoMqghCt3JnA",
     "family": [
       "SC-03L",
@@ -43,7 +43,7 @@
     ]
   },
   "Galaxy S10+": {
-    "image": "original/Samsung/4.png",
+    "image": "original/Samsung/s10plus.png",
     "url": "https://lh3.googleusercontent.com/1x1oedkl5-XhHvTGYz3wsRjmeZ4wxrm_Tl9Vwe4k0xaBjHm2oLOP9KcqchSU_nL9QPnDLvLhzQhlaQ",
     "family": [
       "SC-04L",
@@ -58,14 +58,14 @@
     ]
   },
   "Galaxy S10+ Olympic Games Edition": {
-    "image": "original/Samsung/5.png",
+    "image": "original/Samsung/s10plus-olympic.png",
     "url": "https://lh3.googleusercontent.com/1x1oedkl5-XhHvTGYz3wsRjmeZ4wxrm_Tl9Vwe4k0xaBjHm2oLOP9KcqchSU_nL9QPnDLvLhzQhlaQ",
     "family": [
       "SC-05L"
     ]
   },
   "Galaxy S20 FE": {
-    "image": "original/Samsung/6.png",
+    "image": "original/Samsung/s20fe.png",
     "url": "https://lh3.googleusercontent.com/OzPLHEKkzWN3GaTVIptFt21Y3H4lltuW9BVu0yz5vVCl8wGLRj2ecPOUw6yYGu9Q3ki6cAlZ-QN1EQ",
     "family": [
       "SM-G780F",
@@ -80,7 +80,7 @@
     ]
   },
   "Galaxy S21": {
-    "image": "original/Samsung/7.png",
+    "image": "original/Samsung/s21.png",
     "url": "https://lh3.googleusercontent.com/WRj6gDaZnQgOVVrKLg5GC95bhDAJi7Wp-19dOo87de09Gy09cBnd7eKpPQNmtTemBJ-VvmGONFGZ",
     "family": [
       "SC-51B",
@@ -97,7 +97,7 @@
     ]
   },
   "Galaxy S21 FE": {
-    "image": "original/Samsung/8.png",
+    "image": "original/Samsung/s21fe.png",
     "url": "https://lh3.googleusercontent.com/vYYasbU9WmAPPtDKssTzEblS11tzG9ZOccNuzXTdlqLfL3Uncam2f0a8kyF2dEA0mHhSdxDl7jo",
     "family": [
       "SM-G9900",
@@ -109,7 +109,7 @@
     ]
   },
   "Galaxy S8": {
-    "image": "original/Samsung/9.png",
+    "image": "original/Samsung/s8.png",
     "url": "https://lh3.googleusercontent.com/05r0yPMGNnmgxgOop_j5jn85arZO-Xgr0a7OrKLzv5XD7jarBHDAHmq_nEubDs0PEJH6beX4bBbl",
     "family": [
       "SC-02J",

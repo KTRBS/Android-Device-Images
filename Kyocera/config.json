@@ -1,13 +1,13 @@
 {
   "Android One S2": {
-    "image": "original/Kyocera/1.png",
+    "image": "original/Kyocera/s2.png",
     "url": "https://lh3.googleusercontent.com/ZVK3yUH1qqJeFAgI7XKVBYVNckr23RXb4_K5z3BynTNgiQtiaAEuLetdzOq0weu6bHlM-NoWhNEP",
     "family": [
       "S2"
     ]
   },
   "Kyocera あんしんスマホ": {
-    "image": "original/Kyocera/2.png",
+    "image": "original/Kyocera/anshin.png",
     "url": "https://lh3.googleusercontent.com/tyKCASHkDQfxsw6LjI4pcWR7kHKTV-0kcbT5wtETKQ_xsQjZvQDILSXksNtkX5TXSni9MQQbe0OZ",
     "family": [
       "KY-51B"
@@ -17,7 +17,7 @@
     ]
   },
   "かんたんスマホ": {
-    "image": "original/Kyocera/3.png",
+    "image": "original/Kyocera/kantan.png",
     "url": "https://lh3.googleusercontent.com/i5y76Uq9FBkzta6GsEGvBVCYyRzAyAklUYWDHOd0VOo1W1b990nZsbmM24tPnvFL9Xw2ePFf4dA",
     "family": [
       "705KC"
