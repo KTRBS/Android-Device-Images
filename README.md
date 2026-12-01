@@ -7,6 +7,53 @@ Anyone can add devices.
 
 The images are shared by model: the URL is not tied to any account or individual device (the same model yields the same URL for everyone), and colour variants share one image.
 
+<details>
+<summary>Covered devices (20)</summary>
+
+BlackBerry:  
+KEYone  
+
+Fujitsu:  
+arrows Fit F-03H  
+
+Galaxy:  
+Note 8  
+S8  
+S10  
+S21  
+S21 FE  
+
+Google:  
+Pixel 6 Pro  
+
+Honor:  
+10  
+90  
+
+Kyocera:  
+あんしんスマホ  
+
+Nothing:  
+Phone (2a)  
+
+OPPO:  
+Reno3 Pro  
+
+Rakuten:  
+BIG  
+Hand  
+
+Sharp:  
+AQUOS wish2  
+シンプルスマホ3  
+
+Xperia:  
+X Compact  
+XZ Premium  
+XZ1  
+
+</details>
+
 ## Layout
 
 ```
@@ -21,7 +68,7 @@ original/
 `index.json`:
 
 ```json
-{ "version": 1, "makers": ["Fujitsu", "Nothing", "Samsung", "Sharp", "Sony"] }
+{ "version": 1, "makers": ["BlackBerry", "Fujitsu", "Google", "Honor", "Kyocera", "Nothing", "OPPO", "Rakuten", "Samsung", "Sharp", "Sony"] }
 ```
 
 `<Maker>/config.json` — one entry per model. `family` lists every model number that shares the same image (carrier and global variants); `aliases` holds alternate display names:
@@ -29,7 +76,7 @@ original/
 ```json
 {
   "Galaxy S10": {
-    "image": "original/Samsung/1.png",
+    "image": "original/Samsung/2.png",
     "url": "https://lh3.googleusercontent.com/...",
     "family": ["SCV41", "SC-03L", "SM-G973F"]
   }

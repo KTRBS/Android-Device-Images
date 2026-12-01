@@ -1,9 +1,13 @@
 {
   "version": 1,
   "makers": [
+    "BlackBerry",
     "Fujitsu",
+    "Google",
+    "Honor",
     "Kyocera",
     "Nothing",
+    "OPPO",
     "Rakuten",
     "Samsung",
     "Sharp",

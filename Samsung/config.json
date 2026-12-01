@@ -1,6 +1,21 @@
 {
-  "Galaxy S10": {
+  "Galaxy Note 8": {
     "image": "original/Samsung/1.png",
+    "url": "https://lh3.googleusercontent.com/AIr41VULzFF0iruDUWNZ8xoDP9cAORKW25G8cNz48mbWU9UOXM0h9aaw_oOoCKoP3d6tnuxA_XDG",
+    "family": [
+      "SC-01K",
+      "SCV37",
+      "SM-N9500",
+      "SM-N9508",
+      "SM-N950F",
+      "SM-N950N",
+      "SM-N950U",
+      "SM-N950U1",
+      "SM-N950W"
+    ]
+  },
+  "Galaxy S10": {
+    "image": "original/Samsung/2.png",
     "url": "https://lh3.googleusercontent.com/_m0jRYxEEM5sBp4_oUl--gA3wuJRC8O0KE4--u2CuwRbfjvMuDEjoUVSAA9YlcvgwjXoMqghCt3JnA",
     "family": [
       "SC-03L",
@@ -15,7 +30,7 @@
     ]
   },
   "Galaxy S21": {
-    "image": "original/Samsung/2.png",
+    "image": "original/Samsung/3.png",
     "url": "https://lh3.googleusercontent.com/WRj6gDaZnQgOVVrKLg5GC95bhDAJi7Wp-19dOo87de09Gy09cBnd7eKpPQNmtTemBJ-VvmGONFGZ",
     "family": [
       "SC-51B",
@@ -29,6 +44,32 @@
     ],
     "aliases": [
       "Galaxy S21 5G"
+    ]
+  },
+  "Galaxy S21 FE": {
+    "image": "original/Samsung/4.png",
+    "url": "https://lh3.googleusercontent.com/vYYasbU9WmAPPtDKssTzEblS11tzG9ZOccNuzXTdlqLfL3Uncam2f0a8kyF2dEA0mHhSdxDl7jo",
+    "family": [
+      "SM-G9900",
+      "SM-G990B",
+      "SM-G990E",
+      "SM-G990U",
+      "SM-G990U1",
+      "SM-G990W"
+    ]
+  },
+  "Galaxy S8": {
+    "image": "original/Samsung/5.png",
+    "url": "https://lh3.googleusercontent.com/05r0yPMGNnmgxgOop_j5jn85arZO-Xgr0a7OrKLzv5XD7jarBHDAHmq_nEubDs0PEJH6beX4bBbl",
+    "family": [
+      "SC-02J",
+      "SCV36",
+      "SM-G9500",
+      "SM-G950F",
+      "SM-G950N",
+      "SM-G950U",
+      "SM-G950U1",
+      "SM-G950W"
     ]
   }
 }
