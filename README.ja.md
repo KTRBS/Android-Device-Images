@@ -130,9 +130,7 @@ original/
 端末の追加は Issue を立てるだけです。画像ファイルの保存や config への追加はメンテナが行います。
 
 1. 上の「画像 URL の取り方」の手順で、画像 URL をコピーします。
-2. Issue のフォームを開きます:
-   - [端末画像の追加 (Japanese)](https://github.com/KTRBS/Android-Device-Images/issues/new?template=add-device-image-ja.md)
-   - [端末画像の追加 (English)](https://github.com/KTRBS/Android-Device-Images/issues/new?template=add-device-image.md)
+2. Issue のフォームを開きます: [端末画像の追加](https://github.com/KTRBS/Android-Device-Images/issues/new?template=add-device-image-ja.md)
 3. フォームの 3 項目を埋めて送信します:
    - **画像 URL** — コピーした `https://lh3.googleusercontent.com/...` のリンク
    - **機種名** — 例: Galaxy S10
