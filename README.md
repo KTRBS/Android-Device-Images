@@ -132,7 +132,7 @@ Anyone can add a device by opening an Issue. That is all you need to do — a ma
 1. Get the image URL, following "How to get an image URL" above.
 2. Open the issue form:
    - [Add device image (English)](https://github.com/KTRBS/Android-Device-Images/issues/new?template=add-device-image.md)
-   - [端末画像の追加 (Japanese)](https://github.com/KTRBS/Android-Device-Images/issues/new?template=add-device-image-ja.md)
+   - [Add device image (Japanese)](https://github.com/KTRBS/Android-Device-Images/issues/new?template=add-device-image-ja.md)
 3. Fill in the three things the form asks for and submit:
    - **Image URL** — the `https://lh3.googleusercontent.com/...` link you copied
    - **Device name** — e.g. Galaxy S10
