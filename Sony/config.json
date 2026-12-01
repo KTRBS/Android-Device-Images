@@ -1,0 +1,32 @@
+{
+  "Xperia X Compact": {
+    "image": "original/Sony/1.png",
+    "url": "https://lh3.googleusercontent.com/qDRY9gm1iv-SSblvDQngKdjULVHXa7-kJ_mB_rYnyGLdN1cH2eX9C-BDcusMNFavUyfHHm0Edr6ExQ",
+    "family": [
+      "F5321",
+      "SO-02J"
+    ]
+  },
+  "Xperia XZ Premium": {
+    "image": "original/Sony/2.png",
+    "url": "https://lh3.googleusercontent.com/iEA7N3CkjbVvqddNy2JypJTZea039oUJtmLYX6VtOBiXEQa8YP9QOKfsreacy4kKJYq3v_4bNIoREQ",
+    "family": [
+      "G8141",
+      "G8142",
+      "G8143",
+      "SO-04J"
+    ]
+  },
+  "Xperia XZ1": {
+    "image": "original/Sony/3.png",
+    "url": "https://lh3.googleusercontent.com/8n-iD3MlS52Sc1Uq6qLWnnXJbujC-Le4n0V3wXKy-s9FW9-Po8qAxRJC4dt05lC0V2jTYYeiQoqe",
+    "family": [
+      "701SO",
+      "G8341",
+      "G8342",
+      "G8343",
+      "SO-01K",
+      "SOV36"
+    ]
+  }
+}

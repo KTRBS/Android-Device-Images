@@ -1,0 +1,34 @@
+{
+  "Galaxy S10": {
+    "image": "original/Samsung/1.png",
+    "url": "https://lh3.googleusercontent.com/_m0jRYxEEM5sBp4_oUl--gA3wuJRC8O0KE4--u2CuwRbfjvMuDEjoUVSAA9YlcvgwjXoMqghCt3JnA",
+    "family": [
+      "SC-03L",
+      "SCV41",
+      "SM-G9730",
+      "SM-G973C",
+      "SM-G973F",
+      "SM-G973N",
+      "SM-G973U",
+      "SM-G973U1",
+      "SM-G973W"
+    ]
+  },
+  "Galaxy S21": {
+    "image": "original/Samsung/2.png",
+    "url": "https://lh3.googleusercontent.com/WRj6gDaZnQgOVVrKLg5GC95bhDAJi7Wp-19dOo87de09Gy09cBnd7eKpPQNmtTemBJ-VvmGONFGZ",
+    "family": [
+      "SC-51B",
+      "SCG09",
+      "SM-G9910",
+      "SM-G991B",
+      "SM-G991N",
+      "SM-G991U",
+      "SM-G991U1",
+      "SM-G991W"
+    ],
+    "aliases": [
+      "Galaxy S21 5G"
+    ]
+  }
+}

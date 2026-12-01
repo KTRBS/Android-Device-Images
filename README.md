@@ -3,43 +3,36 @@ English | [日本語](README.ja.md)
 # Android Device Images
 
 A shared collection of Android device images used by DroidTool (an Android device collection app).
-The image files live in this repository so anyone can help grow the collection.
+The image files and the index live in this repository so anyone can help grow the collection.
 
 ## Layout
 
 ```
+index.json                 ← list of makers
 <Maker>/
-  original/
-    <model>.png       ← the image itself (largest size available)
-device_images.json    ← index: device name / model number → image path
+  config.json              ← that maker's models: name → image, source URL, family
+original/
+  <Maker>/
+    1.png, 2.png, ...      ← the images themselves (largest size available), numbered per maker
 ```
 
-Examples:
+`index.json`:
 
-```
-Samsung/original/galaxy-s10.png
-Sony/original/xperia-xz1.png
-Sharp/original/aquos-wish2.png
+```json
+{ "version": 1, "makers": ["Fujitsu", "Nothing", "Samsung", "Sharp", "Sony"] }
 ```
 
-`device_images.json` format:
+`<Maker>/config.json` — one entry per model. `family` lists every model number that shares the same image (carrier and global variants); `aliases` holds alternate display names:
 
 ```json
 {
-  "version": 2,
-  "images": {
-    "Galaxy S10": "Samsung/original/galaxy-s10.png",
-    "SCV41": "Samsung/original/galaxy-s10.png",
-    "SM-G973F": "Samsung/original/galaxy-s10.png"
-  },
-  "sources": {
-    "Samsung/original/galaxy-s10.png": "https://lh3.googleusercontent.com/..."
+  "Galaxy S10": {
+    "image": "original/Samsung/1.png",
+    "url": "https://lh3.googleusercontent.com/...",
+    "family": ["SCV41", "SC-03L", "SM-G973F"]
   }
 }
 ```
-
-- `images`: key (display name or model number) → image path. Apps look devices up by the model number the device itself reports, so **model-number keys matter**.
-- `sources`: where each image came from (the Google Find Hub render URL). For the record only; apps don't use it.
 
 The images are the official renders used by Google's Find Hub ("Find My Device"). Each URL is shared by model — it is not tied to any account or individual device (the same model yields the same URL for everyone), and colour variants share one image.
 
@@ -49,13 +42,13 @@ Anyone can contribute.
 
 ### Option 1: Open an issue (easy)
 
-Use the "Add device image" issue template and write the device name, model numbers and image URL. A maintainer will add the image file and the JSON entries.
+Use the "Add device image" issue template and write the device name, model numbers and image URL. A maintainer will add the image file and the config entry.
 
 ### Option 2: Send a pull request
 
-1. Add the image at `<Maker>/original/<model-slug>.png`, at the largest size you can get.
-2. In `device_images.json`, add the **display name** (e.g. `Galaxy S10`) and **every model-number variant** (carrier models like `SCV41` / `SC-03L`, global models like `SM-G973F`, …) as keys in `images`, all pointing to the same path.
-3. Record the source URL in `sources`.
+1. Save the image as `original/<Maker>/<next number>.png`, at the largest size you can get.
+2. Add an entry to `<Maker>/config.json`: the display name as the key, with `image` (the path from step 1), `url` (the source URL) and `family` (every model-number variant).
+3. For a new maker, also create its folder and `config.json`, and add the maker name to `makers` in `index.json`.
 
 ## Getting an image URL
 
@@ -66,4 +59,4 @@ To download the largest size, append `=s1600` to the URL (if the original is sma
 
 ## How the app uses this
 
-DroidTool fetches `device_images.json` from this repository on startup (and from a "Refresh image table" button in Settings), merges it into its built-in table, and downloads images from this repository. New devices appear without an app update.
+DroidTool fetches `index.json` on startup (and from a "Refresh image table" button in Settings), then each maker's `config.json`, and builds its lookup table: the display name, every `family` model number and every alias all resolve to that entry's image, which is downloaded from this repository. New devices appear without an app update.

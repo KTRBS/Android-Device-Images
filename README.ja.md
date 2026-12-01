@@ -2,68 +2,61 @@
 
 # Android Device Images
 
-DroidTool（Android 端末コレクションアプリ）が使う、端末画像の共有リポジトリです。
-画像本体をこのリポジトリに保存し、みんなで追加していけるようにしています。
+DroidTool（Android 端末コレクションアプリ）が使う端末画像の共有コレクションです。
+画像本体と索引をこのリポジトリに置き、誰でも追加に参加できるようにしています。
 
 ## 構成
 
 ```
-<メーカー>/
-  original/
-    <機種>.png        ← 画像本体（入手できる最大サイズ）
-device_images.json    ← 索引: 機種名・型番 → 画像ファイルのパス
+index.json                 ← メーカーの一覧
+<Maker>/
+  config.json              ← そのメーカーの機種: 名前 → 画像・出典 URL・ファミリー
+original/
+  <Maker>/
+    1.png, 2.png, ...      ← 画像本体（入手できる最大サイズ）。メーカーごとに連番
 ```
 
-例:
+`index.json`:
 
-```
-Samsung/original/galaxy-s10.png
-Sony/original/xperia-xz1.png
-Sharp/original/aquos-wish2.png
+```json
+{ "version": 1, "makers": ["Fujitsu", "Nothing", "Samsung", "Sharp", "Sony"] }
 ```
 
-`device_images.json` の形式:
+`<Maker>/config.json` — 1 機種 1 エントリ。`family` は同じ画像を使う型番の全列挙（キャリア版・グローバル版）、`aliases` は別名の表示名です:
 
 ```json
 {
-  "version": 2,
-  "images": {
-    "Galaxy S10": "Samsung/original/galaxy-s10.png",
-    "SCV41": "Samsung/original/galaxy-s10.png",
-    "SM-G973F": "Samsung/original/galaxy-s10.png"
-  },
-  "sources": {
-    "Samsung/original/galaxy-s10.png": "https://lh3.googleusercontent.com/..."
+  "Galaxy S10": {
+    "image": "original/Samsung/1.png",
+    "url": "https://lh3.googleusercontent.com/...",
+    "family": ["SCV41", "SC-03L", "SM-G973F"]
   }
 }
 ```
 
-- `images`: キー（表示名と型番）→ 画像パス。アプリは端末が申告する型番で引くため、**型番キーが重要**です。
-- `sources`: 画像の出典（Google Find Hub のレンダー画像 URL）。記録用で、アプリは使いません。
+画像は Google の Find Hub（デバイスを探す）で使われている公式レンダーです。URL は機種ごとに固定で、アカウントや個体には紐づきません（同じ機種なら誰でも同じ URL になります）。カラーバリエーションでも画像は共通です。
 
-画像は Google の「デバイスを探す（Find Hub）」で使われている公式レンダーです。この URL は機種ごとに共通で、アカウントや端末個体には紐づいていません（同じ機種なら誰が取得しても同じ URL）。色違いでも同じ画像です。
+## 端末の追加
 
-## 追加のしかた
+誰でも参加できます。
 
-どなたでも追加できます。
+### 方法 1: Issue を立てる（簡単）
 
-### 方法 1: Issue で知らせる（かんたん）
+「端末画像の追加」Issue テンプレートで、機種名・型番・画像 URL を書いてください。メンテナが画像ファイルと config への追加を行います。
 
-「Add device image」テンプレートの Issue に、機種名・型番・画像 URL を書いてください。メンテナが画像本体と JSON を追加します。
+### 方法 2: Pull Request を送る
 
-### 方法 2: Pull Request
+1. 画像を `original/<Maker>/<次の番号>.png` に、入手できる最大サイズで保存します。
+2. `<Maker>/config.json` にエントリを追加します。キーは表示名、`image`（手順 1 のパス）、`url`（出典 URL）、`family`（型番の全バリエーション）を書きます。
+3. 新しいメーカーの場合はフォルダと `config.json` を作り、`index.json` の `makers` にメーカー名を追加します。
 
-1. 画像本体を `<メーカー>/original/<機種名スラッグ>.png` に追加（入手できる最大サイズで）
-2. `device_images.json` の `images` に、**表示名**（例: `Galaxy S10`）と **型番の全バリアント**（キャリア型番 `SCV41` / `SC-03L`、グローバル型番 `SM-G973F` など）をキーにして、全部に同じパスを登録
-3. `sources` に出典 URL を記録
+## 画像 URL の入手方法
 
-## 画像 URL の取り方
+- Find Hub に登録されている端末の画像 URL を調べる。
+- [GoogleFindMyTools](https://github.com/leonboe1/GoogleFindMyTools) で自分の端末リストをダンプする（各端末に `imageUrl` フィールドがあります）。
 
-- Find Hub（デバイスを探す）に登録されている端末の画像 URL を調べる
-- [GoogleFindMyTools](https://github.com/leonboe1/GoogleFindMyTools) で自分の端末一覧をダンプすると、各端末の `imageUrl` フィールドに入っています
+最大サイズでダウンロードするには、URL の末尾に `=s1600` を付けます（原画が小さい場合はそのサイズが上限です）。
 
-最大サイズで取得するには、URL の末尾に `=s1600` を付けます（元画像が小さい場合はそのサイズが上限です）。
+## アプリ側の使い方
 
-## アプリ側の動き
-
-DroidTool は起動時（と設定画面の「画像テーブルを更新」）にこのリポジトリの `device_images.json` を取得して内蔵テーブルにマージし、画像はこのリポジトリからダウンロードします。新しい機種の画像は、アプリのアップデートなしで反映されます。
+DroidTool は起動時（と設定の「画像テーブルを更新」ボタン）で `index.json` を取得し、各メーカーの `config.json` を読んで対応表を作ります。表示名・`family` の型番・`aliases` のすべてが、その機種の画像に解決されます。新しい機種はアプリの更新なしで反映されます。
