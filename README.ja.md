@@ -130,7 +130,9 @@ original/
 
 ## 端末の追加
 
-端末の追加は Issue を立てるだけです。画像ファイルの保存や config への追加はメンテナが行います。
+方法は 2 つあります。Issue を立てる（ファイルの作業はメンテナが行います）か、全部入りの Pull Request を送るかです。
+
+### Issue から
 
 1. 上の「画像 URL の取り方」の手順で、画像 URL をコピーします。
 2. Issue のフォームを開きます: [端末画像の追加](https://github.com/KTRBS/Android-Device-Images/issues/new?template=add-device-image-ja.md)
@@ -140,3 +142,22 @@ original/
    - **型番** — 分かるバリエーション全部。例: SCV41、SC-03L、SM-G973F
 
 Issue を送れば完了です。メンテナが画像を最大サイズでダウンロードして `original/` に保存し、そのメーカーの `config.json` に追加します。
+
+### Pull Request から
+
+1. このリポジトリをフォークします。
+2. 画像 URL を取得し（上の手順）、最大サイズでダウンロードします。`=s1600` のようなサイズ指定を試し、取得できる一番大きいものを採用します。
+3. `original/<メーカー>/<スラッグ>.png` として保存します。スラッグは機種の短い名前を小文字の英数字とハイフンで書いたものです。例: `original/OPPO/findx.png`、`original/Samsung/xcover5.png`
+4. `<メーカー>/config.json` に、アルファベット順を保ってエントリを追加します:
+
+   ```json
+   "Galaxy S10": {
+     "image": "original/Samsung/s10.png",
+     "url": "https://lh3.googleusercontent.com/...",
+     "family": ["SCV41", "SC-03L", "SM-G973F"]
+   }
+   ```
+
+   `family` には分かる型番を全部入れます。`aliases` は別名がある場合だけ追加します。
+5. 新しいメーカーの場合は、フォルダと `config.json` を作り、`index.json` の `makers` にメーカー名を追加します。
+6. Pull Request を開きます。1 PR に 1 機種だとレビューしやすくなります。

@@ -130,7 +130,9 @@ That's all you need — with that URL and the device's info, the image can be ad
 
 ## Adding a device
 
-Anyone can add a device by opening an Issue. That is all you need to do — a maintainer adds the image file and the config entry for you.
+There are two ways: open an Issue (a maintainer does the file work for you), or send a Pull Request with everything included.
+
+### Via an Issue
 
 1. Get the image URL, following "How to get an image URL" above.
 2. Open the issue form: [Add device image](https://github.com/KTRBS/Android-Device-Images/issues/new?template=add-device-image.md)
@@ -140,3 +142,22 @@ Anyone can add a device by opening an Issue. That is all you need to do — a ma
    - **Model numbers** — every variant you know, e.g. SCV41, SC-03L, SM-G973F
 
 Once the issue is in, you are done. The maintainer downloads the image at the largest size, saves it under `original/`, and adds the entry to the maker's `config.json`.
+
+### Via a Pull Request
+
+1. Fork this repository.
+2. Get the image URL (see above) and download the image at the largest size — try size suffixes such as `=s1600` and keep the biggest one that works.
+3. Save it as `original/<Maker>/<slug>.png`. The slug is a short device name in lowercase letters, digits and hyphens — e.g. `original/OPPO/findx.png`, `original/Samsung/xcover5.png`.
+4. Add an entry to `<Maker>/config.json`, keeping the entries in alphabetical order:
+
+   ```json
+   "Galaxy S10": {
+     "image": "original/Samsung/s10.png",
+     "url": "https://lh3.googleusercontent.com/...",
+     "family": ["SCV41", "SC-03L", "SM-G973F"]
+   }
+   ```
+
+   `family` lists every model number of the device you know. Add an `aliases` list only when the device is also known by another name.
+5. New maker? Create its folder and `config.json`, and add the maker name to `makers` in `index.json`.
+6. Open the Pull Request. One device per PR is easiest to review.
