@@ -121,5 +121,13 @@
       "SM-G950U1",
       "SM-G950W"
     ]
+  },
+  "Galaxy XCover 5": {
+    "image": "original/Samsung/xcover5.png",
+    "url": "https://lh3.googleusercontent.com/hX-ANp8_t4iS0mwLZpha-fm-MXGW45lMHds3F8k1U5jZPSCsAZGcneHjWOSuFUIV0liREVNbVhq9=w100",
+    "family": [
+      "SM-G525F",
+      "SM-G525N"
+    ]
   }
 }

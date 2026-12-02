@@ -10,7 +10,7 @@ Anyone can add devices.
 The images are shared by model: the URL is not tied to any account or individual device (the same model yields the same URL for everyone), and colour variants share one image.
 
 <details>
-<summary>Covered devices (45)</summary>
+<summary>Covered devices (46)</summary>
 
 BlackBerry:  
 KEYone  
@@ -30,6 +30,7 @@ S10+ Olympic Games Edition
 S20 FE  
 S21  
 S21 FE  
+XCover 5  
 
 Google:  
 Pixel 6 Pro  
