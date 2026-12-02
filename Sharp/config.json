@@ -50,6 +50,21 @@
       "SHV43"
     ]
   },
+  "AQUOS sense3 lite": {
+    "image": "original/Sharp/sense3lite.png",
+    "url": "https://lh3.googleusercontent.com/qUHkUuL-rHSaLT0YyGER_opeNod0w3qGG4qyuZpoHujCPfBF3QjHNCl6ACNBZyDaHiryAcqZSIvQ=s72",
+    "family": [
+      "SH-RM12"
+    ]
+  },
+  "AQUOS sense4": {
+    "image": "original/Sharp/sense4.png",
+    "url": "https://lh3.googleusercontent.com/YP_gUvWE7Ra0uft6uhVA1H9khPzuqEH1khf9hEvhYDQaCLy3xY413DN_sXo4taLCDjVw3dx8ienY=s72",
+    "family": [
+      "SH-41A",
+      "SH-M15"
+    ]
+  },
   "AQUOS wish2": {
     "image": "original/Sharp/wish2.png",
     "url": "https://lh3.googleusercontent.com/iBzJkVagEeNnjJEkTqzsGHJFHLR54IujCUEs8thUpcT9Ko0VldmdIj6TsCCeCk_VUrNM547vy1k",

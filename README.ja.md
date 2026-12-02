@@ -113,7 +113,7 @@ Hand
 </details>
 
 <details>
-<summary>Sharp (13)</summary>
+<summary>Sharp (15)</summary>
 
 AQUOS L2  
 AQUOS R3  
@@ -121,6 +121,8 @@ AQUOS R5G
 AQUOS R7  
 AQUOS sense  
 AQUOS sense2  
+AQUOS sense3 lite  
+AQUOS sense4  
 AQUOS wish2  
 AQUOS wish3  
 AQUOS zero2  
