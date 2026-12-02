@@ -26,7 +26,7 @@ arrows Fit F-03H
 </details>
 
 <details>
-<summary>Galaxy (13)</summary>
+<summary>Galaxy (14)</summary>
 
 A07  
 A70  
@@ -40,6 +40,7 @@ S21
 S21 FE  
 S22 Ultra  
 S24 FE  
+Tab S9+  
 XCover 5  
 
 </details>

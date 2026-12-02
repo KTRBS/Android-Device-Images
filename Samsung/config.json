@@ -143,6 +143,16 @@
       "SM-S721W"
     ]
   },
+  "Galaxy Tab S9+": {
+    "image": "original/Samsung/tab-s9plus.png",
+    "url": "https://lh3.googleusercontent.com/4Oea5lXX59kuvn0CM7NE82PkSEVDyUYoecLtYgVPFEHbgnZkLzJ1FWfXXKu93xRn71yF3TeFbY0=s96",
+    "family": [
+      "SM-X810",
+      "SM-X810N",
+      "SM-X816B",
+      "SM-X816N"
+    ]
+  },
   "Galaxy S8": {
     "image": "original/Samsung/s8.png",
     "url": "https://lh3.googleusercontent.com/05r0yPMGNnmgxgOop_j5jn85arZO-Xgr0a7OrKLzv5XD7jarBHDAHmq_nEubDs0PEJH6beX4bBbl",
