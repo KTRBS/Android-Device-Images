@@ -10,17 +10,24 @@ Anyone can add devices.
 The images are shared by model: the URL is not tied to any account or individual device (the same model yields the same URL for everyone), and colour variants share one image.
 
 <details>
-<summary>Covered devices (51)</summary>
+<summary>BlackBerry (1)</summary>
 
-BlackBerry:  
 KEYone  
 
-Fujitsu:  
+</details>
+
+<details>
+<summary>Fujitsu (3)</summary>
+
 arrows Fit F-03H  
 らくらくスマートフォン F-42A  
 らくらくスマートフォン me F-03K  
 
-Galaxy:  
+</details>
+
+<details>
+<summary>Galaxy (12)</summary>
+
 A07  
 A70  
 Note 8  
@@ -34,34 +41,66 @@ S21 FE
 S24 FE  
 XCover 5  
 
-Google:  
+</details>
+
+<details>
+<summary>Google (1)</summary>
+
 Pixel 6 Pro  
 
-Honor:  
+</details>
+
+<details>
+<summary>Honor (2)</summary>
+
 10  
 90  
 
-Kyocera:  
+</details>
+
+<details>
+<summary>Kyocera (3)</summary>
+
 Android One S2  
 あんしんスマホ  
 かんたんスマホ  
 
-LG:  
+</details>
+
+<details>
+<summary>LG (1)</summary>
+
 G8X ThinQ  
 
-Nothing:  
+</details>
+
+<details>
+<summary>Nothing (1)</summary>
+
 Phone (2a)  
 
-OPPO:  
+</details>
+
+<details>
+<summary>OPPO (3)</summary>
+
 Find X  
 Reno 10x Zoom  
 Reno3 Pro  
 
-Rakuten:  
+</details>
+
+<details>
+<summary>Rakuten (2)</summary>
+
 BIG  
 Hand  
 
-Sharp:  
+</details>
+
+<details>
+<summary>Sharp (10)</summary>
+
 AQUOS R3  
 AQUOS R5G  
 AQUOS R7  
@@ -73,24 +112,40 @@ BASIO2
 シンプルスマホ4  
 シンプルスマホ5  
 
-Vivo:  
+</details>
+
+<details>
+<summary>Vivo (1)</summary>
+
 X300 Pro  
 
-Xiaomi:  
+</details>
+
+<details>
+<summary>Xiaomi (5)</summary>
+
 Mi MIX 2S  
 Redmi Note 14 5G  
 Redmi Note 14 Pro+ 5G  
 Redmi Pad Pro  
 Pad 5  
 
-Xperia:  
+</details>
+
+<details>
+<summary>Xperia (5)</summary>
+
 Ace II  
 X Compact  
 X Performance  
 XZ Premium  
 XZ1  
 
-ZTE:  
+</details>
+
+<details>
+<summary>ZTE (1)</summary>
+
 Z-01K  
 
 </details>
