@@ -18,12 +18,14 @@
   header, main { max-width: 1200px; margin: 0 auto; }
   h1 { font-size: 22px; margin: 0 0 4px; }
   #summary { margin: 0 0 8px; color: #6b7280; font-size: 14px; }
-  h2 {
-    font-size: 17px; margin: 32px 0 12px; padding-bottom: 6px;
+  details.maker { margin: 24px 0 0; }
+  details.maker > summary {
+    font-size: 17px; font-weight: 700; cursor: pointer;
+    padding-bottom: 6px; margin-bottom: 12px;
     border-bottom: 2px solid #d4d8de;
   }
-  @media (prefers-color-scheme: dark) { h2 { border-color: #2c313a; } }
-  h2 .count { color: #6b7280; font-weight: normal; font-size: 14px; }
+  @media (prefers-color-scheme: dark) { details.maker > summary { border-color: #2c313a; } }
+  .count { color: #6b7280; font-weight: normal; font-size: 14px; }
   .grid {
     display: grid; gap: 12px;
     grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
@@ -69,8 +71,9 @@
       const cfg = await (await fetch(encodeURIComponent(maker) + '/config.json')).json();
       const names = Object.keys(cfg);
       total += names.length;
-      const section = document.createElement('section');
-      const h = document.createElement('h2');
+      const section = document.createElement('details');
+      section.className = 'maker';
+      const h = document.createElement('summary');
       h.textContent = maker + ' ';
       const c = document.createElement('span');
       c.className = 'count';
