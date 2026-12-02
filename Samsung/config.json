@@ -115,6 +115,19 @@
       "SM-G990W"
     ]
   },
+  "Galaxy S24 FE": {
+    "image": "original/Samsung/s24fe.png",
+    "url": "https://lh3.googleusercontent.com/vMGqeGKkML4w32Ts0fQtG8MhH6oDZZ4ehvbzwk06s8eXj35zSCeyW-dYisd01wuA6K2CEyCtfOA=s72",
+    "family": [
+      "SCG30",
+      "SM-S7210",
+      "SM-S721B",
+      "SM-S721N",
+      "SM-S721U",
+      "SM-S721U1",
+      "SM-S721W"
+    ]
+  },
   "Galaxy S8": {
     "image": "original/Samsung/s8.png",
     "url": "https://lh3.googleusercontent.com/05r0yPMGNnmgxgOop_j5jn85arZO-Xgr0a7OrKLzv5XD7jarBHDAHmq_nEubDs0PEJH6beX4bBbl",

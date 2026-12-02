@@ -10,7 +10,7 @@ Android 端末の画像（Google の Find Hub「デバイスを探す」で使�
 画像は機種ごとに共通です。URL はアカウントや個体には紐づきません（同じ機種なら誰でも同じ URL になります）。カラーバリエーションでも画像は共通です。
 
 <details>
-<summary>対応機種 (50)</summary>
+<summary>対応機種 (51)</summary>
 
 BlackBerry:  
 KEYone  
@@ -31,6 +31,7 @@ S10+ Olympic Games Edition
 S20 FE  
 S21  
 S21 FE  
+S24 FE  
 XCover 5  
 
 Google:  
