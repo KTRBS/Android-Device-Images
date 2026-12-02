@@ -115,6 +115,21 @@
       "SM-G990W"
     ]
   },
+  "Galaxy S22 Ultra": {
+    "image": "original/Samsung/s22ultra.png",
+    "url": "https://lh3.googleusercontent.com/XU4c-nwWEIpr2RWxUra393mIapNAes8quwo9hvI6-BhuUFNhXc_DE1X1f-vmZmzPnBI6cq4W8aSE=s96",
+    "family": [
+      "SC-52C",
+      "SCG14",
+      "SM-S9080",
+      "SM-S908B",
+      "SM-S908E",
+      "SM-S908N",
+      "SM-S908U",
+      "SM-S908U1",
+      "SM-S908W"
+    ]
+  },
   "Galaxy S24 FE": {
     "image": "original/Samsung/s24fe.png",
     "url": "https://lh3.googleusercontent.com/vMGqeGKkML4w32Ts0fQtG8MhH6oDZZ4ehvbzwk06s8eXj35zSCeyW-dYisd01wuA6K2CEyCtfOA=s72",

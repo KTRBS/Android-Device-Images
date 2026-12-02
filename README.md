@@ -26,7 +26,7 @@ arrows Fit F-03H
 </details>
 
 <details>
-<summary>Galaxy (12)</summary>
+<summary>Galaxy (13)</summary>
 
 A07  
 A70  
@@ -38,6 +38,7 @@ S10+ Olympic Games Edition
 S20 FE  
 S21  
 S21 FE  
+S22 Ultra  
 S24 FE  
 XCover 5  
 
@@ -51,10 +52,19 @@ Pixel 6 Pro
 </details>
 
 <details>
-<summary>Honor (2)</summary>
+<summary>Honor (3)</summary>
 
 10  
+9  
 90  
+
+</details>
+
+<details>
+<summary>Huawei (2)</summary>
+
+Mate 10 Pro  
+P20 Pro  
 
 </details>
 

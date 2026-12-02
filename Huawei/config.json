@@ -1,0 +1,21 @@
+{
+  "Huawei Mate 10 Pro": {
+    "image": "original/Huawei/mate10pro.png",
+    "url": "https://lh3.googleusercontent.com/u0dX3dzBImotp9V9yZCkGVmDkrqbfevyi7WFLYe52NCwJRfs1f6ay69Ro5PvbSrnMbhqJiQUr8W3=s72",
+    "family": [
+      "BLA-AL00",
+      "BLA-L09",
+      "BLA-L29"
+    ]
+  },
+  "Huawei P20 Pro": {
+    "image": "original/Huawei/p20pro.png",
+    "url": "https://lh3.googleusercontent.com/jxIKAJ4-Fx2tzlbtqCsnY-Z2RsRyijuyiLLJvl9tqEGTXW8hmGYWsgMbon7yYCNuqjQeVjcTaz7G=s72",
+    "family": [
+      "CLT-AL00",
+      "CLT-AL01",
+      "CLT-L09",
+      "CLT-L29"
+    ]
+  }
+}
