@@ -87,10 +87,16 @@
         const box = document.createElement('div');
         box.className = 'thumb';
         const img = document.createElement('img');
-        img.src = e.image;
+        // Show the small Google-CDN copy (the stored lh3 URL at =s128);
+        // the full-size original in this repo is one click away.
+        img.src = e.url ? e.url.replace(/=s\d+$/, '') + '=s128' : e.image;
         img.alt = name;
         img.loading = 'lazy';
-        box.appendChild(img);
+        img.decoding = 'async';
+        const link = document.createElement('a');
+        link.href = e.image;
+        link.appendChild(img);
+        box.appendChild(link);
         card.appendChild(box);
         const info = document.createElement('div');
         info.className = 'info';
