@@ -64,9 +64,10 @@ Pixel 6 Pro
 </details>
 
 <details>
-<summary>Huawei (2)</summary>
+<summary>Huawei (3)</summary>
 
 Mate 10 Pro  
+nova lite 2  
 P20 Pro  
 
 </details>
@@ -112,11 +113,14 @@ Hand
 </details>
 
 <details>
-<summary>Sharp (10)</summary>
+<summary>Sharp (13)</summary>
 
+AQUOS L2  
 AQUOS R3  
 AQUOS R5G  
 AQUOS R7  
+AQUOS sense  
+AQUOS sense2  
 AQUOS wish2  
 AQUOS wish3  
 AQUOS zero2  
@@ -149,13 +153,15 @@ Pad 5
 </details>
 
 <details>
-<summary>Xperia (5)</summary>
+<summary>Xperia (7)</summary>
 
 Ace II  
 X Compact  
 X Performance  
 XZ Premium  
 XZ1  
+XZs  
+Z5  
 
 </details>
 

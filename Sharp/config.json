@@ -1,4 +1,11 @@
 {
+  "AQUOS L2": {
+    "image": "original/Sharp/l2.png",
+    "url": "https://lh3.googleusercontent.com/k2dfIsM8aPHc4KstYIUzy_Lol9FQMkeBG_jbkmE8YUSts1yUxl2ICSzZ2jmSqF-3xLjYVlhxLFp5=s72",
+    "family": [
+      "SH-L02"
+    ]
+  },
   "AQUOS R3": {
     "image": "original/Sharp/r3.png",
     "url": "https://lh3.googleusercontent.com/I0sat_vrlyDY6GuvDsltX0pQpcTYrsC4FxPcEhyhHizXdGrp5CSSfrE1nq6dv3lJ0pOGzN95zco9=s72",
@@ -24,6 +31,23 @@
       "A202SH",
       "SH-52C",
       "SHG07"
+    ]
+  },
+  "AQUOS sense": {
+    "image": "original/Sharp/sense.png",
+    "url": "https://lh3.googleusercontent.com/kGiKcBle2pwQZpkYTWw4ZQOt9bH1ZzirMYxo7X1MnZEJNd5WMbXGk27barWf5jAPerRSJx4yCdk=s72",
+    "family": [
+      "SH-01K",
+      "SHV40"
+    ]
+  },
+  "AQUOS sense2": {
+    "image": "original/Sharp/sense2.png",
+    "url": "https://lh3.googleusercontent.com/zMvK6dcR4Yjomek5f_d1yRvXpZrAU-lCP1Sw0O6WZN6_DhVYjjgs7GHXT4KRBx3PPauwTZzkbLc=s72",
+    "family": [
+      "SH-01L",
+      "SH-M08",
+      "SHV43"
     ]
   },
   "AQUOS wish2": {

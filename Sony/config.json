@@ -46,5 +46,27 @@
       "SO-01K",
       "SOV36"
     ]
+  },
+  "Xperia XZs": {
+    "image": "original/Sony/xzs.png",
+    "url": "https://lh3.googleusercontent.com/90WcauuJiCYABEl8U0lcZeuS5STUbf2yW6UcUqjymnhFd8GoVzxGha1PjXIJvJQr4zXQkYuulTJJ=s72",
+    "family": [
+      "602SO",
+      "G8231",
+      "G8232",
+      "SO-03J",
+      "SOV35"
+    ]
+  },
+  "Xperia Z5": {
+    "image": "original/Sony/z5.png",
+    "url": "https://lh3.googleusercontent.com/bn7QL-1LsnlVbIa9xAbeXH2jRKojwN5Lv6nbBQISIgJur2L6NydPoRUZFkgyueYtIW6QkmOyrQg=s72",
+    "family": [
+      "501SO",
+      "E6603",
+      "E6653",
+      "SO-01H",
+      "SOV32"
+    ]
   }
 }
