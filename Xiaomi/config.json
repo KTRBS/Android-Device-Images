@@ -4,6 +4,30 @@
     "url": "https://lh3.googleusercontent.com/Q5ek5F1F-as9sPh_oFxDJQqFER6iTK8s4gqSmLuSuLWBx-oQUH0tZqyqx8dLW176XoUnvQexIWW1",
     "family": []
   },
+  "Redmi 3S": {
+    "image": "original/Xiaomi/redmi-3s.png",
+    "url": "https://lh3.googleusercontent.com/PxzbKx80dsTr4M9opVch_6mwuLnC4rO734CkR42JHDXFUIuyIrKt4Gz9sAApDudcIn-JX8WasDnU=w100",
+    "family": [
+      "2016031"
+    ]
+  },
+  "Redmi A3x": {
+    "image": "original/Xiaomi/redmi-a3x.png",
+    "url": "https://lh3.googleusercontent.com/02S42Hfb9WEswuuQ51djdl7DJ7xrcSoJ_5elCPqU9cYrcuxl9AbDFYvb1zW0u3tZT-HN0SljQyc=w100",
+    "family": [
+      "24048RN6CG",
+      "24048RN6CI"
+    ]
+  },
+  "Redmi Note 10 Pro": {
+    "image": "original/Xiaomi/redmi-note10pro.png",
+    "url": "https://lh3.googleusercontent.com/9659Y0qUQ0KEuKtMQpyNWyo7gZ9n810kg2R1PT1Wkhute4SZiexG30mJxA5hOLemkB6tlamxxrZa=w100",
+    "family": [
+      "M2101K6G",
+      "M2101K6I",
+      "M2101K6R"
+    ]
+  },
   "Redmi Note 14 5G": {
     "image": "original/Xiaomi/redmi-note14.png",
     "url": "https://lh3.googleusercontent.com/FsL_sD06CeFaKX4ztPGVHVEdS2cL3fcC5mrz7oB7-WW8v4mbsMikquQMoeOjHrxSH8lkfxA0mQ",

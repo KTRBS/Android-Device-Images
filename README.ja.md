@@ -26,10 +26,12 @@ arrows Fit F-03H
 </details>
 
 <details>
-<summary>Galaxy (14)</summary>
+<summary>Galaxy (16)</summary>
 
 A07  
+A5 (2017)  
 A70  
+J3 (2017)  
 Note 8  
 S8  
 S10  
@@ -133,9 +135,12 @@ X300 Pro
 </details>
 
 <details>
-<summary>Xiaomi (5)</summary>
+<summary>Xiaomi (8)</summary>
 
 Mi MIX 2S  
+Redmi 3S  
+Redmi A3x  
+Redmi Note 10 Pro  
 Redmi Note 14 5G  
 Redmi Note 14 Pro+ 5G  
 Redmi Pad Pro  

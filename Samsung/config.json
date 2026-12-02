@@ -6,6 +6,17 @@
       "SM-A075F"
     ]
   },
+  "Galaxy A5 (2017)": {
+    "image": "original/Samsung/a5-2017.png",
+    "url": "https://lh3.googleusercontent.com/n4FSRepM051wVKjJRcYjFov9NevFfo7flGHyIHdUCWp88d1ivWgxn5cokVJuZPRyGIYTaPAzGpza=w100",
+    "family": [
+      "SM-A520F",
+      "SM-A520K",
+      "SM-A520L",
+      "SM-A520S",
+      "SM-A520W"
+    ]
+  },
   "Galaxy A70": {
     "image": "original/Samsung/a70.png",
     "url": "https://lh3.googleusercontent.com/AeI33YcV9h_6TLKHjP9KB3VAAvo7ppZClowLJcDoOkLh8wDrqgILaxyOG53t-_42Q2H2BxKkXXw",
@@ -17,6 +28,17 @@
       "SM-A705MN",
       "SM-A705W",
       "SM-A705YN"
+    ]
+  },
+  "Galaxy J3 (2017)": {
+    "image": "original/Samsung/j3-2017.png",
+    "url": "https://lh3.googleusercontent.com/DQ3aE2R7jQ17lKJqwGMCXYt5XgN7FzPx-kKsoXUg1DYTDJjDYX0UxmpBAIU2igiTUx5UcyX_kqMw=w100",
+    "family": [
+      "SM-J330F",
+      "SM-J330FN",
+      "SM-J330G",
+      "SM-J330L",
+      "SM-J330N"
     ]
   },
   "Galaxy Note 8": {
