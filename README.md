@@ -10,7 +10,7 @@ Anyone can add devices.
 The images are shared by model: the URL is not tied to any account or individual device (the same model yields the same URL for everyone), and colour variants share one image.
 
 <details>
-<summary>Covered devices (48)</summary>
+<summary>Covered devices (50)</summary>
 
 BlackBerry:  
 KEYone  
@@ -67,6 +67,7 @@ AQUOS R7
 AQUOS wish2  
 AQUOS wish3  
 AQUOS zero2  
+BASIO2  
 シンプルスマホ3  
 シンプルスマホ4  
 シンプルスマホ5  
@@ -84,6 +85,7 @@ Pad 5
 Xperia:  
 Ace II  
 X Compact  
+X Performance  
 XZ Premium  
 XZ1  
 
