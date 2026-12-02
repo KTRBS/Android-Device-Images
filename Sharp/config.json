@@ -1,4 +1,13 @@
 {
+  "AQUOS R3": {
+    "image": "original/Sharp/r3.png",
+    "url": "https://lh3.googleusercontent.com/I0sat_vrlyDY6GuvDsltX0pQpcTYrsC4FxPcEhyhHizXdGrp5CSSfrE1nq6dv3lJ0pOGzN95zco9=s72",
+    "family": [
+      "808SH",
+      "SH-04L",
+      "SHV44"
+    ]
+  },
   "AQUOS R5G": {
     "image": "original/Sharp/r5g.png",
     "url": "https://lh3.googleusercontent.com/dLHVMmp0kBrGoWnKKmoy4TBj0p59nkM2lMti5Abcr5c8bDLOM5qbgNpxPT8fon5s6N5FJ6mymWvH",

@@ -10,7 +10,7 @@ Anyone can add devices.
 The images are shared by model: the URL is not tied to any account or individual device (the same model yields the same URL for everyone), and colour variants share one image.
 
 <details>
-<summary>Covered devices (47)</summary>
+<summary>Covered devices (48)</summary>
 
 BlackBerry:  
 KEYone  
@@ -61,6 +61,7 @@ BIG
 Hand  
 
 Sharp:  
+AQUOS R3  
 AQUOS R5G  
 AQUOS R7  
 AQUOS wish2  
