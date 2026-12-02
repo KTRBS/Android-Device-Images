@@ -223,21 +223,3 @@ Once the issue is in, you are done. The maintainer downloads the image at the la
 
 Once the issue is in, you are done. The maintainer downloads the image at the largest size, saves it under `original/`, and adds the entry to the maker's `config.json`.
 
-### Via a Pull Request
-
-1. Fork this repository.
-2. Get the image URL (see above) and download the image at the largest size — try size suffixes such as `=s1600` and keep the biggest one that works.
-3. Save it as `original/<Maker>/<slug>.png`. The slug is a short device name in lowercase letters, digits and hyphens — e.g. `original/OPPO/findx.png`, `original/Samsung/xcover5.png`.
-4. Add an entry to `<Maker>/config.json`, keeping the entries in alphabetical order:
-
-   ```json
-   "Galaxy S10": {
-     "image": "original/Samsung/s10.png",
-     "url": "https://lh3.googleusercontent.com/...",
-     "family": ["SCV41", "SC-03L", "SM-G973F"]
-   }
-   ```
-
-   `family` lists every model number of the device you know. Add an `aliases` list only when the device is also known by another name.
-5. New maker? Create its folder and `config.json`, and add the maker name to `makers` in `index.json`.
-6. Open the Pull Request. One device per PR is easiest to review.
