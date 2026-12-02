@@ -130,9 +130,18 @@ That's all you need — with that URL and the device's info, the image can be ad
 
 ## Adding a device
 
-There are two ways: open an Issue (a maintainer does the file work for you), or send a Pull Request with everything included.
+Anyone can add a device by opening an Issue. That is all you need to do — a maintainer adds the image file and the config entry for you.
 
-### Via an Issue
+1. Get the image URL, following "How to get an image URL" above.
+2. Open the issue form: [Add device image](https://github.com/KTRBS/Android-Device-Images/issues/new?template=add-device-image.md)
+3. Fill in the three things the form asks for and submit:
+   - **Image URL** — the `https://lh3.googleusercontent.com/...` link you copied
+   - **Device name** — e.g. Galaxy S10
+   - **Model numbers** — every variant you know, e.g. SCV41, SC-03L, SM-G973F
+
+Once the issue is in, you are done. The maintainer downloads the image at the largest size, saves it under `original/`, and adds the entry to the maker's `config.json`.
+
+## Via an Issue
 
 1. Get the image URL, following "How to get an image URL" above.
 2. Open the issue form: [Add device image](https://github.com/KTRBS/Android-Device-Images/issues/new?template=add-device-image.md)
