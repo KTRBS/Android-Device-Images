@@ -10,7 +10,7 @@ Anyone can add devices.
 The images are shared by model: the URL is not tied to any account or individual device (the same model yields the same URL for everyone), and colour variants share one image.
 
 <details>
-<summary>Covered devices (46)</summary>
+<summary>Covered devices (47)</summary>
 
 BlackBerry:  
 KEYone  
@@ -21,6 +21,7 @@ arrows Fit F-03H
 らくらくスマートフォン me F-03K  
 
 Galaxy:  
+A07  
 A70  
 Note 8  
 S8  

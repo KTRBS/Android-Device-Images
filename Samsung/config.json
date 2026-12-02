@@ -1,4 +1,11 @@
 {
+  "Galaxy A07": {
+    "image": "original/Samsung/a07.png",
+    "url": "https://lh3.googleusercontent.com/zdkEKnJCS9j6UZvZtVW-h_ulZaF85cwXs6w4NBhifGOih8p1GW6YM8TLZxRPUd_fER0mHe5q2Crp=s96",
+    "family": [
+      "SM-A075F"
+    ]
+  },
   "Galaxy A70": {
     "image": "original/Samsung/a70.png",
     "url": "https://lh3.googleusercontent.com/AeI33YcV9h_6TLKHjP9KB3VAAvo7ppZClowLJcDoOkLh8wDrqgILaxyOG53t-_42Q2H2BxKkXXw",
