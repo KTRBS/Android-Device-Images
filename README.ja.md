@@ -17,8 +17,9 @@ KEYone
 </details>
 
 <details>
-<summary>Fujitsu (3)</summary>
+<summary>Fujitsu (4)</summary>
 
+arrows Be F-04K  
 arrows Fit F-03H  
 らくらくスマートフォン F-42A  
 らくらくスマートフォン me F-03K  
@@ -172,8 +173,9 @@ Z5
 </details>
 
 <details>
-<summary>ZTE (1)</summary>
+<summary>ZTE (2)</summary>
 
+MONO MO-01K  
 Z-01K  
 
 </details>

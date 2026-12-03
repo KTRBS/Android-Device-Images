@@ -1,4 +1,14 @@
 {
+  "MONO MO-01K": {
+    "image": "original/ZTE/mo-01k.png",
+    "url": "https://lh3.googleusercontent.com/uZgolTkhfQuvxDRraKLWscXHNSKBxWbovr09Mn0uejJU2Kx0ugKYO6qWHL6d6K-wSb3Yd3jnPe7few",
+    "family": [
+      "MO-01K"
+    ],
+    "aliases": [
+      "ZTE MO-01K"
+    ]
+  },
   "Z-01K": {
     "image": "original/ZTE/z-01k.png",
     "url": "https://lh3.googleusercontent.com/G-xGuKpbR-AVogwBOCqGuXRTRNZh3vQOd46sRqArVJLGbA-OWe4d41ImGNZCGPKs76ZYgV9AfhLK",
