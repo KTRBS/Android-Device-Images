@@ -26,8 +26,9 @@ arrows Fit F-03H
 </details>
 
 <details>
-<summary>Galaxy (16)</summary>
+<summary>Galaxy (17)</summary>
 
+A03  
 A07  
 A5 (2017)  
 A70  
@@ -48,9 +49,10 @@ XCover 5
 </details>
 
 <details>
-<summary>Google (1)</summary>
+<summary>Google (2)</summary>
 
 Pixel 6 Pro  
+Pixel 7 Pro  
 
 </details>
 
@@ -96,9 +98,10 @@ Phone (2a)
 </details>
 
 <details>
-<summary>OPPO (3)</summary>
+<summary>OPPO (4)</summary>
 
 Find X  
+Reno 10  
 Reno 10x Zoom  
 Reno3 Pro  
 
@@ -141,8 +144,9 @@ X300 Pro
 </details>
 
 <details>
-<summary>Xiaomi (8)</summary>
+<summary>Xiaomi (9)</summary>
 
+Mi A1  
 Mi MIX 2S  
 Redmi 3S  
 Redmi A3x  

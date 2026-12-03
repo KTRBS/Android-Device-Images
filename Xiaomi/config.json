@@ -1,4 +1,12 @@
 {
+  "Mi A1": {
+    "image": "original/Xiaomi/mi-a1.png",
+    "url": "https://lh3.googleusercontent.com/QLpEabmwa4Q2bVzLvVdn3fwlbgxdvYs5v8VKI0ynoLg1_sYp3tCFkerNyh2wTXT8ignTzSxiX0k=w100",
+    "family": [
+      "MDG2",
+      "MDI2"
+    ]
+  },
   "Mi MIX 2S": {
     "image": "original/Xiaomi/mix2s.png",
     "url": "https://lh3.googleusercontent.com/Q5ek5F1F-as9sPh_oFxDJQqFER6iTK8s4gqSmLuSuLWBx-oQUH0tZqyqx8dLW176XoUnvQexIWW1",
