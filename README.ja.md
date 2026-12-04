@@ -200,9 +200,10 @@ Redmi Pad Pro
 </details>
 
 <details>
-<summary>Xperia (8)</summary>
+<summary>Xperia (9)</summary>
 
 1 V  
+10 II  
 Ace II  
 X Compact  
 X Performance  
