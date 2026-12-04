@@ -141,9 +141,10 @@ BASIO2
 </details>
 
 <details>
-<summary>TECNO (4)</summary>
+<summary>TECNO (5)</summary>
 
 CAMON 30 Premier 5G  
+CAMON 40 Premier 5G  
 Camon 40  
 POVA 6 Pro  
 POVA Slim 5G  
