@@ -63,10 +63,10 @@
   const app = document.getElementById('app');
   const summary = document.getElementById('summary');
   try {
-    const index = await (await fetch('index.json')).json();
+    const index = await (await fetch('index.json', { cache: 'no-store' })).json();
     let total = 0;
     for (const maker of index.makers) {
-      const cfg = await (await fetch(encodeURIComponent(maker) + '/config.json')).json();
+      const cfg = await (await fetch(encodeURIComponent(maker) + '/config.json', { cache: 'no-store' })).json();
       const names = Object.keys(cfg);
       total += names.length;
       const section = document.createElement('details');
