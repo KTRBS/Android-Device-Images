@@ -1,4 +1,11 @@
 {
+  "AQUOS Crystal 2": {
+    "image": "original/Sharp/aquos-crystal2.png",
+    "url": "https://lh3.googleusercontent.com/EM_pidQ4pD7HGVm-U7jUGkSmhMsGHVreF1SkwAJUHBlHonGw18Zb4oROVhVDAxBg0-Vy1kLcQEzN",
+    "family": [
+      "403SH"
+    ]
+  },
   "AQUOS L2": {
     "image": "original/Sharp/l2.png",
     "url": "https://lh3.googleusercontent.com/k2dfIsM8aPHc4KstYIUzy_Lol9FQMkeBG_jbkmE8YUSts1yUxl2ICSzZ2jmSqF-3xLjYVlhxLFp5=s72",
