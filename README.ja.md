@@ -93,11 +93,16 @@ Nexus 5
 </details>
 
 <details>
-<summary>Nothing (3)</summary>
+<summary>Nothing (8)</summary>
 
 Phone (1)  
+Phone (2)  
 Phone (2a)  
+Phone (2a) Plus  
+Phone (3)  
 Phone (3a)  
+Phone (3a) Lite  
+Phone (3a) Pro  
 
 </details>
 

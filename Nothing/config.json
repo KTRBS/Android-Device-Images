@@ -6,6 +6,13 @@
       "A063"
     ]
   },
+  "Phone (2)": {
+    "image": "original/Nothing/phone2.png",
+    "url": "https://lh3.googleusercontent.com/bHeLk7okJwSrlTHMi_OoodMzWuIY_zRhI_k_aYfXMsX_8Lid7UIb0S_-FleZUFkxW-gvwH_0-eq1",
+    "family": [
+      "A065"
+    ]
+  },
   "Phone (2a)": {
     "image": "original/Nothing/phone2a.png",
     "url": "https://lh3.googleusercontent.com/iFpMJz5aV7uIsKN--Y_bi1jAAaofalU_z2vq2_61E5A5p4qp8k_YLmaQrzc11J4r4vzR4154x3fTKw",
@@ -13,11 +20,39 @@
       "A142"
     ]
   },
+  "Phone (2a) Plus": {
+    "image": "original/Nothing/phone2aplus.png",
+    "url": "https://lh3.googleusercontent.com/VIT6sG7rAsD-KHDN7q7i3HRJsFQ7CeR7qWgVTD-sekz5NPLD2ULZgp3JQtxGDhxSE95cv91avQKW",
+    "family": [
+      "A142P"
+    ]
+  },
+  "Phone (3)": {
+    "image": "original/Nothing/phone3.png",
+    "url": "https://lh3.googleusercontent.com/47wixMaTTgZ4kzh4NYhMXj3CPIVFdNAPl1s6dRAsy-UbVO9HwKeGjASHJlr4RDtHZsMBsVG6yJk",
+    "family": [
+      "A024"
+    ]
+  },
   "Phone (3a)": {
     "image": "original/Nothing/phone3a.png",
     "url": "https://lh3.googleusercontent.com/8wEa59kb7RI17RlA8_Y_yKLThXZ4YqT61A0Po6i_9gumn4Pt1xMH-pu0n-Mg2L-h2cNqMU8eJy01",
     "family": [
       "A059"
+    ]
+  },
+  "Phone (3a) Lite": {
+    "image": "original/Nothing/phone3alite.png",
+    "url": "https://lh3.googleusercontent.com/UMoOjy4vgytDzhHb29ZXT2w0SfQCxMQtAF6XZxOBNo3yusc2pWdRydHXDh4xbspap1p2pIXrYGoZ",
+    "family": [
+      "A001T"
+    ]
+  },
+  "Phone (3a) Pro": {
+    "image": "original/Nothing/phone3apro.png",
+    "url": "https://lh3.googleusercontent.com/xYtRaGQNNXwsTL8CGT0uLVzox6AXZo1-VBXEy0zwhf79j9LJCjK3l2uhy7BVgt-NgH29i85-CGU",
+    "family": [
+      "A059P"
     ]
   }
 }
