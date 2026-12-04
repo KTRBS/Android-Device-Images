@@ -1,4 +1,14 @@
 {
+  "Xperia 1 V": {
+    "image": "original/Sony/xperia1v.png",
+    "url": "https://lh3.googleusercontent.com/JuVfvxyfMb7PrbK8H9tP1-NxYCSrxIjmdB8Mf6HMKxCgo-b0CP0qGOiel5tR_cExSkuBZwVd7b6e",
+    "family": [
+      "SO-51D",
+      "SOG10",
+      "A201SO",
+      "XQ-DQ44"
+    ]
+  },
   "Xperia Ace II": {
     "image": "original/Sony/ace2.png",
     "url": "https://lh3.googleusercontent.com/ZtRNOnuCSLnTxIbUJ23_-XfSLFsUHQmZuxGHjrbFvt2_EUpap29Y5gBHI9DDM-MkbBHskcf5I64T",

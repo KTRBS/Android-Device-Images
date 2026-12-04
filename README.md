@@ -100,11 +100,12 @@ Phone (2a)
 </details>
 
 <details>
-<summary>OPPO (4)</summary>
+<summary>OPPO (5)</summary>
 
 Find X  
 Reno 10  
 Reno 10x Zoom  
+Reno 9A  
 Reno3 Pro  
 
 </details>
@@ -161,8 +162,9 @@ Pad 5
 </details>
 
 <details>
-<summary>Xperia (7)</summary>
+<summary>Xperia (8)</summary>
 
+1 V  
 Ace II  
 X Compact  
 X Performance  
