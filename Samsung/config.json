@@ -8,13 +8,6 @@
       "SM-A035G"
     ]
   },
-  "Galaxy A07": {
-    "image": "original/Samsung/a07.png",
-    "url": "https://lh3.googleusercontent.com/zdkEKnJCS9j6UZvZtVW-h_ulZaF85cwXs6w4NBhifGOih8p1GW6YM8TLZxRPUd_fER0mHe5q2Crp=s96",
-    "family": [
-      "SM-A075F"
-    ]
-  },
   "Galaxy A5 (2017)": {
     "image": "original/Samsung/a5-2017.png",
     "url": "https://lh3.googleusercontent.com/n4FSRepM051wVKjJRcYjFov9NevFfo7flGHyIHdUCWp88d1ivWgxn5cokVJuZPRyGIYTaPAzGpza=w100",
@@ -24,6 +17,13 @@
       "SM-A520L",
       "SM-A520S",
       "SM-A520W"
+    ]
+  },
+  "Galaxy A07": {
+    "image": "original/Samsung/a07.png",
+    "url": "https://lh3.googleusercontent.com/zdkEKnJCS9j6UZvZtVW-h_ulZaF85cwXs6w4NBhifGOih8p1GW6YM8TLZxRPUd_fER0mHe5q2Crp=s96",
+    "family": [
+      "SM-A075F"
     ]
   },
   "Galaxy A70": {
@@ -63,6 +63,20 @@
       "SM-N950U",
       "SM-N950U1",
       "SM-N950W"
+    ]
+  },
+  "Galaxy S8": {
+    "image": "original/Samsung/s8.png",
+    "url": "https://lh3.googleusercontent.com/05r0yPMGNnmgxgOop_j5jn85arZO-Xgr0a7OrKLzv5XD7jarBHDAHmq_nEubDs0PEJH6beX4bBbl",
+    "family": [
+      "SC-02J",
+      "SCV36",
+      "SM-G9500",
+      "SM-G950F",
+      "SM-G950N",
+      "SM-G950U",
+      "SM-G950U1",
+      "SM-G950W"
     ]
   },
   "Galaxy S10": {
@@ -182,20 +196,6 @@
       "SM-X810N",
       "SM-X816B",
       "SM-X816N"
-    ]
-  },
-  "Galaxy S8": {
-    "image": "original/Samsung/s8.png",
-    "url": "https://lh3.googleusercontent.com/05r0yPMGNnmgxgOop_j5jn85arZO-Xgr0a7OrKLzv5XD7jarBHDAHmq_nEubDs0PEJH6beX4bBbl",
-    "family": [
-      "SC-02J",
-      "SCV36",
-      "SM-G9500",
-      "SM-G950F",
-      "SM-G950N",
-      "SM-G950U",
-      "SM-G950U1",
-      "SM-G950W"
     ]
   },
   "Galaxy XCover 5": {

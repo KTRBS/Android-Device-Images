@@ -30,8 +30,8 @@ arrows Fit F-03H
 <summary>Galaxy (17)</summary>
 
 A03  
-A07  
 A5 (2017)  
+A07  
 A70  
 J3 (2017)  
 Note 8  
@@ -60,8 +60,8 @@ Pixel 7 Pro
 <details>
 <summary>Honor (3)</summary>
 
-10  
 9  
+10  
 90  
 
 </details>
@@ -103,10 +103,10 @@ Phone (2a)
 <summary>OPPO (5)</summary>
 
 Find X  
+Reno3 Pro  
+Reno 9A  
 Reno 10  
 Reno 10x Zoom  
-Reno 9A  
-Reno3 Pro  
 
 </details>
 
@@ -151,13 +151,13 @@ X300 Pro
 
 Mi A1  
 Mi MIX 2S  
+Pad 5  
 Redmi 3S  
 Redmi A3x  
 Redmi Note 10 Pro  
 Redmi Note 14 5G  
 Redmi Note 14 Pro+ 5G  
 Redmi Pad Pro  
-Pad 5  
 
 </details>
 
@@ -168,8 +168,8 @@ Pad 5
 Ace II  
 X Compact  
 X Performance  
-XZ Premium  
 XZ1  
+XZ Premium  
 XZs  
 Z5  
 

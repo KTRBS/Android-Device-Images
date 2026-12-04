@@ -35,16 +35,6 @@
       "SOV33"
     ]
   },
-  "Xperia XZ Premium": {
-    "image": "original/Sony/xz-premium.png",
-    "url": "https://lh3.googleusercontent.com/iEA7N3CkjbVvqddNy2JypJTZea039oUJtmLYX6VtOBiXEQa8YP9QOKfsreacy4kKJYq3v_4bNIoREQ",
-    "family": [
-      "G8141",
-      "G8142",
-      "G8143",
-      "SO-04J"
-    ]
-  },
   "Xperia XZ1": {
     "image": "original/Sony/xz1.png",
     "url": "https://lh3.googleusercontent.com/8n-iD3MlS52Sc1Uq6qLWnnXJbujC-Le4n0V3wXKy-s9FW9-Po8qAxRJC4dt05lC0V2jTYYeiQoqe",
@@ -55,6 +45,16 @@
       "G8343",
       "SO-01K",
       "SOV36"
+    ]
+  },
+  "Xperia XZ Premium": {
+    "image": "original/Sony/xz-premium.png",
+    "url": "https://lh3.googleusercontent.com/iEA7N3CkjbVvqddNy2JypJTZea039oUJtmLYX6VtOBiXEQa8YP9QOKfsreacy4kKJYq3v_4bNIoREQ",
+    "family": [
+      "G8141",
+      "G8142",
+      "G8143",
+      "SO-04J"
     ]
   },
   "Xperia XZs": {
