@@ -26,6 +26,15 @@
       "SM-A075F"
     ]
   },
+  "Galaxy A10": {
+    "image": "original/Samsung/a10.png",
+    "url": "https://lh3.googleusercontent.com/BxmlvRLUPtGeQVaqDlrqTSTiDZBx9hRM996H9Lqb-tnvjyvFALMDFvfkSTs51X0cadFT-g0X1ZI",
+    "family": [
+      "SM-A105F",
+      "SM-A105G",
+      "SM-A105M"
+    ]
+  },
   "Galaxy A70": {
     "image": "original/Samsung/a70.png",
     "url": "https://lh3.googleusercontent.com/AeI33YcV9h_6TLKHjP9KB3VAAvo7ppZClowLJcDoOkLh8wDrqgILaxyOG53t-_42Q2H2BxKkXXw",
@@ -94,6 +103,15 @@
       "SM-G973W"
     ]
   },
+  "Galaxy S10e": {
+    "image": "original/Samsung/s10e.png",
+    "url": "https://lh3.googleusercontent.com/ONJUmN4bjAMUTHe2LXEJa2mXHnk-1qX7DQovFYVhId_ifQF-5y4EGNWBLHDfCkZKRVexnKTnUv0I8g",
+    "family": [
+      "SM-G970F",
+      "SM-G970U",
+      "SM-G970N"
+    ]
+  },
   "Galaxy S10+": {
     "image": "original/Samsung/s10plus.png",
     "url": "https://lh3.googleusercontent.com/1x1oedkl5-XhHvTGYz3wsRjmeZ4wxrm_Tl9Vwe4k0xaBjHm2oLOP9KcqchSU_nL9QPnDLvLhzQhlaQ",
@@ -158,6 +176,24 @@
       "SM-G990U",
       "SM-G990U1",
       "SM-G990W"
+    ]
+  },
+  "Galaxy S21 Ultra": {
+    "image": "original/Samsung/s21ultra.png",
+    "url": "https://lh3.googleusercontent.com/7WUVU79a6FKNQz5QUjdx3Rct_QbXGb_MxxTocNfTibHyhJ5p8dfWa0IP-5FuC4Jq5gPtevgkubjUVQ",
+    "family": [
+      "SM-G998B",
+      "SM-G998U",
+      "SM-G998N"
+    ]
+  },
+  "Galaxy S22": {
+    "image": "original/Samsung/s22.png",
+    "url": "https://lh3.googleusercontent.com/Cu0B5EpcIV5x0fEgDVv0QHnfk0fnaoL4zXbAsb9b28yWFmWULeh1Rg5J4S6-LR2FcexkA1qoB3KO",
+    "family": [
+      "SM-S901B",
+      "SM-S901U",
+      "SM-S901N"
     ]
   },
   "Galaxy S22 Ultra": {

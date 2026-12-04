@@ -27,21 +27,25 @@ arrows Fit F-03H
 </details>
 
 <details>
-<summary>Galaxy (17)</summary>
+<summary>Galaxy (21)</summary>
 
 A03  
 A5 (2017)  
 A07  
+A10  
 A70  
 J3 (2017)  
 Note 8  
 S8  
 S10  
+S10e  
 S10+  
 S10+ Olympic Games Edition  
 S20 FE  
 S21  
 S21 FE  
+S21 Ultra  
+S22  
 S22 Ultra  
 S24 FE  
 Tab S9+  
@@ -93,7 +97,14 @@ Nexus 5
 </details>
 
 <details>
-<summary>Nothing (8)</summary>
+<summary>Motorola (1)</summary>
+
+moto g05  
+
+</details>
+
+<details>
+<summary>Nothing (10)</summary>
 
 Phone (1)  
 Phone (2)  
@@ -103,6 +114,8 @@ Phone (3)
 Phone (3a)  
 Phone (3a) Lite  
 Phone (3a) Pro  
+CMF Phone 1  
+CMF Phone 2 Pro  
 
 </details>
 
@@ -170,10 +183,11 @@ X300 Pro
 </details>
 
 <details>
-<summary>Xiaomi (9)</summary>
+<summary>Xiaomi (10)</summary>
 
 Mi A1  
 Mi MIX 2S  
+17T Pro  
 Pad 5  
 Redmi 3S  
 Redmi A3x  

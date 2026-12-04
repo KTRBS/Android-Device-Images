@@ -54,5 +54,19 @@
     "family": [
       "A059P"
     ]
+  },
+  "CMF Phone 1": {
+    "image": "original/Nothing/cmfphone1.png",
+    "url": "https://lh3.googleusercontent.com/vVg4RX4pv-6DaJTTMzcbb86RxjyD36gut7-qT1HT19ayArbj-AVKhe6nc_hUkUrWuhbGQD1crIo_FQ",
+    "family": [
+      "A015"
+    ]
+  },
+  "CMF Phone 2 Pro": {
+    "image": "original/Nothing/cmfphone2pro.png",
+    "url": "https://lh3.googleusercontent.com/EjQghkTqqg4HRiXO8wgfp1X3lF8l1t9AtY574EUtlN4En9fem3eh5WKCoSiB2uoD5UZrzMDXuc7lrw",
+    "family": [
+      "A001"
+    ]
   }
 }
