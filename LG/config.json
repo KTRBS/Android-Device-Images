@@ -9,5 +9,16 @@
     "aliases": [
       "G8X ThinQ"
     ]
+  },
+  "LG Nexus 5": {
+    "image": "original/LG/nexus5.png",
+    "url": "https://lh3.ggpht.com/qxU0oYP3cwwYZMG_xkfwOQE2yVzFIbKaE1xxkBtA9UBncP6XyItLc85-cTLtFA_lZNHmMH7Pxdo",
+    "family": [
+      "LG-D820",
+      "LG-D821"
+    ],
+    "aliases": [
+      "Nexus 5"
+    ]
   }
 }

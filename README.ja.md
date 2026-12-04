@@ -85,9 +85,10 @@ Android One S2
 </details>
 
 <details>
-<summary>LG (1)</summary>
+<summary>LG (2)</summary>
 
 G8X ThinQ  
+Nexus 5  
 
 </details>
 
