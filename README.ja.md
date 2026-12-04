@@ -93,9 +93,11 @@ Nexus 5
 </details>
 
 <details>
-<summary>Nothing (1)</summary>
+<summary>Nothing (3)</summary>
 
+Phone (1)  
 Phone (2a)  
+Phone (3a)  
 
 </details>
 
