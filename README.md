@@ -168,8 +168,8 @@ Redmi Pad Pro
 Ace II  
 X Compact  
 X Performance  
-XZ1  
 XZ Premium  
+XZ1  
 XZs  
 Z5  
 
