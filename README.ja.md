@@ -140,6 +140,13 @@ BASIO2
 </details>
 
 <details>
+<summary>TECNO (1)</summary>
+
+POVA Slim 5G  
+
+</details>
+
+<details>
 <summary>Vivo (1)</summary>
 
 X300 Pro  
