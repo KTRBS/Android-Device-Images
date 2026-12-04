@@ -140,8 +140,9 @@ BASIO2
 </details>
 
 <details>
-<summary>TECNO (1)</summary>
+<summary>TECNO (2)</summary>
 
+Camon 40  
 POVA Slim 5G  
 
 </details>
