@@ -100,9 +100,10 @@ Phone (2a)
 </details>
 
 <details>
-<summary>OPPO (5)</summary>
+<summary>OPPO (6)</summary>
 
 Find X  
+Reno3 A  
 Reno3 Pro  
 Reno 9A  
 Reno 10  
@@ -140,9 +141,10 @@ BASIO2
 </details>
 
 <details>
-<summary>TECNO (2)</summary>
+<summary>TECNO (3)</summary>
 
 Camon 40  
+POVA 6 Pro  
 POVA Slim 5G  
 
 </details>
