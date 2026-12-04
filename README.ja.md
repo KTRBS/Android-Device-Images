@@ -183,7 +183,7 @@ X300 Pro
 </details>
 
 <details>
-<summary>Xiaomi (10)</summary>
+<summary>Xiaomi (11)</summary>
 
 Mi A1  
 Mi MIX 2S  
@@ -192,6 +192,7 @@ Pad 5
 Redmi 3S  
 Redmi A3x  
 Redmi Note 10 Pro  
+Redmi Note 11 Pro 5G  
 Redmi Note 14 5G  
 Redmi Note 14 Pro+ 5G  
 Redmi Pad Pro  
