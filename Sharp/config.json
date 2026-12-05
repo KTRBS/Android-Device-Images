@@ -128,6 +128,13 @@
       "A505SH"
     ]
   },
+  "AQUOS wish": {
+    "image": "original/Sharp/wish.png",
+    "url": "https://lh3.googleusercontent.com/p6yQW-HBhDAvGnWQ7-CUROWWJTBspZCGaF8g93Oh0aBz8VU5ySShnD1VWWe_ftc_EyhZHyqYY1NQ=s72",
+    "family": [
+      "A103SH"
+    ]
+  },
   "AQUOS wish2": {
     "image": "original/Sharp/wish2.png",
     "url": "https://lh3.googleusercontent.com/iBzJkVagEeNnjJEkTqzsGHJFHLR54IujCUEs8thUpcT9Ko0VldmdIj6TsCCeCk_VUrNM547vy1k",
@@ -150,6 +157,13 @@
     "url": "https://lh3.googleusercontent.com/zzPjjNX8S2Kx83k-eR354kO564Kgrl8C5g0tEma0PLwEIEHRpmIbFqSwuE9cGtSgYhH48-J0cbOW=s72",
     "family": [
       "A402SH"
+    ]
+  },
+  "AQUOS wish6": {
+    "image": "original/Sharp/wish6.png",
+    "url": "https://lh3.googleusercontent.com/3_9OokixIbDbMEyG0wJqI30MQ5i5pfPxb35FMBgtKwkpUfcbUEjL2n1JpwkWT---fBnTGL6ItG-EwA",
+    "family": [
+      "A603SH"
     ]
   },
   "AQUOS zero2": {
