@@ -1,10 +1,72 @@
 {
+  "Pixel 4 XL": {
+    "image": "original/Google/pixel4xl.png",
+    "url": "https://lh3.googleusercontent.com/QPc0lMqkWTPy-vCxQA_3LcWtMmjoKvST_ZIRMJrecyEY7NPSWhubGtlc9tDJpFHocZnvWomNb0ceNw=s72",
+    "family": [
+      "G020P",
+      "G020Q",
+      "G020J"
+    ]
+  },
+  "Pixel 4a": {
+    "image": "original/Google/pixel4a.png",
+    "url": "https://lh3.googleusercontent.com/1UcEIotCRVEkSz7R2KBR42Th_ExvgyqVuom7rhnhc4vuIFgBwEqhS5-LMcPZMDBSWqEZn60MQAa8=s72",
+    "family": [
+      "G025J",
+      "G025M",
+      "G025N"
+    ]
+  },
+  "Pixel 5": {
+    "image": "original/Google/pixel5.png",
+    "url": "https://lh3.googleusercontent.com/yTrlQMFILGX8Y1yKlsZYMxsLeQjPzOiNMXH7b5do5k4L7gnYl0qYLEg_JxvG0TmRt9kzlJNu_-8=s72",
+    "family": [
+      "GD1YQ",
+      "GTT9Q",
+      "G5NZ6"
+    ]
+  },
+  "Pixel 5a": {
+    "image": "original/Google/pixel5a.png",
+    "url": "https://lh3.googleusercontent.com/OIntT-UnjiId-1aTGSRMoE5cah1EqMloOJq5pWIpsW9rEBsvbKnJfteyPmOqF_vwXm1z_W1mCv8=s72",
+    "family": [
+      "G1F8F",
+      "G4S1M"
+    ]
+  },
+  "Pixel 6": {
+    "image": "original/Google/pixel6.png",
+    "url": "https://lh3.googleusercontent.com/NHjiDpnVPpfRgpXRroEWwojXOXrnu_V04k5Hpw0_1QmDvcjk5jtdEvJDC8zoL20dz0839Vhy9ow=s72",
+    "family": [
+      "GB7N6",
+      "G9S9B",
+      "GR1YH"
+    ]
+  },
   "Pixel 6 Pro": {
     "image": "original/Google/pixel6pro.png",
     "url": "https://lh3.googleusercontent.com/QlUpssMaxag8S_ZOn1N_iWBgOWHxXPPasp7EIYpkZVhYVW8OEkrLZvJ5jkZWEv-Czu_X5uQh4dcq",
     "family": [
       "G8VOU",
       "GLU0G"
+    ]
+  },
+  "Pixel 6a": {
+    "image": "original/Google/pixel6a.png",
+    "url": "https://lh3.googleusercontent.com/vQ4M2Lgw_WZwRP-3AsgfT6yTjz_x5CO1vxcaPbQPrJHVbLPi9ijUzTc_HFlBZOHtFjOndebexPw=s72",
+    "family": [
+      "GB62Z",
+      "GX7AS",
+      "GB17L"
+    ]
+  },
+  "Pixel 7": {
+    "image": "original/Google/pixel7.png",
+    "url": "https://lh3.googleusercontent.com/0m1WCY9GpKqdyC_gg2pOOB-9YRLRWmxV97QHYsSxenEvJRzSUpBRPhxXyoGSHIboCItCgT5VOFK1=s72",
+    "family": [
+      "GVU6C",
+      "GQML3",
+      "GO3BM"
     ]
   },
   "Pixel 7 Pro": {
@@ -16,6 +78,15 @@
       "GFE4J"
     ]
   },
+  "Pixel 7a": {
+    "image": "original/Google/pixel7a.png",
+    "url": "https://lh3.googleusercontent.com/U-GToW5yqIO-PwdGaJaRsyE9c-6F0HdbTN3lE1RPd1yQccxGJdtlGj1UVqTvubXNyi6IfFaJbj94=s72",
+    "family": [
+      "GHL1X",
+      "G0DZQ",
+      "G82U8"
+    ]
+  },
   "Pixel 8a": {
     "image": "original/Google/pixel8a.png",
     "url": "https://lh3.googleusercontent.com/ob_Uiw0VN1PkSOlaJW0OaGijG0RdJV8FIuHG1-boPsEcnee6DAAuGHHWZVA3BeASw2ZPiJwmdcM=s72",
@@ -24,6 +95,53 @@
       "G6GPR",
       "G8HHN",
       "G576D"
+    ]
+  },
+  "Pixel 9": {
+    "image": "original/Google/pixel9.png",
+    "url": "https://lh3.googleusercontent.com/VFLWtB5AnehhKtT2ScpI12BnZ1WXSryh11NOBkYD2DAGTJt2mMC1ZenUVP5BsGoiYwbZ9FkBzdXS=s72",
+    "family": [
+      "GUR25",
+      "GPJ41"
+    ]
+  },
+  "Pixel 9 Pro": {
+    "image": "original/Google/pixel9pro.png",
+    "url": "https://lh3.googleusercontent.com/3Q_f6pVtaCnuI_zptGxBySrHodtZ2xcTVfPeMr1V1s1iyJjhaAtGdLX_VdKoY4FBbo15bpjWnsVA=s72",
+    "family": [
+      "GR83Y",
+      "GEC77"
+    ]
+  },
+  "Pixel 9 Pro XL": {
+    "image": "original/Google/pixel9proxl.png",
+    "url": "https://lh3.googleusercontent.com/JblegZmgsCWrWt4KVoPz7X-9eNZ11WoK113QdlA3U6NzPBiR42Ukdt5aMJidFtb0j9kTglltJfR0=s72",
+    "family": [
+      "GGX8B",
+      "GWVK6"
+    ]
+  },
+  "Pixel 9 Pro Fold": {
+    "image": "original/Google/pixel9profold.png",
+    "url": "https://lh3.googleusercontent.com/dfhBj0T_wyl4qqYgqthNzV1oBiicXqbFLISFZXhRDMRews-YL_WtDiiGrgofdNA8_HZRuuNeJWv3CA=s72",
+    "family": [
+      "GGH2X",
+      "GC15S"
+    ]
+  },
+  "Pixel 10": {
+    "image": "original/Google/pixel10.png",
+    "url": "https://lh3.googleusercontent.com/r_p9r4HmwjqmntvC07NYzFIRf_JA36pArp1k7PPgPLf6mrxK7BGr0SauwSNaIIU9fvX7g9LTEnDB=s72",
+    "family": [
+      "GEHN3",
+      "GKWS6"
+    ]
+  },
+  "Pixel 10 Pro Fold": {
+    "image": "original/Google/pixel10profold.png",
+    "url": "https://lh3.googleusercontent.com/kfRRoTNrmmpxhBXO0TW84E_nL0y0HdfvRi38Q8ZNQBgu-j78Zkmr6YEC_DO34qxCP1C3xY1NBtrTRQ=s72",
+    "family": [
+      "GUHU9"
     ]
   }
 }

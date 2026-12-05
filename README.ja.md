@@ -56,11 +56,25 @@ XCover 5
 </details>
 
 <details>
-<summary>Google (3)</summary>
+<summary>Google (17)</summary>
 
+Pixel 4 XL  
+Pixel 4a  
+Pixel 5  
+Pixel 5a  
+Pixel 6  
 Pixel 6 Pro  
+Pixel 6a  
+Pixel 7  
 Pixel 7 Pro  
+Pixel 7a  
 Pixel 8a  
+Pixel 9  
+Pixel 9 Pro  
+Pixel 9 Pro XL  
+Pixel 9 Pro Fold  
+Pixel 10  
+Pixel 10 Pro Fold  
 
 </details>
 
