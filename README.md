@@ -174,13 +174,15 @@ Hand
 </details>
 
 <details>
-<summary>Sharp (30)</summary>
+<summary>Sharp (34)</summary>
 
 AQUOS Crystal 2  
 AQUOS L2  
 AQUOS R3  
 AQUOS R5G  
+AQUOS R6  
 AQUOS R7  
+AQUOS R8  
 AQUOS R9  
 AQUOS R9 pro  
 AQUOS R10  
@@ -190,7 +192,9 @@ AQUOS sense2
 AQUOS sense3 lite  
 AQUOS sense4  
 AQUOS sense5G  
+AQUOS sense6  
 AQUOS sense7 plus  
+AQUOS sense8  
 AQUOS sense9  
 AQUOS sense10  
 AQUOS wish  

@@ -31,6 +31,14 @@
       "SHG01"
     ]
   },
+  "AQUOS R6": {
+    "image": "original/Sharp/r6.png",
+    "url": "https://lh3.googleusercontent.com/MUOR5WiNjSVqdnN3KrnphqaoiIWzoVcTubSPId2ejrxRDmNKjUdrWB8HzVuU_G739vlPTGOGiuBH=s72",
+    "family": [
+      "A101SH",
+      "SH-51B"
+    ]
+  },
   "AQUOS R7": {
     "image": "original/Sharp/r7.png",
     "url": "https://lh3.googleusercontent.com/nDdosGuvBg7ziP0fJMK0n56MzwBB3XSaYri7l9O2-6FfMZYeO4KRrk9lH3tYGQEEb7eBokveXH1C",
@@ -38,6 +46,13 @@
       "A202SH",
       "SH-52C",
       "SHG07"
+    ]
+  },
+  "AQUOS R8": {
+    "image": "original/Sharp/r8.png",
+    "url": "https://lh3.googleusercontent.com/_AXtQb5I1dzMVSPoWLkkFEHFRgduE-qWSD8ayeJ2zA9neAvWSkrN2BqyShKt0PlxEjwMN5kaAuUV=s72",
+    "family": [
+      "SH-52D"
     ]
   },
   "AQUOS R9": {
@@ -107,11 +122,25 @@
       "A004SH"
     ]
   },
+  "AQUOS sense6": {
+    "image": "original/Sharp/sense6.png",
+    "url": "https://lh3.googleusercontent.com/a16ZA5rXSaiIll9Rv9sH9Xz4O9sFn6P6pVgxcFwz2E1351kxGIHKLIH-WCinBeXleQ2NiTYCstE=s72",
+    "family": [
+      "SH-54B"
+    ]
+  },
   "AQUOS sense7 plus": {
     "image": "original/Sharp/sense7plus.png",
     "url": "https://lh3.googleusercontent.com/XzJe0cg6fg8u15YAmvpTApdqqJeplFVG94jse9pkUPo3KE4YWBF94yOAhh5r517Rbq26KWovhTc8=s72",
     "family": [
       "A208SH"
+    ]
+  },
+  "AQUOS sense8": {
+    "image": "original/Sharp/sense8.png",
+    "url": "https://lh3.googleusercontent.com/NabCGD5QLm68mF202ZKYxYqns_WM19DE_CcQLhPG0AHgejASfFv0TC35y_O4tfbogRolRclRqjc93Q=s72",
+    "family": [
+      "SH-54D"
     ]
   },
   "AQUOS sense9": {
