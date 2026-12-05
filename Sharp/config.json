@@ -13,6 +13,32 @@
       "SH-L02"
     ]
   },
+  "AQUOS R": {
+    "image": "original/Sharp/r.png",
+    "url": "https://lh3.googleusercontent.com/hXBETC0tIQOv_B5KWc8pAZQDx0u_cABSzKcKIyqi1KtM5OCS1kGTuaUIEJ5nTviGE1MvaTlhvku-jA=s72",
+    "family": [
+      "SH-03J",
+      "605SH",
+      "SHV39"
+    ]
+  },
+  "AQUOS R2": {
+    "image": "original/Sharp/r2.png",
+    "url": "https://lh3.googleusercontent.com/a-UkZJXIaIJdfT30CkVB1GF4dWCPWC6jzXCr8d3Wu3-aFMRjYpVpcV0eVMwFeI7p0GWXRvQVmRs=s72",
+    "family": [
+      "SH-03K",
+      "706SH",
+      "SHV42"
+    ]
+  },
+  "AQUOS R2 compact": {
+    "image": "original/Sharp/r2compact.png",
+    "url": "https://lh3.googleusercontent.com/_2e2arU6fh1ey7fI0n_7fAQBVZnnuYxmXgfkjv5klWS_n4LpnxZEDaNJQGHbRxZ_OrWDEA93JnW_=s72",
+    "family": [
+      "SH-M09",
+      "803SH"
+    ]
+  },
   "AQUOS R3": {
     "image": "original/Sharp/r3.png",
     "url": "https://lh3.googleusercontent.com/I0sat_vrlyDY6GuvDsltX0pQpcTYrsC4FxPcEhyhHizXdGrp5CSSfrE1nq6dv3lJ0pOGzN95zco9=s72",
@@ -105,6 +131,15 @@
     "url": "https://lh3.googleusercontent.com/qUHkUuL-rHSaLT0YyGER_opeNod0w3qGG4qyuZpoHujCPfBF3QjHNCl6ACNBZyDaHiryAcqZSIvQ=s72",
     "family": [
       "SH-RM12"
+    ]
+  },
+  "AQUOS sense3 plus": {
+    "image": "original/Sharp/sense3plus.png",
+    "url": "https://lh3.googleusercontent.com/ShwqL_Ma7ckWtSoJ8gi5aWNzw7PrOIPmJWBWb6DxmofnLNO3oJnOVtsxYsKW2FU-M-kTy4aFCKdBFg=s72",
+    "family": [
+      "901SH",
+      "SH-M11",
+      "SH-RM11"
     ]
   },
   "AQUOS sense4": {
