@@ -40,6 +40,34 @@
       "SHG07"
     ]
   },
+  "AQUOS R9": {
+    "image": "original/Sharp/r9.png",
+    "url": "https://lh3.googleusercontent.com/BZ5LkjzuV75y_zmMRUAMoUlLUb-rB1JHw91WjUDHj8GcvvBzh4cMgG_Ke32TOgWIElVlVvflgV7gHg=s72",
+    "family": [
+      "A401SH"
+    ]
+  },
+  "AQUOS R9 pro": {
+    "image": "original/Sharp/r9pro.png",
+    "url": "https://lh3.googleusercontent.com/6c70z65ZmrMD_zz6T91HshnpXfh0V8L1E78CqTHu4_OK412Y3L9UWRVDW7gCSCkAJ3spCbpyOzrv8g=s72",
+    "family": [
+      "A504SH"
+    ]
+  },
+  "AQUOS R10": {
+    "image": "original/Sharp/r10.png",
+    "url": "https://lh3.googleusercontent.com/vlCPZzQlLnyAnPYwnXDLgdkw7PkMHEyRYmVIJDzR73oMsbCwk2bMhF5gX1VghTkIufrERUndjyxL=s72",
+    "family": [
+      "A501SH"
+    ]
+  },
+  "AQUOS R11": {
+    "image": "original/Sharp/r11.png",
+    "url": "https://lh3.googleusercontent.com/u2FtUPe92OvWbqC5jwiXL8MX54dJSSPBB-RrHhU3pmZ1ZoKLZma4A0UJgq4iZdovxaxJhSoPZGQK1w=s72",
+    "family": [
+      "A602SH"
+    ]
+  },
   "AQUOS sense": {
     "image": "original/Sharp/sense.png",
     "url": "https://lh3.googleusercontent.com/kGiKcBle2pwQZpkYTWw4ZQOt9bH1ZzirMYxo7X1MnZEJNd5WMbXGk27barWf5jAPerRSJx4yCdk=s72",
@@ -72,6 +100,34 @@
       "SH-M15"
     ]
   },
+  "AQUOS sense5G": {
+    "image": "original/Sharp/sense5g.png",
+    "url": "https://lh3.googleusercontent.com/qi5CNEKwVqUh6kghDYQO3NJ5so-OkG5fENItI1KhJ4v3ZU3lu7W54gfqpL4B6rw5U-lLIgMswWM=s72",
+    "family": [
+      "A004SH"
+    ]
+  },
+  "AQUOS sense7 plus": {
+    "image": "original/Sharp/sense7plus.png",
+    "url": "https://lh3.googleusercontent.com/XzJe0cg6fg8u15YAmvpTApdqqJeplFVG94jse9pkUPo3KE4YWBF94yOAhh5r517Rbq26KWovhTc8=s72",
+    "family": [
+      "A208SH"
+    ]
+  },
+  "AQUOS sense9": {
+    "image": "original/Sharp/sense9.png",
+    "url": "https://lh3.googleusercontent.com/nlDXmaXhxxlNEBZw_R6Kjkp7CniD8f6CXZtaJqlLcm06OkdMKaSedmnDNs04P6xiq41qVJxRkF0=s72",
+    "family": [
+      "A405SH"
+    ]
+  },
+  "AQUOS sense10": {
+    "image": "original/Sharp/sense10.png",
+    "url": "https://lh3.googleusercontent.com/UcgItxUXqeK7yZqwMUvzny0L5Q7Ff3ETgfFw66IZI96vC-MSgj-DXAXllDJ8TlRSz63MDimoNA0=s72",
+    "family": [
+      "A505SH"
+    ]
+  },
   "AQUOS wish2": {
     "image": "original/Sharp/wish2.png",
     "url": "https://lh3.googleusercontent.com/iBzJkVagEeNnjJEkTqzsGHJFHLR54IujCUEs8thUpcT9Ko0VldmdIj6TsCCeCk_VUrNM547vy1k",
@@ -89,6 +145,13 @@
       "SH-M25"
     ]
   },
+  "AQUOS wish4": {
+    "image": "original/Sharp/wish4.png",
+    "url": "https://lh3.googleusercontent.com/zzPjjNX8S2Kx83k-eR354kO564Kgrl8C5g0tEma0PLwEIEHRpmIbFqSwuE9cGtSgYhH48-J0cbOW=s72",
+    "family": [
+      "A402SH"
+    ]
+  },
   "AQUOS zero2": {
     "image": "original/Sharp/zero2.png",
     "url": "https://lh3.googleusercontent.com/CAuEdY60hbb-RTn2yzTYHyOoZ5qged1ykAr3HsfhLQlO_BXcdlnTUsk-HFJHqIL9J6LnvRrm-39K",
@@ -97,6 +160,13 @@
       "SH-01M",
       "SH-M13",
       "SHV47"
+    ]
+  },
+  "AQUOS zero6": {
+    "image": "original/Sharp/zero6.png",
+    "url": "https://lh3.googleusercontent.com/VQFPPS8dQ_Rk24hTrwR6aXIJ3rEtWPT_RnKLEmBiaI7ez8yuB-nU_ZBHv44skQ17O7S4VcJve7Pv=s72",
+    "family": [
+      "A102SH"
     ]
   },
   "BASIO2": {
@@ -125,6 +195,20 @@
     "url": "https://lh3.googleusercontent.com/JjALJhumHtA9r6iDFPVUoZxgu07Kw2PTQXh-iEGTSKzXM8YIC6irEX-Q8qHWXFXPKXGhm8mbESo3Hw",
     "family": [
       "A001SH"
+    ]
+  },
+  "シンプルスマホ6": {
+    "image": "original/Sharp/simple6.png",
+    "url": "https://lh3.googleusercontent.com/ZNq6ST4ZBzz8gaS3H4UhEtZmidKsH1yO_NJ85QIuQ95fWefjCNm7O3C-Fi76-Y3oPtWVBx_saaPI6w=s72",
+    "family": [
+      "A201SH"
+    ]
+  },
+  "シンプルスマホ7": {
+    "image": "original/Sharp/simple7.png",
+    "url": "https://lh3.googleusercontent.com/rC6l4EWQZI9xjRBpcG2tlCcYL0kanTaiaeLFGsH508u4452iuBhY0ul7uUdRm6P5rr2Hs_X-Eb-X=s72",
+    "family": [
+      "A404SH"
     ]
   }
 }

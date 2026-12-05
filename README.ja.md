@@ -174,24 +174,36 @@ Hand
 </details>
 
 <details>
-<summary>Sharp (16)</summary>
+<summary>Sharp (28)</summary>
 
 AQUOS Crystal 2  
 AQUOS L2  
 AQUOS R3  
 AQUOS R5G  
 AQUOS R7  
+AQUOS R9  
+AQUOS R9 pro  
+AQUOS R10  
+AQUOS R11  
 AQUOS sense  
 AQUOS sense2  
 AQUOS sense3 lite  
 AQUOS sense4  
+AQUOS sense5G  
+AQUOS sense7 plus  
+AQUOS sense9  
+AQUOS sense10  
 AQUOS wish2  
 AQUOS wish3  
+AQUOS wish4  
 AQUOS zero2  
+AQUOS zero6  
 BASIO2  
 シンプルスマホ3  
 シンプルスマホ4  
 シンプルスマホ5  
+シンプルスマホ6  
+シンプルスマホ7  
 
 </details>
 
