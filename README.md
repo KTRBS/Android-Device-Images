@@ -56,7 +56,7 @@ XCover 5
 </details>
 
 <details>
-<summary>Google (25)</summary>
+<summary>Google (28)</summary>
 
 Pixel 3a  
 Pixel 3a XL  
@@ -72,6 +72,8 @@ Pixel 6a
 Pixel 7  
 Pixel 7 Pro  
 Pixel 7a  
+Pixel Fold  
+Pixel Tablet  
 Pixel 8  
 Pixel 8 Pro  
 Pixel 8a  
@@ -79,6 +81,7 @@ Pixel 9
 Pixel 9 Pro  
 Pixel 9 Pro XL  
 Pixel 9 Pro Fold  
+Pixel 9a  
 Pixel 10  
 Pixel 10 Pro  
 Pixel 10 Pro XL  
