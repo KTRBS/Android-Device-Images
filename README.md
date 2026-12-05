@@ -7,6 +7,8 @@ Anyone can add devices.
 
 **[Browse all supported devices with images](https://ktrbs.github.io/Android-Device-Images/supported.html)**
 
+> 🏆 **Milestone: 100 devices covered — December 4, 2026**
+
 The images are shared by model: the URL is not tied to any account or individual device (the same model yields the same URL for everyone), and colour variants share one image.
 
 <details>
