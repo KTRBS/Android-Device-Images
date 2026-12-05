@@ -54,10 +54,11 @@ XCover 5
 </details>
 
 <details>
-<summary>Google (2)</summary>
+<summary>Google (3)</summary>
 
 Pixel 6 Pro  
 Pixel 7 Pro  
+Pixel 8a  
 
 </details>
 
