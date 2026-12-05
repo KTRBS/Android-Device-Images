@@ -56,8 +56,14 @@ XCover 5
 </details>
 
 <details>
-<summary>Google (28)</summary>
+<summary>Google (34)</summary>
 
+Pixel  
+Pixel XL  
+Pixel 2  
+Pixel 2 XL  
+Pixel 3  
+Pixel 3 XL  
 Pixel 3a  
 Pixel 3a XL  
 Pixel 4  

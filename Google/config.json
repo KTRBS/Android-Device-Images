@@ -1,4 +1,46 @@
 {
+  "Pixel": {
+    "image": "original/Google/pixel.png",
+    "url": "https://lh3.googleusercontent.com/Y695akw6GQifgofN_GNrZQMTgTZgxnsMg6ZoQNX84xor7Zxmk7IU0N0GnE-YYha40lqFLH6Fa7qW",
+    "family": [
+      "G-2PW4100"
+    ]
+  },
+  "Pixel XL": {
+    "image": "original/Google/pixelxl.png",
+    "url": "https://lh3.googleusercontent.com/nGqJSoKIA3sQOLJ2e45MWEXXQLWcm7d5CfngQLzlhJ0l7zRDaiBZJRBypTBEGJHfTEg9CQzHRwP0mQ=s72",
+    "family": [
+      "G-2PW2200"
+    ]
+  },
+  "Pixel 2": {
+    "image": "original/Google/pixel2.png",
+    "url": "https://lh3.googleusercontent.com/j4urvb3lXTaFGZI6IzHmAjum2HQVID1OHPhDB7dOzRvXb2WscSX2RFwEEFFSYhajqRO5Yu0e6FYQ=s72",
+    "family": [
+      "G011A"
+    ]
+  },
+  "Pixel 2 XL": {
+    "image": "original/Google/pixel2xl.png",
+    "url": "https://lh3.googleusercontent.com/5J7qV0fpEvD-d-cb-8OFaMbR0rDFT5Tcb3X3aIG0C-p0uPKdCYLxiMpssLXzX9FjEBNBkB4yohA=s72",
+    "family": [
+      "G011C"
+    ]
+  },
+  "Pixel 3": {
+    "image": "original/Google/pixel3.png",
+    "url": "https://lh3.googleusercontent.com/A-RPvqzMpVIUpyVmgwDawhYjSsYIGRquDl1cCKqvO-QAx9UnMR4IFfaY0ge5IQZxwzSguthlzkmgFw=s72",
+    "family": [
+      "G013A"
+    ]
+  },
+  "Pixel 3 XL": {
+    "image": "original/Google/pixel3xl.png",
+    "url": "https://lh3.googleusercontent.com/3bVhlM_Foj9-K6Wulk9TalAW30osEgoxiTLgCF-oH9fmLPq4rup-q5ULPPbu7N9gpKAs35UER3w=s72",
+    "family": [
+      "G013C"
+    ]
+  },
   "Pixel 3a": {
     "image": "original/Google/pixel3a.png",
     "url": "https://lh3.googleusercontent.com/m4_Z64TVeoT_AaNi1SKzVaW-_qKVNZCldK7IzJZClx1ktgilYTyFbh38Fu8MRlpNRgpmXV7OWAil=s72",
