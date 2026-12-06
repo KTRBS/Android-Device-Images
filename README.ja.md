@@ -114,11 +114,13 @@ P20 Pro
 </details>
 
 <details>
-<summary>Kyocera (3)</summary>
+<summary>Kyocera (5)</summary>
 
 Android One S2  
 あんしんスマホ  
 かんたんスマホ  
+かんたんスマホ2  
+かんたんスマホ2+  
 
 </details>
 

@@ -22,5 +22,19 @@
     "family": [
       "705KC"
     ]
+  },
+  "かんたんスマホ2": {
+    "image": "original/Kyocera/kantan2.png",
+    "url": "https://lh3.googleusercontent.com/5xj3AFtpht9qof__A1kfY7Ci4lo6F2zzDGfEntJq692zsIkcg8yVcjV4NJEK-NtSDESlZy_ShwKH8g",
+    "family": [
+      "A001KC"
+    ]
+  },
+  "かんたんスマホ2+": {
+    "image": "original/Kyocera/kantan2plus.png",
+    "url": "https://lh3.googleusercontent.com/iHZlDlwwchypKW3gPXkDgbgnAqpWoSRNaizRV1vR423ISKqlPU26oWalKgK963NheC-swLEZQhYS",
+    "family": [
+      "A201KC"
+    ]
   }
 }
