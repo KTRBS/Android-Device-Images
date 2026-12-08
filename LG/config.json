@@ -21,6 +21,16 @@
       "Nexus 5"
     ]
   },
+  "LG V60 ThinQ 5G": {
+    "image": "original/LG/v60.png",
+    "url": "https://lh3.googleusercontent.com/5SnSrg1zZYMM9NfF6aRAXVPpysGX8YxjWCv9TMJiyQBwtBNL-yISiacYbpUmqwodHMzmezSPN-kY",
+    "family": [
+      "L-51A"
+    ],
+    "aliases": [
+      "V60 ThinQ 5G"
+    ]
+  },
   "LG VELVET": {
     "image": "original/LG/velvet.png",
     "url": "https://lh3.googleusercontent.com/thKmMNfJq0wEsBob4PCdViyrLCepW8JsGkSimcgfmDORBd4z5Qh-0Jycg7bzKUlTru5PRnV6bf4",

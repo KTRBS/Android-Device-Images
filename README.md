@@ -125,10 +125,11 @@ Android One S2
 </details>
 
 <details>
-<summary>LG (3)</summary>
+<summary>LG (4)</summary>
 
 G8X ThinQ  
 Nexus 5  
+V60 ThinQ 5G  
 VELVET  
 
 </details>
