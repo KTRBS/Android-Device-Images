@@ -20,5 +20,15 @@
     "aliases": [
       "Nexus 5"
     ]
+  },
+  "LG VELVET": {
+    "image": "original/LG/velvet.png",
+    "url": "https://lh3.googleusercontent.com/thKmMNfJq0wEsBob4PCdViyrLCepW8JsGkSimcgfmDORBd4z5Qh-0Jycg7bzKUlTru5PRnV6bf4",
+    "family": [
+      "L-52A"
+    ],
+    "aliases": [
+      "VELVET"
+    ]
   }
 }
