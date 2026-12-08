@@ -21,7 +21,7 @@
       "Nexus 5"
     ]
   },
-  "LG V60 ThinQ 5G": {
+  "LG V60 ThinQ": {
     "image": "original/LG/v60.png",
     "url": "https://lh3.googleusercontent.com/5SnSrg1zZYMM9NfF6aRAXVPpysGX8YxjWCv9TMJiyQBwtBNL-yISiacYbpUmqwodHMzmezSPN-kY",
     "family": [
@@ -29,8 +29,7 @@
       "A001LG"
     ],
     "aliases": [
-      "V60 ThinQ 5G",
-      "V60 ThinQ"
+      "V60 ThinQ 5G"
     ]
   },
   "LG VELVET": {

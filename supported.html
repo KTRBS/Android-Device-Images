@@ -89,7 +89,8 @@
         const img = document.createElement('img');
         // Show the small Google-CDN copy (the stored lh3 URL at =s128);
         // the full-size original in this repo is one click away.
-        img.src = e.url ? e.url.replace(/=s\d+$/, '') + '=s128' : e.image;
+        img.src = e.url ? e.url.replace(/=[sw]\d+$/, '') + '=s128' : e.image;
+        img.onerror = () => { if (img.src !== e.image) img.src = e.image; };
         img.alt = name;
         img.loading = 'lazy';
         img.decoding = 'async';

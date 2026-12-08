@@ -129,7 +129,7 @@ Android One S2
 
 G8X ThinQ  
 Nexus 5  
-V60 ThinQ 5G  
+V60 ThinQ  
 VELVET  
 
 </details>
