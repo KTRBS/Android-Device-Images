@@ -178,12 +178,14 @@ Hand
 </details>
 
 <details>
-<summary>Sharp (40)</summary>
+<summary>Sharp (47)</summary>
 
+Android One 507SH  
 AQUOS Crystal 2  
 AQUOS ea  
 AQUOS L2  
 AQUOS R  
+AQUOS R compact  
 AQUOS R2  
 AQUOS R2 compact  
 AQUOS R3  
@@ -211,6 +213,11 @@ AQUOS wish2
 AQUOS wish3  
 AQUOS wish4  
 AQUOS wish6  
+AQUOS Xx2  
+AQUOS Xx2 mini  
+AQUOS Xx3  
+AQUOS Xx3 mini  
+AQUOS zero  
 AQUOS zero2  
 AQUOS zero6  
 AQUOS ZETA SH-04H  

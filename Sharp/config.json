@@ -1,4 +1,11 @@
 {
+  "Android One 507SH": {
+    "image": "original/Sharp/507sh.png",
+    "url": "https://lh3.googleusercontent.com/8DeT7PQJ4JN3Zc5kcKJq0fPRzyKj1GoV_DzvapR7PXm2mtL8jwtt2eukh3OKIXJXCx6WahIrEMJL=s72",
+    "family": [
+      "507SH"
+    ]
+  },
   "AQUOS Crystal 2": {
     "image": "original/Sharp/aquos-crystal2.png",
     "url": "https://lh3.googleusercontent.com/EM_pidQ4pD7HGVm-U7jUGkSmhMsGHVreF1SkwAJUHBlHonGw18Zb4oROVhVDAxBg0-Vy1kLcQEzN",
@@ -29,6 +36,15 @@
       "SHV39"
     ]
   },
+  "AQUOS R compact": {
+    "image": "original/Sharp/rcompact.png",
+    "url": "https://lh3.googleusercontent.com/VL_ypAWP0gZmsYWcNY98vNIcfsjIZ9mcm3X5NLneo6NUs-NYXBv6q77dYtXzDiUiI1E8q3ih3tcI=s72",
+    "family": [
+      "701SH",
+      "SHV41",
+      "SH-M06"
+    ]
+  },
   "AQUOS R2": {
     "image": "original/Sharp/r2.png",
     "url": "https://lh3.googleusercontent.com/a-UkZJXIaIJdfT30CkVB1GF4dWCPWC6jzXCr8d3Wu3-aFMRjYpVpcV0eVMwFeI7p0GWXRvQVmRs=s72",
@@ -36,6 +52,17 @@
       "SH-03K",
       "706SH",
       "SHV42"
+    ],
+    "variant_label": "NTT DOCOMO",
+    "variants": [
+      {
+        "label": "SoftBank",
+        "image": "original/Sharp/r2-softbank.png",
+        "url": "https://lh3.googleusercontent.com/qaYxijeZhnnRIKgwPeh-27GT6m94OI_4B48LIh-leK1_T_SOxKmCC1aYTTthlKwtz15QrSzvt4pn=s72",
+        "family": [
+          "706SH"
+        ]
+      }
     ]
   },
   "AQUOS R2 compact": {
@@ -235,6 +262,42 @@
     "url": "https://lh3.googleusercontent.com/3_9OokixIbDbMEyG0wJqI30MQ5i5pfPxb35FMBgtKwkpUfcbUEjL2n1JpwkWT---fBnTGL6ItG-EwA",
     "family": [
       "A603SH"
+    ]
+  },
+  "AQUOS Xx2": {
+    "image": "original/Sharp/xx2.png",
+    "url": "https://lh3.googleusercontent.com/puPNfIm1QGkqDlONhB1-N5p6XwvDvMf8vsFg7--XJhua800lujwCMs7iX_umQ2fP6p-DzScWZmVE=s72",
+    "family": [
+      "502SH"
+    ]
+  },
+  "AQUOS Xx2 mini": {
+    "image": "original/Sharp/xx2mini.png",
+    "url": "https://lh3.googleusercontent.com/EQ0-d5-uUYm_N0JJbw9lZgsRMxfmSV0kOVAwMa1gKY9QZQGCkMj1gj3WvUospmvuCehlVkORhco=s72",
+    "family": [
+      "503SH"
+    ]
+  },
+  "AQUOS Xx3": {
+    "image": "original/Sharp/xx3.png",
+    "url": "https://lh3.googleusercontent.com/BgX3xccbLz07A99BvGW0DKS0jRiIpi9Sjm1lWkpPx9VZgbctmy9-qq-SFMx2by5dvLQuth2RZzmv=s72",
+    "family": [
+      "506SH"
+    ]
+  },
+  "AQUOS Xx3 mini": {
+    "image": "original/Sharp/xx3mini.png",
+    "url": "https://lh3.googleusercontent.com/G3zyAiYH9Ql764onjyzqGT8GCHR2gi421zBvFJYuaDKALTgbW25ZJ-7vw3d9wuUrRbwiSXI0aMMq=s72",
+    "family": [
+      "603SH"
+    ]
+  },
+  "AQUOS zero": {
+    "image": "original/Sharp/zero.png",
+    "url": "https://lh3.googleusercontent.com/bhVLyFtApBS0mZNRP1DcnxFF8D1jcAM-zmQty-jBykDPqPBdECdPh3KdFQs-0JrVescDRTxeo7k=s72",
+    "family": [
+      "801SH",
+      "SH-M10"
     ]
   },
   "AQUOS zero2": {
