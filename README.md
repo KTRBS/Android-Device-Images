@@ -178,7 +178,7 @@ Hand
 </details>
 
 <details>
-<summary>Sharp (38)</summary>
+<summary>Sharp (39)</summary>
 
 AQUOS Crystal 2  
 AQUOS L2  
@@ -212,6 +212,7 @@ AQUOS wish4
 AQUOS wish6  
 AQUOS zero2  
 AQUOS zero6  
+AQUOS ZETA SH-04H  
 BASIO2  
 シンプルスマホ3  
 シンプルスマホ4  
