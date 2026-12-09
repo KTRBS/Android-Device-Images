@@ -178,9 +178,10 @@ Hand
 </details>
 
 <details>
-<summary>Sharp (39)</summary>
+<summary>Sharp (40)</summary>
 
 AQUOS Crystal 2  
+AQUOS ea  
 AQUOS L2  
 AQUOS R  
 AQUOS R2  
