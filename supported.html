@@ -18,6 +18,20 @@
   header, main { max-width: 1200px; margin: 0 auto; }
   h1 { font-size: 22px; margin: 0 0 4px; }
   #summary { margin: 0 0 8px; color: #6b7280; font-size: 14px; }
+  #searchbar { display: flex; gap: 8px; margin: 14px 0 4px; flex-wrap: wrap; }
+  #search {
+    flex: 1 1 240px; font-size: 16px; padding: 10px 12px;
+    border: 1px solid #c9ced6; border-radius: 10px;
+    background: #fff; color: inherit;
+  }
+  @media (prefers-color-scheme: dark) { #search { background: #1c1f26; border-color: #39404c; } }
+  #searchbar button {
+    font-size: 14px; padding: 10px 14px; border-radius: 10px; cursor: pointer;
+    border: 1px solid #c9ced6; background: #fff; color: inherit;
+  }
+  @media (prefers-color-scheme: dark) { #searchbar button { background: #1c1f26; border-color: #39404c; } }
+  #search-go { background: #2563eb !important; border-color: #2563eb !important; color: #fff !important; font-weight: 600; }
+  .hidden { display: none !important; }
   details.maker { margin: 24px 0 0; }
   details.maker > summary {
     font-size: 17px; font-weight: 700; cursor: pointer;
@@ -95,6 +109,13 @@
 <header>
   <h1>Supported devices</h1>
   <p id="summary">Loading…</p>
+  <form id="searchbar">
+    <input id="search" type="search" placeholder="Search name, model, maker… (e.g. Android One, BASIO)" autocomplete="off">
+    <button id="search-go" type="submit">Search</button>
+    <button type="button" data-q="Android One">Android One</button>
+    <button type="button" data-q="BASIO">BASIO</button>
+    <button id="search-clear" type="button">Clear</button>
+  </form>
 </header>
 <main id="app"></main>
 <p id="error"></p>
@@ -154,6 +175,7 @@
       total += names.length;
       const section = document.createElement('details');
       section.className = 'maker';
+      section.dataset.maker = maker;
       const h = document.createElement('summary');
       h.textContent = maker + ' ';
       const c = document.createElement('span');
@@ -167,6 +189,10 @@
         const e = cfg[name];
         const card = document.createElement('div');
         card.className = 'row';
+        card.dataset.search = [maker, name, e.image, e.variant_label || '',
+          ...(e.family || []), ...(e.aliases || []),
+          ...((e.variants || []).flatMap(v => [v.label || '', ...(v.family || [])]))
+        ].join(' ');
         const box = document.createElement('div');
         box.className = 'thumb';
         const img = document.createElement('img');
@@ -220,7 +246,41 @@
       section.appendChild(grid);
       app.appendChild(section);
     }
-    summary.textContent = total + ' devices · ' + index.makers.length + ' makers';
+    const baseSummary = total + ' devices · ' + index.makers.length + ' makers';
+    summary.textContent = baseSummary;
+    const norm = (t) => t.toLowerCase().replace(/[\s\-_·.]+/g, '');
+    const input = document.getElementById('search');
+    function applySearch() {
+      const q = norm(input.value.trim());
+      let hits = 0;
+      for (const section of app.querySelectorAll('details.maker')) {
+        let sectionHits = 0;
+        for (const card of section.querySelectorAll('.row')) {
+          const show = !q || norm(card.dataset.search).includes(q);
+          card.classList.toggle('hidden', !show);
+          if (show) sectionHits++;
+        }
+        section.classList.toggle('hidden', !!q && sectionHits === 0);
+        if (q && sectionHits) section.open = true;
+        const c = section.querySelector('.count');
+        const all = section.querySelectorAll('.row').length;
+        c.textContent = q ? '(' + sectionHits + ' / ' + all + ')' : '(' + all + ')';
+        hits += sectionHits;
+      }
+      summary.textContent = q
+        ? hits + ' match' + (hits === 1 ? '' : 'es') + ' for \u201c' + input.value.trim() + '\u201d · ' + baseSummary
+        : baseSummary;
+    }
+    input.addEventListener('input', applySearch);
+    document.getElementById('searchbar').addEventListener('submit', (ev) => {
+      ev.preventDefault(); applySearch(); input.blur();
+    });
+    document.getElementById('search-clear').onclick = () => { input.value = ''; applySearch(); input.focus(); };
+    for (const b of document.querySelectorAll('#searchbar [data-q]')) {
+      b.onclick = () => { input.value = b.dataset.q; applySearch(); };
+    }
+    const initial = new URLSearchParams(location.search).get('q');
+    if (initial) { input.value = initial; applySearch(); }
   } catch (err) {
     document.getElementById('error').textContent =
       'Could not load the device data (' + err.message + ').\n' +
