@@ -149,12 +149,8 @@
       const im = document.createElement('img');
       im.src = thumbUrl(v);
       im.onerror = () => { if (im.src !== v.image) im.src = v.image; };
-      im.alt = name + ' (' + v.label + ')';
+      im.alt = name;
       a.appendChild(im);
-      const lb = document.createElement('div');
-      lb.className = 'vlabel';
-      lb.textContent = v.label;
-      a.appendChild(lb);
       if (v.family && v.family.length) {
         const fm = document.createElement('div');
         fm.className = 'vfamily';
