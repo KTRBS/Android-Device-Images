@@ -77,17 +77,15 @@
   #modal .panel {
     background: #fff; color: #1c1f26; border-radius: 14px;
     max-width: min(92vw, 900px); width: fit-content; min-width: min(92vw, 320px); max-height: 90vh; overflow: auto;
-    padding: 16px;
+    padding: 12px 8px;
   }
   @media (prefers-color-scheme: dark) { #modal .panel { background: #1c1f26; color: #e8eaee; } }
   #modal h2 { font-size: 16px; margin: 0 0 2px; }
   #modal .sub { font-size: 12px; color: #6b7280; margin: 0 0 12px; }
-  #modal .variants { display: flex; gap: 12px; flex-wrap: nowrap; overflow-x: auto; }
+  #modal .variants { display: flex; gap: 4px; flex-wrap: nowrap; }
   #modal .variant {
-    flex: 0 0 auto; width: 150px; text-align: center; text-decoration: none; color: inherit;
-    border: 1px solid #e1e4e9; border-radius: 10px; padding: 10px 6px;
+    flex: 1 1 0; min-width: 0; text-align: center; color: inherit; padding: 0;
   }
-  @media (prefers-color-scheme: dark) { #modal .variant { border-color: #2c313a; } }
   #modal .variant img { max-width: 100%; max-height: 240px; object-fit: contain; }
   #modal .vlabel { font-weight: 600; font-size: 13px; margin-top: 6px; }
   #modal .vfamily { font-family: ui-monospace, monospace; font-size: 11px; color: #6b7280; }
