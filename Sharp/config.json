@@ -54,6 +54,9 @@
       "SHV42"
     ],
     "variant_label": "NTT DOCOMO",
+    "variant_family": [
+      "SH-03K"
+    ],
     "variants": [
       {
         "label": "SoftBank",
@@ -82,6 +85,9 @@
       "SHV44"
     ],
     "variant_label": "NTT DOCOMO",
+    "variant_family": [
+      "SH-04L"
+    ],
     "variants": [
       {
         "label": "SoftBank",
@@ -102,6 +108,9 @@
       "SHG01"
     ],
     "variant_label": "au",
+    "variant_family": [
+      "SHG01"
+    ],
     "variants": [
       {
         "label": "NTT DOCOMO",
@@ -352,6 +361,20 @@
       "SH-01M",
       "SH-M13",
       "SHV47"
+    ],
+    "variant_label": "Docomo",
+    "variant_family": [
+      "SH-01M"
+    ],
+    "variants": [
+      {
+        "label": "SoftBank",
+        "image": "original/Sharp/zero2-softbank.png",
+        "url": "https://lh3.googleusercontent.com/qTNdCgSkx5ECXuwBBCaEvR5dqP3T_ESvwOd-UeMcnWzXzZj6WmgEN7BbrMM4LL2GO4C622vYiSHi=s72",
+        "family": [
+          "906SH"
+        ]
+      }
     ]
   },
   "AQUOS zero6": {

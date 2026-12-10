@@ -138,7 +138,7 @@
     document.getElementById('modal-title').textContent = name;
     const wrap = document.getElementById('modal-variants');
     wrap.textContent = '';
-    const all = [{ label: e.variant_label || 'Main', image: e.image, url: e.url, family: e.family }]
+    const all = [{ label: e.variant_label || '', image: e.image, url: e.url, family: e.variant_family || e.family }]
       .concat(e.variants || []);
     for (const v of all) {
       const a = document.createElement('a');
@@ -151,10 +151,11 @@
       im.onerror = () => { if (im.src !== v.image) im.src = v.image; };
       im.alt = name;
       a.appendChild(im);
-      if (v.family && v.family.length) {
+      const caption = [v.label, ...(v.family || [])].filter(Boolean).join(' ');
+      if (caption) {
         const fm = document.createElement('div');
         fm.className = 'vfamily';
-        fm.textContent = v.family.join(' · ');
+        fm.textContent = caption;
         a.appendChild(fm);
       }
       wrap.appendChild(a);
