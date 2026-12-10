@@ -4,6 +4,10 @@
     "url": "https://lh3.googleusercontent.com/8DeT7PQJ4JN3Zc5kcKJq0fPRzyKj1GoV_DzvapR7PXm2mtL8jwtt2eukh3OKIXJXCx6WahIrEMJL=s72",
     "family": [
       "507SH"
+    ],
+    "variant_label": "Y!mobile",
+    "variant_family": [
+      "507SH"
     ]
   },
   "AQUOS Crystal 2": {
@@ -11,12 +15,20 @@
     "url": "https://lh3.googleusercontent.com/EM_pidQ4pD7HGVm-U7jUGkSmhMsGHVreF1SkwAJUHBlHonGw18Zb4oROVhVDAxBg0-Vy1kLcQEzN",
     "family": [
       "403SH"
+    ],
+    "variant_label": "SoftBank",
+    "variant_family": [
+      "403SH"
     ]
   },
   "AQUOS ea": {
     "image": "original/Sharp/ea.png",
     "url": "https://lh3.googleusercontent.com/VVWL2-DGhi6sNDjdO28X4bRKT-RFY_ELeredtoC-7hd9FMBd8H3nREP7frut-JvUjXkVJHnjL5g28Q=s72",
     "family": [
+      "606SH"
+    ],
+    "variant_label": "SoftBank",
+    "variant_family": [
       "606SH"
     ]
   },
@@ -34,6 +46,10 @@
       "SH-03J",
       "605SH",
       "SHV39"
+    ],
+    "variant_label": "Docomo",
+    "variant_family": [
+      "SH-03J"
     ]
   },
   "AQUOS R compact": {
@@ -43,6 +59,10 @@
       "701SH",
       "SHV41",
       "SH-M06"
+    ],
+    "variant_label": "SoftBank",
+    "variant_family": [
+      "701SH"
     ]
   },
   "AQUOS R2": {
@@ -53,7 +73,7 @@
       "706SH",
       "SHV42"
     ],
-    "variant_label": "NTT DOCOMO",
+    "variant_label": "Docomo",
     "variant_family": [
       "SH-03K"
     ],
@@ -84,7 +104,7 @@
       "SH-04L",
       "SHV44"
     ],
-    "variant_label": "NTT DOCOMO",
+    "variant_label": "Docomo",
     "variant_family": [
       "SH-04L"
     ],
@@ -113,7 +133,7 @@
     ],
     "variants": [
       {
-        "label": "NTT DOCOMO",
+        "label": "Docomo",
         "image": "original/Sharp/r5g-docomo.png",
         "url": "https://lh3.googleusercontent.com/9inLguLESGCgchq3QcOjfWrfxpYqtUZA-w4bsy6n8ks4-Lwa7Tuic9EZMroChJpwPlcXVveTh9g=s72",
         "family": [
@@ -128,6 +148,10 @@
     "family": [
       "A101SH",
       "SH-51B"
+    ],
+    "variant_label": "Docomo",
+    "variant_family": [
+      "SH-51B"
     ]
   },
   "AQUOS R7": {
@@ -136,6 +160,10 @@
     "family": [
       "A202SH",
       "SH-52C"
+    ],
+    "variant_label": "SoftBank",
+    "variant_family": [
+      "A202SH"
     ]
   },
   "AQUOS R8": {
@@ -182,12 +210,20 @@
     "family": [
       "SH-01K",
       "SHV40"
+    ],
+    "variant_label": "au",
+    "variant_family": [
+      "SHV40"
     ]
   },
   "AQUOS sense basic": {
     "image": "original/Sharp/sensebasic.png",
     "url": "https://lh3.googleusercontent.com/Nh5KFh6iugFjqwFqFeXXxCPHzHq8K5qgmKID5bT7VnsC8jactexN-mXwqOgFTyXWFtj4wCBvpfTW=s72",
     "family": [
+      "702SH"
+    ],
+    "variant_label": "SoftBank",
+    "variant_family": [
       "702SH"
     ]
   },
@@ -197,6 +233,10 @@
     "family": [
       "SH-01L",
       "SH-M08",
+      "SHV43"
+    ],
+    "variant_label": "au",
+    "variant_family": [
       "SHV43"
     ]
   },
@@ -232,6 +272,10 @@
       "SH-53A",
       "SHG03",
       "SH-M17"
+    ],
+    "variant_label": "SoftBank",
+    "variant_family": [
+      "A004SH"
     ]
   },
   "AQUOS sense6": {
@@ -240,6 +284,10 @@
     "family": [
       "SH-54B",
       "SHG05"
+    ],
+    "variant_label": "Docomo",
+    "variant_family": [
+      "SH-54B"
     ]
   },
   "AQUOS sense7 plus": {
@@ -281,6 +329,10 @@
     "family": [
       "A103SH",
       "SHG06"
+    ],
+    "variant_label": "SoftBank",
+    "variant_family": [
+      "A103SH"
     ]
   },
   "AQUOS wish2": {
@@ -322,12 +374,20 @@
     "url": "https://lh3.googleusercontent.com/puPNfIm1QGkqDlONhB1-N5p6XwvDvMf8vsFg7--XJhua800lujwCMs7iX_umQ2fP6p-DzScWZmVE=s72",
     "family": [
       "502SH"
+    ],
+    "variant_label": "SoftBank",
+    "variant_family": [
+      "502SH"
     ]
   },
   "AQUOS Xx2 mini": {
     "image": "original/Sharp/xx2mini.png",
     "url": "https://lh3.googleusercontent.com/EQ0-d5-uUYm_N0JJbw9lZgsRMxfmSV0kOVAwMa1gKY9QZQGCkMj1gj3WvUospmvuCehlVkORhco=s72",
     "family": [
+      "503SH"
+    ],
+    "variant_label": "SoftBank",
+    "variant_family": [
       "503SH"
     ]
   },
@@ -336,12 +396,20 @@
     "url": "https://lh3.googleusercontent.com/BgX3xccbLz07A99BvGW0DKS0jRiIpi9Sjm1lWkpPx9VZgbctmy9-qq-SFMx2by5dvLQuth2RZzmv=s72",
     "family": [
       "506SH"
+    ],
+    "variant_label": "SoftBank",
+    "variant_family": [
+      "506SH"
     ]
   },
   "AQUOS Xx3 mini": {
     "image": "original/Sharp/xx3mini.png",
     "url": "https://lh3.googleusercontent.com/G3zyAiYH9Ql764onjyzqGT8GCHR2gi421zBvFJYuaDKALTgbW25ZJ-7vw3d9wuUrRbwiSXI0aMMq=s72",
     "family": [
+      "603SH"
+    ],
+    "variant_label": "SoftBank",
+    "variant_family": [
       "603SH"
     ]
   },
@@ -351,6 +419,10 @@
     "family": [
       "801SH",
       "SH-M10"
+    ],
+    "variant_label": "SoftBank",
+    "variant_family": [
+      "801SH"
     ]
   },
   "AQUOS zero2": {
@@ -390,12 +462,20 @@
     "url": "https://lh3.googleusercontent.com/z3hH6wvc1EqJy7Lilm_gGZcrW9u2OctDu9MKcF49enJX47NRIS_NLphI2JQQhqqXp5D0EDkiwgE=s72",
     "family": [
       "SH-01H"
+    ],
+    "variant_label": "Docomo",
+    "variant_family": [
+      "SH-01H"
     ]
   },
   "AQUOS ZETA SH-03G": {
     "image": "original/Sharp/sh03g.png",
     "url": "https://lh3.googleusercontent.com/lR9eshyNAe-OoTD-CFDVuqbVIVXJjrp0wirxjCjYnh807Qd78TJHanwfVhYf7uzzpuElNv9vHdW94g=s72",
     "family": [
+      "SH-03G"
+    ],
+    "variant_label": "Docomo",
+    "variant_family": [
       "SH-03G"
     ]
   },
@@ -404,12 +484,20 @@
     "url": "https://lh3.googleusercontent.com/tfo1wW-jOdEnHjuXo57kWSzarw1mg1tzRgP8G-2pWrgeqyycMzeXqnDPYHtcfKXPBiy_cLPpRqPb=s72",
     "family": [
       "SH-04H"
+    ],
+    "variant_label": "Docomo",
+    "variant_family": [
+      "SH-04H"
     ]
   },
   "BASIO2": {
     "image": "original/Sharp/basio2.png",
     "url": "https://lh3.googleusercontent.com/71oCQCGqulI9E1WtLuXKp4FKJssHWduk4wMiXjdMQg9nR0MUFL3ubBHPG2KXyB0PV6K7oajaTlVrNA=s72",
     "family": [
+      "SHV36"
+    ],
+    "variant_label": "au",
+    "variant_family": [
       "SHV36"
     ]
   },
@@ -418,12 +506,20 @@
     "url": "https://lh3.googleusercontent.com/FYPoHA0p2BO8pljSth37VL9i58Lv3oDhKs9EQIj__F8P-XWYT4pTIURb8X2MwSQtDhNi7u2sYZ0mTw",
     "family": [
       "509SH"
+    ],
+    "variant_label": "SoftBank",
+    "variant_family": [
+      "509SH"
     ]
   },
   "シンプルスマホ4": {
     "image": "original/Sharp/simple4.png",
     "url": "https://lh3.googleusercontent.com/eA41equqfUBFTjMARMncE_mihS2Bzlbz3uYEQ08572rSLRF3Gz63zNd95RiOG-Nm-C4Ux3pMPvqCug",
     "family": [
+      "907SH"
+    ],
+    "variant_label": "SoftBank",
+    "variant_family": [
       "907SH"
     ]
   },
@@ -432,6 +528,10 @@
     "url": "https://lh3.googleusercontent.com/JjALJhumHtA9r6iDFPVUoZxgu07Kw2PTQXh-iEGTSKzXM8YIC6irEX-Q8qHWXFXPKXGhm8mbESo3Hw",
     "family": [
       "A001SH"
+    ],
+    "variant_label": "SoftBank",
+    "variant_family": [
+      "A001SH"
     ]
   },
   "シンプルスマホ6": {
@@ -439,12 +539,20 @@
     "url": "https://lh3.googleusercontent.com/ZNq6ST4ZBzz8gaS3H4UhEtZmidKsH1yO_NJ85QIuQ95fWefjCNm7O3C-Fi76-Y3oPtWVBx_saaPI6w=s72",
     "family": [
       "A201SH"
+    ],
+    "variant_label": "SoftBank",
+    "variant_family": [
+      "A201SH"
     ]
   },
   "シンプルスマホ7": {
     "image": "original/Sharp/simple7.png",
     "url": "https://lh3.googleusercontent.com/rC6l4EWQZI9xjRBpcG2tlCcYL0kanTaiaeLFGsH508u4452iuBhY0ul7uUdRm6P5rr2Hs_X-Eb-X=s72",
     "family": [
+      "A404SH"
+    ],
+    "variant_label": "SoftBank",
+    "variant_family": [
       "A404SH"
     ]
   }
