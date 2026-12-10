@@ -178,7 +178,7 @@ Hand
 </details>
 
 <details>
-<summary>Sharp (50)</summary>
+<summary>Sharp (51)</summary>
 
 Android One 507SH  
 AQUOS Crystal 2  
@@ -200,6 +200,7 @@ AQUOS R11
 AQUOS sense  
 AQUOS sense basic  
 AQUOS sense2  
+AQUOS sense3 basic  
 AQUOS sense3 lite  
 AQUOS sense3 plus  
 AQUOS sense4  

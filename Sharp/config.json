@@ -63,6 +63,16 @@
     "variant_label": "SoftBank",
     "variant_family": [
       "701SH"
+    ],
+    "variants": [
+      {
+        "label": "au",
+        "image": "original/Sharp/rcompact-au.png",
+        "url": "https://lh3.googleusercontent.com/vBDMwwVMVEELbNghvgaSa1UHYpNTX-OpMAhX3FIMQL6SIix67yLWoVCxmmA-MSnI9vvUKF9aIKq3=s72",
+        "family": [
+          "SHV41"
+        ]
+      }
     ]
   },
   "AQUOS R2": {
@@ -84,6 +94,14 @@
         "url": "https://lh3.googleusercontent.com/qaYxijeZhnnRIKgwPeh-27GT6m94OI_4B48LIh-leK1_T_SOxKmCC1aYTTthlKwtz15QrSzvt4pn=s72",
         "family": [
           "706SH"
+        ]
+      },
+      {
+        "label": "au",
+        "image": "original/Sharp/r2-au.png",
+        "url": "https://lh3.googleusercontent.com/KP9qL506i7Oz9-33fC5ebs0s5CfWZOzDGAA1LNhyKWJ8Vdx2vv8hVb37jKj0PCX8sff5LuRIXn8Q=s72",
+        "family": [
+          "SHV42"
         ]
       }
     ]
@@ -115,6 +133,14 @@
         "url": "https://lh3.googleusercontent.com/RtYvKR7sdSR93i0dF5zLfVfKIe0yIZmPToDlhd4DX1dsjb3xsoYZsUrde34F8R4-O6WOJNcoBnOmbg=s72",
         "family": [
           "808SH"
+        ]
+      },
+      {
+        "label": "au",
+        "image": "original/Sharp/r3-au.png",
+        "url": "https://lh3.googleusercontent.com/SIAYb0eJsgBMMDutpOvsrbJKoEq6mwBgGAMRwh5v_bCSu121YF13sz_TiNfzDKGjP_Lb6ucUVhxg=s72",
+        "family": [
+          "SHV44"
         ]
       }
     ]
@@ -238,6 +264,17 @@
     "variant_label": "au",
     "variant_family": [
       "SHV43"
+    ]
+  },
+  "AQUOS sense3 basic": {
+    "image": "original/Sharp/sense3basic.png",
+    "url": "https://lh3.googleusercontent.com/qUHkUuL-rHSaLT0YyGER_opeNod0w3qGG4qyuZpoHujCPfBF3QjHNCl6ACNBZyDaHiryAcqZSIvQ=s72",
+    "family": [
+      "SHV48"
+    ],
+    "variant_label": "au",
+    "variant_family": [
+      "SHV48"
     ]
   },
   "AQUOS sense3 lite": {
@@ -445,6 +482,14 @@
         "url": "https://lh3.googleusercontent.com/qTNdCgSkx5ECXuwBBCaEvR5dqP3T_ESvwOd-UeMcnWzXzZj6WmgEN7BbrMM4LL2GO4C622vYiSHi=s72",
         "family": [
           "906SH"
+        ]
+      },
+      {
+        "label": "au",
+        "image": "original/Sharp/zero2-au.png",
+        "url": "https://lh3.googleusercontent.com/nSjrwKlAorn_FAxb9u7LdAq3Oh0eQi5heJ0ZebYNBdz0c8HvZLjPHjG3803pZiuSPyxwrDZpkDcMEg=s72",
+        "family": [
+          "SHV47"
         ]
       }
     ]
