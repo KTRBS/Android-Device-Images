@@ -89,6 +89,16 @@
       "908SH",
       "SH-51A",
       "SHG01"
+    ],
+    "variants": [
+      {
+        "label": "NTT DOCOMO",
+        "image": "original/Sharp/r5g-docomo.png",
+        "url": "https://lh3.googleusercontent.com/9inLguLESGCgchq3QcOjfWrfxpYqtUZA-w4bsy6n8ks4-Lwa7Tuic9EZMroChJpwPlcXVveTh9g=s72",
+        "family": [
+          "SH-51A"
+        ]
+      }
     ]
   },
   "AQUOS R6": {
