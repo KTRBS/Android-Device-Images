@@ -178,7 +178,7 @@ Hand
 </details>
 
 <details>
-<summary>Sharp (47)</summary>
+<summary>Sharp (49)</summary>
 
 Android One 507SH  
 AQUOS Crystal 2  
@@ -198,6 +198,7 @@ AQUOS R9 pro
 AQUOS R10  
 AQUOS R11  
 AQUOS sense  
+AQUOS sense basic  
 AQUOS sense2  
 AQUOS sense3 lite  
 AQUOS sense3 plus  
@@ -220,6 +221,7 @@ AQUOS Xx3 mini
 AQUOS zero  
 AQUOS zero2  
 AQUOS zero6  
+AQUOS ZETA SH-03G  
 AQUOS ZETA SH-04H  
 BASIO2  
 シンプルスマホ3  

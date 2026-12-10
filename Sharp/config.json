@@ -80,6 +80,16 @@
       "808SH",
       "SH-04L",
       "SHV44"
+    ],
+    "variants": [
+      {
+        "label": "SoftBank",
+        "image": "original/Sharp/r3-softbank.png",
+        "url": "https://lh3.googleusercontent.com/RtYvKR7sdSR93i0dF5zLfVfKIe0yIZmPToDlhd4DX1dsjb3xsoYZsUrde34F8R4-O6WOJNcoBnOmbg=s72",
+        "family": [
+          "808SH"
+        ]
+      }
     ]
   },
   "AQUOS R5G": {
@@ -161,6 +171,13 @@
     "family": [
       "SH-01K",
       "SHV40"
+    ]
+  },
+  "AQUOS sense basic": {
+    "image": "original/Sharp/sensebasic.png",
+    "url": "https://lh3.googleusercontent.com/Nh5KFh6iugFjqwFqFeXXxCPHzHq8K5qgmKID5bT7VnsC8jactexN-mXwqOgFTyXWFtj4wCBvpfTW=s72",
+    "family": [
+      "702SH"
     ]
   },
   "AQUOS sense2": {
@@ -341,6 +358,13 @@
     "family": [
       "A102SH",
       "SHG04"
+    ]
+  },
+  "AQUOS ZETA SH-03G": {
+    "image": "original/Sharp/sh03g.png",
+    "url": "https://lh3.googleusercontent.com/lR9eshyNAe-OoTD-CFDVuqbVIVXJjrp0wirxjCjYnh807Qd78TJHanwfVhYf7uzzpuElNv9vHdW94g=s72",
+    "family": [
+      "SH-03G"
     ]
   },
   "AQUOS ZETA SH-04H": {
