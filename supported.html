@@ -256,7 +256,7 @@
     }
     const baseSummary = total + ' devices · ' + index.makers.length + ' makers';
     summary.textContent = baseSummary;
-    const norm = (t) => t.toLowerCase().replace(/[\s\-_·.]+/g, '');
+    const norm = (t) => t.toLowerCase().replace(/[\s\-_·.()（）\[\]]+/g, '');
     const input = document.getElementById('search');
     function applySearch() {
       const q = norm(input.value.trim());
