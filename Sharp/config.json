@@ -81,6 +81,7 @@
       "SH-04L",
       "SHV44"
     ],
+    "variant_label": "NTT DOCOMO",
     "variants": [
       {
         "label": "SoftBank",
@@ -100,6 +101,7 @@
       "SH-51A",
       "SHG01"
     ],
+    "variant_label": "SoftBank",
     "variants": [
       {
         "label": "NTT DOCOMO",
