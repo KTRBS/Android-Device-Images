@@ -253,15 +253,17 @@
     "image": "original/Google/pixel10.png",
     "url": "https://lh3.googleusercontent.com/r_p9r4HmwjqmntvC07NYzFIRf_JA36pArp1k7PPgPLf6mrxK7BGr0SauwSNaIIU9fvX7g9LTEnDB=s72",
     "family": [
-      "GEHN3",
-      "GKWS6"
+      "GLBW0",
+      "GK2MP",
+      "GL066"
     ]
   },
   "Pixel 10 Pro": {
     "image": "original/Google/pixel10pro.png",
     "url": "https://lh3.googleusercontent.com/Rccw7un1fdaLYBaUXkUio7JErdHWETMcFPECkOHQYI2yLN-yiC6vOG7qdu9OLECZ7LAwDiqHwiLQ=s72",
     "family": [
-      "GE4EA"
+      "GE4EA",
+      "GEHN3"
     ]
   },
   "Pixel 10 Pro XL": {
