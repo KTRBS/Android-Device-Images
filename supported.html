@@ -51,10 +51,7 @@
   .thumb {
     flex: 0 0 64px; width: 64px; height: 64px; border-radius: 6px;
     display: flex; align-items: center; justify-content: center;
-    background: repeating-conic-gradient(#e8eaed 0% 25%, #f4f5f7 0% 50%) 0 0 / 16px 16px;
-  }
-  @media (prefers-color-scheme: dark) {
-    .thumb { background: repeating-conic-gradient(#262a32 0% 25%, #1a1d23 0% 50%) 0 0 / 16px 16px; }
+    background: none;
   }
   .thumb img { max-width: 100%; max-height: 100%; object-fit: contain; }
   .thumb { position: relative; }
@@ -79,15 +76,15 @@
   #modal.open { display: flex; }
   #modal .panel {
     background: #fff; color: #1c1f26; border-radius: 14px;
-    max-width: 520px; width: 100%; max-height: 90vh; overflow: auto;
+    max-width: min(92vw, 900px); width: fit-content; min-width: min(92vw, 320px); max-height: 90vh; overflow: auto;
     padding: 16px;
   }
   @media (prefers-color-scheme: dark) { #modal .panel { background: #1c1f26; color: #e8eaee; } }
   #modal h2 { font-size: 16px; margin: 0 0 2px; }
   #modal .sub { font-size: 12px; color: #6b7280; margin: 0 0 12px; }
-  #modal .variants { display: flex; gap: 12px; flex-wrap: wrap; }
+  #modal .variants { display: flex; gap: 12px; flex-wrap: nowrap; overflow-x: auto; }
   #modal .variant {
-    flex: 1 1 140px; text-align: center; text-decoration: none; color: inherit;
+    flex: 0 0 auto; width: 150px; text-align: center; text-decoration: none; color: inherit;
     border: 1px solid #e1e4e9; border-radius: 10px; padding: 10px 6px;
   }
   @media (prefers-color-scheme: dark) { #modal .variant { border-color: #2c313a; } }
@@ -124,7 +121,7 @@
   <div class="panel">
     <button class="close" id="modal-close" aria-label="Close">×</button>
     <h2 id="modal-title"></h2>
-    <p class="sub">All variants — tap one to view it full-size.</p>
+    <p class="sub">All variants</p>
     <div class="variants" id="modal-variants"></div>
   </div>
 </div>
@@ -141,11 +138,8 @@
     const all = [{ label: e.variant_label || '', image: e.image, url: e.url, family: e.variant_family || e.family }]
       .concat(e.variants || []);
     for (const v of all) {
-      const a = document.createElement('a');
+      const a = document.createElement('div');
       a.className = 'variant';
-      a.href = v.image;
-      a.target = '_blank';
-      a.rel = 'noopener';
       const im = document.createElement('img');
       im.src = thumbUrl(v);
       im.onerror = () => { if (im.src !== v.image) im.src = v.image; };
