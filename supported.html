@@ -136,8 +136,11 @@
     const all = [{ label: e.variant_label || '', image: e.image, url: e.url, family: e.variant_family || e.family }]
       .concat(e.variants || []);
     for (const v of all) {
-      const a = document.createElement('div');
+      const a = document.createElement('a');
       a.className = 'variant';
+      a.href = v.image;
+      a.target = '_blank';
+      a.rel = 'noopener';
       const im = document.createElement('img');
       im.src = thumbUrl(v);
       im.onerror = () => { if (im.src !== v.image) im.src = v.image; };
