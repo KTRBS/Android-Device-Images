@@ -158,6 +158,13 @@ CMF Phone 2 Pro
 </details>
 
 <details>
+<summary>OnePlus (1)</summary>
+
+Nord 6  
+
+</details>
+
+<details>
 <summary>OPPO (6)</summary>
 
 Find X  
