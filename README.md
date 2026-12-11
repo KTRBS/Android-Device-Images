@@ -185,7 +185,7 @@ Hand
 </details>
 
 <details>
-<summary>Sharp (53)</summary>
+<summary>Sharp (54)</summary>
 
 Android One 507SH  
 AQUOS Crystal 2  
@@ -235,6 +235,7 @@ AQUOS ZETA SH-01H
 AQUOS ZETA SH-03G  
 AQUOS ZETA SH-04H  
 BASIO2  
+Disney Mobile on docomo DM-01J  
 シンプルスマホ3  
 シンプルスマホ4  
 シンプルスマホ5  
