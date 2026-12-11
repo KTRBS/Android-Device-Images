@@ -360,6 +360,28 @@
       "SH-M33"
     ]
   },
+  "AQUOS SERIE mini": {
+    "image": "original/Sharp/seriemini.png",
+    "url": "https://lh3.googleusercontent.com/FIN01hVF-NbpMb5yVG5eissl74LgqDYEBIuAud8044dKSi0l8yosxWppSUqIBLW39E8VwjyFNzi8hw=s72",
+    "family": [
+      "SHV38"
+    ],
+    "variant_label": "au",
+    "variant_family": [
+      "SHV38"
+    ]
+  },
+  "AQUOS U": {
+    "image": "original/Sharp/aquosu.png",
+    "url": "https://lh3.googleusercontent.com/1xIjNlNNI6OME4mxxMxxt0BFgfbPgPOgtAFOBCxLm0EB5eRx1rviJyEkzILb7ptJtmNXsHEKB3NJxw=s72",
+    "family": [
+      "SHV37"
+    ],
+    "variant_label": "au",
+    "variant_family": [
+      "SHV37"
+    ]
+  },
   "AQUOS wish": {
     "image": "original/Sharp/wish.png",
     "url": "https://lh3.googleusercontent.com/p6yQW-HBhDAvGnWQ7-CUROWWJTBspZCGaF8g93Oh0aBz8VU5ySShnD1VWWe_ftc_EyhZHyqYY1NQ=s72",
