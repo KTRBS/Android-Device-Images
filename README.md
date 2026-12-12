@@ -106,6 +106,13 @@ Pixel 10 Pro Fold
 </details>
 
 <details>
+<summary>HTC (1)</summary>
+
+U11 601HT  
+
+</details>
+
+<details>
 <summary>Huawei (3)</summary>
 
 Mate 10 Pro  
