@@ -266,6 +266,20 @@
       "SHV43"
     ]
   },
+  "AQUOS sense3": {
+    "image": "original/Sharp/sense3.png",
+    "url": "https://lh3.googleusercontent.com/bII_xRycM9-men47HAvMR6PWh6qVcjazSwbgQfn4pBuuMtxDsDnpPdXbq1c6be_fuDHDAq9k7uRp",
+    "family": [
+      "SHV45",
+      "SHV45-u",
+      "SH-02M",
+      "SH-M12"
+    ],
+    "variant_label": "au",
+    "variant_family": [
+      "SHV45"
+    ]
+  },
   "AQUOS sense3 basic": {
     "image": "original/Sharp/sense3basic.png",
     "url": "https://lh3.googleusercontent.com/qUHkUuL-rHSaLT0YyGER_opeNod0w3qGG4qyuZpoHujCPfBF3QjHNCl6ACNBZyDaHiryAcqZSIvQ=s72",
