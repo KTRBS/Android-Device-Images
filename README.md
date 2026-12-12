@@ -19,9 +19,10 @@ KEYone
 </details>
 
 <details>
-<summary>Fujitsu (4)</summary>
+<summary>Fujitsu (5)</summary>
 
 arrows Be F-04K  
+arrows Be4 F-41A  
 arrows Fit F-03H  
 らくらくスマートフォン F-42A  
 らくらくスマートフォン me F-03K  
