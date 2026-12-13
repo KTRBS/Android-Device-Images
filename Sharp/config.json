@@ -367,6 +367,17 @@
       "SH-54B"
     ]
   },
+  "AQUOS sense6s": {
+    "image": "original/Sharp/sense6s.png",
+    "url": "https://lh3.googleusercontent.com/TmSVDhWT7dT1jeaWbRA2Jj0efkEjZsXuWews_5rPgxo3xTKMtKFY7AUJDRmCEdkUZO3-LLRPWFTT",
+    "family": [
+      "SHG07"
+    ],
+    "variant_label": "au",
+    "variant_family": [
+      "SHG07"
+    ]
+  },
   "AQUOS sense7 plus": {
     "image": "original/Sharp/sense7plus.png",
     "url": "https://lh3.googleusercontent.com/XzJe0cg6fg8u15YAmvpTApdqqJeplFVG94jse9pkUPo3KE4YWBF94yOAhh5r517Rbq26KWovhTc8=s72",
