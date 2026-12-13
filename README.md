@@ -19,13 +19,15 @@ KEYone
 </details>
 
 <details>
-<summary>Fujitsu (6)</summary>
+<summary>Fujitsu (8)</summary>
 
 arrows Be F-04K  
 arrows Be4 F-41A  
 arrows Fit F-03H  
 arrows We A101FC  
+arrows We2 A402FC  
 らくらくスマートフォン F-42A  
+らくらくスマートフォン a A401FC  
 らくらくスマートフォン me F-03K  
 
 </details>
