@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://lh3.googleusercontent.com" crossorigin>
 <title>Supported devices — Android Device Images</title>
 <style>
   :root { color-scheme: light dark; }
@@ -126,7 +127,26 @@
   const app = document.getElementById('app');
   const summary = document.getElementById('summary');
   const modal = document.getElementById('modal');
-  const thumbUrl = (v) => v.url ? v.url.replace(/=[sw]\d+$/, '') + '=s256' : v.image;
+  // Small CDN copy for thumbnails; the full-size original in this repo
+  // stays one click away. Only Google CDN URLs take the =sNNN suffix.
+  const sizedUrl = (v, size) => {
+    if (!v.url) return v.image;
+    if (/googleusercontent\.com|ggpht\.com/.test(v.url))
+      return v.url.replace(/=[sw]\d+$/, '') + '=s' + size;
+    if (/cdn\.shopify\.com/.test(v.url))
+      return v.url + (v.url.includes('?') ? '&' : '?') + 'width=' + size;
+    return v.url;
+  };
+  const thumbUrl = (v) => sizedUrl(v, 256);
+  // Images live inside collapsed <details>; don't fetch any of them until
+  // the section is opened (or a search opens it). loading=lazy alone still
+  // lets some browsers queue all ~190 thumbnails up front.
+  function loadImages(root) {
+    for (const im of root.querySelectorAll('img[data-src]')) {
+      im.src = im.dataset.src;
+      delete im.dataset.src;
+    }
+  }
   function openVariants(name, e) {
     document.getElementById('modal-title').textContent = name;
     const wrap = document.getElementById('modal-variants');
@@ -140,6 +160,8 @@
       a.target = '_blank';
       a.rel = 'noopener';
       const im = document.createElement('img');
+      im.loading = 'lazy';
+      im.decoding = 'async';
       im.src = thumbUrl(v);
       im.onerror = () => { if (im.src !== v.image) im.src = v.image; };
       im.alt = name;
@@ -158,10 +180,13 @@
   document.getElementById('modal-close').onclick = () => modal.classList.remove('open');
   modal.addEventListener('click', (ev) => { if (ev.target === modal) modal.classList.remove('open'); });
   try {
-    const index = await (await fetch('index.json', { cache: 'no-store' })).json();
+    const index = await (await fetch('index.json')).json();
+    // Fetch every maker's config in parallel (was one awaited round-trip
+    // per maker, uncached, before anything rendered).
+    const configs = await Promise.all(index.makers.map(async (maker) =>
+      [maker, await (await fetch(encodeURIComponent(maker) + '/config.json')).json()]));
     let total = 0;
-    for (const maker of index.makers) {
-      const cfg = await (await fetch(encodeURIComponent(maker) + '/config.json', { cache: 'no-store' })).json();
+    for (const [maker, cfg] of configs) {
       const names = Object.keys(cfg);
       total += names.length;
       const section = document.createElement('details');
@@ -187,13 +212,16 @@
         const box = document.createElement('div');
         box.className = 'thumb';
         const img = document.createElement('img');
-        // Show the small Google-CDN copy (the stored lh3 URL at =s128);
-        // the full-size original in this repo is one click away.
-        img.src = e.url ? e.url.replace(/=[sw]\d+$/, '') + '=s128' : e.image;
-        img.onerror = () => { if (img.src !== e.image) img.src = e.image; };
+        // Small CDN copy at =s128 (thumb box is 64px, so 2x for retina);
+        // fetched only once the maker section is opened (see loadImages).
+        img.dataset.src = sizedUrl(e, 128);
+        img.onerror = () => { if (img.src && !img.src.endsWith(e.image)) img.src = e.image; };
         img.alt = name;
+        img.width = 64;
+        img.height = 64;
         img.loading = 'lazy';
         img.decoding = 'async';
+        img.fetchPriority = 'low';
         const link = document.createElement('a');
         link.href = e.image;
         link.appendChild(img);
@@ -202,10 +230,12 @@
           box.classList.add('stack');
           const under = document.createElement('img');
           under.className = 'under';
-          under.src = thumbUrl(e.variants[0]).replace('=s256', '=s128');
-          under.onerror = () => { if (under.src !== e.variants[0].image) under.src = e.variants[0].image; };
+          under.dataset.src = sizedUrl(e.variants[0], 128);
+          under.onerror = () => { if (under.src && !under.src.endsWith(e.variants[0].image)) under.src = e.variants[0].image; };
           under.alt = '';
           under.loading = 'lazy';
+          under.decoding = 'async';
+          under.fetchPriority = 'low';
           box.insertBefore(under, link);
           const badge = document.createElement('span');
           badge.className = 'badge';
@@ -242,6 +272,7 @@
         grid.appendChild(card);
       }
       section.appendChild(grid);
+      section.addEventListener('toggle', () => { if (section.open) loadImages(section); });
       app.appendChild(section);
     }
     const baseSummary = total + ' devices · ' + index.makers.length + ' makers';
@@ -259,7 +290,7 @@
           if (show) sectionHits++;
         }
         section.classList.toggle('hidden', !!q && sectionHits === 0);
-        if (q && sectionHits) section.open = true;
+        if (q && sectionHits) { section.open = true; loadImages(section); }
         const c = section.querySelector('.count');
         const all = section.querySelectorAll('.row').length;
         c.textContent = q ? '(' + sectionHits + ' / ' + all + ')' : '(' + all + ')';
