@@ -199,6 +199,17 @@
       "SH-52D"
     ]
   },
+  "AQUOS R8 pro": {
+    "image": "original/Sharp/r8pro.png",
+    "url": "https://lh3.googleusercontent.com/4mGMORtBwOpTIdkYtHqSMtxXSiS4tm-oAQHHyUF1jcTldFbFm6SV106QePQbLy1vpt_-RKmfTQWA=s72",
+    "family": [
+      "SH-51D"
+    ],
+    "variant_label": "Docomo",
+    "variant_family": [
+      "SH-51D"
+    ]
+  },
   "AQUOS R9": {
     "image": "original/Sharp/r9.png",
     "url": "https://lh3.googleusercontent.com/BZ5LkjzuV75y_zmMRUAMoUlLUb-rB1JHw91WjUDHj8GcvvBzh4cMgG_Ke32TOgWIElVlVvflgV7gHg=s72",
@@ -378,6 +389,17 @@
       "SHG07"
     ]
   },
+  "AQUOS sense7": {
+    "image": "original/Sharp/sense7.png",
+    "url": "https://lh3.googleusercontent.com/aJmefC0j-0-4ew0x8-vHMVolkQIs6sBr2sQdbCAYqgcgylrBlTigGSCQDtYYpSS7azbHMxJmNtA",
+    "family": [
+      "SH-53C"
+    ],
+    "variant_label": "Docomo",
+    "variant_family": [
+      "SH-53C"
+    ]
+  },
   "AQUOS sense7 plus": {
     "image": "original/Sharp/sense7plus.png",
     "url": "https://lh3.googleusercontent.com/XzJe0cg6fg8u15YAmvpTApdqqJeplFVG94jse9pkUPo3KE4YWBF94yOAhh5r517Rbq26KWovhTc8=s72",
@@ -470,6 +492,17 @@
       "A402SH",
       "SH-52E",
       "SHG13"
+    ]
+  },
+  "AQUOS wish5": {
+    "image": "original/Sharp/wish5.png",
+    "url": "https://lh3.googleusercontent.com/mrvVyGPsj1eYGGH7omjYoavgozHQo_wxIU4tNbPy1EziMkZ22Afrw30oaawKjkWht2W-41weFTQN=s72",
+    "family": [
+      "SH-52F"
+    ],
+    "variant_label": "Docomo",
+    "variant_family": [
+      "SH-52F"
     ]
   },
   "AQUOS wish6": {
