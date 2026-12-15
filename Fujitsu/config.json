@@ -6,6 +6,13 @@
       "F-04K"
     ]
   },
+  "arrows Be3 F-02L": {
+    "image": "original/Fujitsu/f-02l.png",
+    "url": "https://lh3.googleusercontent.com/lW-FXFvKjsAXXNhXyaYgwcpAp_3d7XoX-C_ChJqeRMDw9JBrApD-9uyq57IyVLBL1hLzbosf7xUh",
+    "family": [
+      "F-02L"
+    ]
+  },
   "arrows Be4 F-41A": {
     "image": "original/Fujitsu/f-41a.png",
     "url": "https://lh3.googleusercontent.com/rvhwIwkIcvv588tiXej5k0AxvStG5R22KM2GDeXPzJdpRWf_LEOuJl28SrRWygJXlFK-Uf842xKp",
@@ -18,6 +25,27 @@
     "url": "https://lh3.googleusercontent.com/idCy8J3FtXGXnulUJvG1buXxfOn8xi6M6ln-r_DeoubLIHpbanl_Z4FBkty28FwqWxV2aDK3nGgX",
     "family": [
       "F-03H"
+    ]
+  },
+  "arrows NX F-01J": {
+    "image": "original/Fujitsu/f-01j.png",
+    "url": "https://lh3.googleusercontent.com/Lv5VDZTAg_a6hXkVj7hFoqjXgbfR4cuSnVXbeQ6IOVC-ArrxAFMqHd2fPLasEWt5nJzbKa4mrHc",
+    "family": [
+      "F-01J"
+    ]
+  },
+  "arrows NX F-01K": {
+    "image": "original/Fujitsu/f-01k.png",
+    "url": "https://lh3.googleusercontent.com/-G3x3OrHNFA3tRCep6onhYBC-PIqaiKFCmqao-R-KgQFR7xfjDlP3qKcDkgQvRbjdqzWZ1wie9Q",
+    "family": [
+      "F-01K"
+    ]
+  },
+  "arrows Tab F-04H": {
+    "image": "original/Fujitsu/f-04h.png",
+    "url": "https://lh3.googleusercontent.com/oqwh1MxzcMcoTvG0O1-WdyGIjaSdG63PpozgzKLuvsZnc6_gtuYjUQ5fvhAp5uupuJotsq3vTBlc",
+    "family": [
+      "F-04H"
     ]
   },
   "arrows We A101FC": {
