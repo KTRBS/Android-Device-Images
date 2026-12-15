@@ -299,11 +299,12 @@ Redmi Pad Pro
 </details>
 
 <details>
-<summary>Xperia (11)</summary>
+<summary>Xperia (12)</summary>
 
 1 V  
 1 VI  
 8  
+8 Lite  
 10 II  
 Ace II  
 X Compact  
