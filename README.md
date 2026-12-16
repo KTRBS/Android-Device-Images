@@ -180,26 +180,37 @@ Nord 6
 </details>
 
 <details>
-<summary>OPPO (28)</summary>
+<summary>OPPO (39)</summary>
 
 A1 Pro 5G  
 A3 Pro 5G  
 A5 Plus 5G  
+A32  
+A52  
+A55 5G  
+A91  
 A95 5G  
 Find X  
 Find X2  
+Find X3  
 Find X3 Pro  
 Find X5  
 Find X6 Pro  
 Find X7 Ultra  
+K3  
 K12 5G  
+R17 Pro  
+Reno Z  
+Reno Ace2  
 Reno 2  
+Reno3 5G  
 Reno3 A  
 Reno3 Pro  
 Reno3 Pro 5G  
 Reno4 Pro  
 Reno6  
 Reno6 Pro  
+Reno6 Pro+  
 Reno7  
 Reno8 Pro  
 Reno 9A  
