@@ -180,9 +180,10 @@ Nord 6
 </details>
 
 <details>
-<summary>OPPO (6)</summary>
+<summary>OPPO (7)</summary>
 
 Find X  
+Reno 2  
 Reno3 A  
 Reno3 Pro  
 Reno 9A  
