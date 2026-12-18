@@ -290,6 +290,9 @@ AQUOS ZETA SH-03G
 AQUOS ZETA SH-04H  
 BASIO2  
 Disney Mobile on docomo DM-01J  
+Leitz Phone 1  
+Leitz Phone 2  
+Leitz Phone 3  
 シンプルスマホ3  
 シンプルスマホ4  
 シンプルスマホ5  
