@@ -180,7 +180,7 @@ Nord 6
 </details>
 
 <details>
-<summary>OPPO (39)</summary>
+<summary>OPPO (52)</summary>
 
 A1 Pro 5G  
 A3 Pro 5G  
@@ -221,6 +221,19 @@ Reno 10x Zoom
 Reno11  
 Reno12  
 Reno13  
+A1 (2018)  
+A3s (2018)  
+A77  
+A83  
+F5  
+F7  
+F9  
+R11  
+R15  
+R15 Neo  
+R15 Pro  
+R17  
+RX17 Neo  
 
 
 </details>

@@ -1,4 +1,11 @@
 {
+  "OPPO A1 (2018)": {
+    "image": "original/OPPO/r15neo.png",
+    "url": "https://lh3.googleusercontent.com/NgIe8xNyvYkeixNtl57pyV9VUfQCS73A114FKJTvXvRLf9x4n7r_JlfEX1Y6TdDnGz5aa0dKYQ",
+    "family": [
+      "CPH1805"
+    ]
+  },
   "OPPO A1 Pro 5G": {
     "image": "original/OPPO/a1pro.png",
     "url": "https://lh3.googleusercontent.com/HaPWJeccYLzTFBzAIy_4XMUglgQfaRJZsLgmb1ZuCHHSMJT3N1UKUJVztyT5iD-ec7_577QaLWa-2g",
@@ -13,17 +20,24 @@
       "PJY110"
     ]
   },
-  "OPPO A5 Plus 5G": {
-    "image": "original/OPPO/a3pro.png",
-    "url": "https://lh3.googleusercontent.com/a5-FZ8ABtbB-0UNQwS46TQJDIAcHR6DtXauMYOzZHml7iGdExNnLw8Kr-WC5lGjpXmMIxfusm0D7cw",
-    "family": []
-  },
   "OPPO A32": {
     "image": "original/OPPO/a32.png",
     "url": "https://lh3.googleusercontent.com/_4MjnPTcpPYVspKIVmn__2W3ka9RWu9MZnX8BqkKgRBXNSH5pMPbDzNVJbC-Vdu5bOgKu3O-zptm",
     "family": [
       "PDVM00"
     ]
+  },
+  "OPPO A3s (2018)": {
+    "image": "original/OPPO/a3s.png",
+    "url": "https://lh3.googleusercontent.com/KtBiGY8AvMNcDXGY3PuIZub5lWgqpKODLB65g2MhzV5Nq5R8Om-tldUc0wQPBuYA9wJ2XhGBXx0",
+    "family": [
+      "CPH1803"
+    ]
+  },
+  "OPPO A5 Plus 5G": {
+    "image": "original/OPPO/a3pro.png",
+    "url": "https://lh3.googleusercontent.com/a5-FZ8ABtbB-0UNQwS46TQJDIAcHR6DtXauMYOzZHml7iGdExNnLw8Kr-WC5lGjpXmMIxfusm0D7cw",
+    "family": []
   },
   "OPPO A52": {
     "image": "original/OPPO/a52.png",
@@ -39,6 +53,20 @@
       "PEMM00"
     ]
   },
+  "OPPO A77": {
+    "image": "original/OPPO/a77.png",
+    "url": "https://lh3.googleusercontent.com/9UehTXZl1uhuShff7uAn1901aolWKgglvAhO_ewHbbF2R0UaG7bWcK9zTtZKDDIFoo304NK46NNbjw",
+    "family": [
+      "CPH1715"
+    ]
+  },
+  "OPPO A83": {
+    "image": "original/OPPO/a83.png",
+    "url": "https://lh3.googleusercontent.com/2rr-wrGGukHwvyqUxQvS3KwpjwQXFAvHxsl9df3RGwqOVSy8QjZY6BP5Z2GlCZEWLTiOkSfWC9MXXw",
+    "family": [
+      "CPH1729"
+    ]
+  },
   "OPPO A91": {
     "image": "original/OPPO/a91.png",
     "url": "https://lh3.googleusercontent.com/dV1sBcfhZFruXhkuOVdZxSBEFD03brUHpjqLd6d471D69zT_stUdK1Pb5UWO3h8fOcv8HFWc05rt8Q",
@@ -51,6 +79,27 @@
     "url": "https://lh3.googleusercontent.com/RrL_oe_ikNFvfiIKITUbqfCQ7EyGs1nPnGlPXCU2nI4eBenCqt0fptD_ZASOpneNYvNnShiE73Y",
     "family": [
       "PELM00"
+    ]
+  },
+  "OPPO F5": {
+    "image": "original/OPPO/f5.png",
+    "url": "https://lh3.googleusercontent.com/ei1RDmDHbQTdG8vHBkoos88Z90Yqi7FSDntfBJkJk4NE_F01AryVwmCLq-LgAEklJ3Wd4Q5JZGU9",
+    "family": [
+      "CPH1723"
+    ]
+  },
+  "OPPO F7": {
+    "image": "original/OPPO/r15.png",
+    "url": "https://lh3.googleusercontent.com/UkPs4qoCXhmcNKk3EGEOXFCFqm_Bf2yYGBPxPqijs_xodt4CjvUgS3BnYaFfjprUt2IE5D5y9WWI",
+    "family": [
+      "CPH1819"
+    ]
+  },
+  "OPPO F9": {
+    "image": "original/OPPO/r15.png",
+    "url": "https://lh3.googleusercontent.com/UkPs4qoCXhmcNKk3EGEOXFCFqm_Bf2yYGBPxPqijs_xodt4CjvUgS3BnYaFfjprUt2IE5D5y9WWI",
+    "family": [
+      "CPH1823"
     ]
   },
   "OPPO Find X": {
@@ -108,6 +157,13 @@
       "PHY120"
     ]
   },
+  "OPPO K12 5G": {
+    "image": "original/OPPO/k12.png",
+    "url": "https://lh3.googleusercontent.com/_PqN6-6TckX4xPBpVzB15V903MtWxfT9bxp8E9p3ROCeSOVev6u36cihBKt0NjkzWk1GkYO6pZlc9A",
+    "family": [
+      "PJR110"
+    ]
+  },
   "OPPO K3": {
     "image": "original/OPPO/reno10x.png",
     "url": "https://lh3.googleusercontent.com/God3GkBJ5vFbKoI7GzlzEVNc-xTUU8m8HGrA_P2C7xdC-XZqUufz0AB60Saz5ZqTdUrT9uxhzfw4KA",
@@ -115,11 +171,39 @@
       "PCGM00"
     ]
   },
-  "OPPO K12 5G": {
-    "image": "original/OPPO/k12.png",
-    "url": "https://lh3.googleusercontent.com/_PqN6-6TckX4xPBpVzB15V903MtWxfT9bxp8E9p3ROCeSOVev6u36cihBKt0NjkzWk1GkYO6pZlc9A",
+  "OPPO R11": {
+    "image": "original/OPPO/r11.png",
+    "url": "https://lh3.googleusercontent.com/jUi-vzDu_-2JJeTGA0uDYYCj2wOSzCEl27VL3-LC2C7oRa9npkvlf4Mp0y9sBc8jygqzZ0ItKZOHMA",
     "family": [
-      "PJR110"
+      "CPH1707"
+    ]
+  },
+  "OPPO R15": {
+    "image": "original/OPPO/r15.png",
+    "url": "https://lh3.googleusercontent.com/UkPs4qoCXhmcNKk3EGEOXFCFqm_Bf2yYGBPxPqijs_xodt4CjvUgS3BnYaFfjprUt2IE5D5y9WWI",
+    "family": [
+      "CPH1835"
+    ]
+  },
+  "OPPO R15 Neo": {
+    "image": "original/OPPO/r15neo.png",
+    "url": "https://lh3.googleusercontent.com/NgIe8xNyvYkeixNtl57pyV9VUfQCS73A114FKJTvXvRLf9x4n7r_JlfEX1Y6TdDnGz5aa0dKYQ",
+    "family": [
+      "CPH1851"
+    ]
+  },
+  "OPPO R15 Pro": {
+    "image": "original/OPPO/r15.png",
+    "url": "https://lh3.googleusercontent.com/UkPs4qoCXhmcNKk3EGEOXFCFqm_Bf2yYGBPxPqijs_xodt4CjvUgS3BnYaFfjprUt2IE5D5y9WWI",
+    "family": [
+      "CPH1831"
+    ]
+  },
+  "OPPO R17": {
+    "image": "original/OPPO/rx17neo.png",
+    "url": "https://lh3.googleusercontent.com/FuzMNoLYa5f-XL_X4iuTgHahE4rwu-OjFMjqDbfYTokkOkvG49q52xTVQVE4TwK24iWWv8lypQUy",
+    "family": [
+      "CPH1879"
     ]
   },
   "OPPO R17 Pro": {
@@ -129,11 +213,33 @@
       "PBDM00"
     ]
   },
-  "OPPO Reno Z": {
-    "image": "original/OPPO/renoz.png",
-    "url": "https://lh3.googleusercontent.com/J1fyHG-Dej047HboE1W0qhgiiZao5DPz0e6zud0v-C6Rx5wgW8L3Fh8LVv_yBmAHjVGVB0WATqGRmw",
+  "OPPO Reno 10": {
+    "image": "original/OPPO/reno10.png",
+    "url": "https://lh3.googleusercontent.com/gG45X5h8lE2XkF6sdczg2z39lWqp9z6tuXNqE3FemcWyPcgWGgxOboZGKu-uH4iFW4SO8eg6ckns=w100",
     "family": [
-      "PCDM10"
+      "CPH2531",
+      "PHW110"
+    ]
+  },
+  "OPPO Reno 10x Zoom": {
+    "image": "original/OPPO/reno10x.png",
+    "url": "https://lh3.googleusercontent.com/God3GkBJ5vFbKoI7GzlzEVNc-xTUU8m8HGrA_P2C7xdC-XZqUufz0AB60Saz5ZqTdUrT9uxhzfw4KA",
+    "family": [
+      "CPH1919"
+    ]
+  },
+  "OPPO Reno 2": {
+    "image": "original/OPPO/reno2.png",
+    "url": "https://lh3.googleusercontent.com/tWR7hikJNbt7Y2U70eWlPIOUheeMRIx2eV1y9XISEtsR69mvjdqu7qBpTS6c7XFYJ3f4J7TBnKEf",
+    "family": [
+      "PCKM00"
+    ]
+  },
+  "OPPO Reno 9A": {
+    "image": "original/OPPO/reno9a.png",
+    "url": "https://lh3.googleusercontent.com/WFNRdJckjAY2V7GzwDG_4DF6L5TeySV1mY62_30L68kOQKEbl7bfEPF8upS_Y9KYDnQUH7LzKxCS",
+    "family": [
+      "CPH2523"
     ]
   },
   "OPPO Reno Ace2": {
@@ -143,11 +249,43 @@
       "PDHM00"
     ]
   },
-  "OPPO Reno 2": {
-    "image": "original/OPPO/reno2.png",
-    "url": "https://lh3.googleusercontent.com/tWR7hikJNbt7Y2U70eWlPIOUheeMRIx2eV1y9XISEtsR69mvjdqu7qBpTS6c7XFYJ3f4J7TBnKEf",
+  "OPPO Reno Z": {
+    "image": "original/OPPO/renoz.png",
+    "url": "https://lh3.googleusercontent.com/J1fyHG-Dej047HboE1W0qhgiiZao5DPz0e6zud0v-C6Rx5wgW8L3Fh8LVv_yBmAHjVGVB0WATqGRmw",
     "family": [
-      "PCKM00"
+      "PCDM10"
+    ]
+  },
+  "OPPO Reno10 Pro+ 5G": {
+    "image": "original/OPPO/reno10proplus.png",
+    "url": "https://lh3.googleusercontent.com/50PIYlDwpbVyxxUZja70uqaEiBR4Oal99YeMy9qawwmYJRf4f8ciTHnXwstvVPARI55ctZkpPFrV",
+    "family": [
+      "CPH2521",
+      "PHU110"
+    ]
+  },
+  "OPPO Reno11": {
+    "image": "original/OPPO/reno11.png",
+    "url": "https://lh3.googleusercontent.com/iKFRdtoC3l5YYWdW1cKgTQZb6vgsEabBLjIU7XP4MNjMWKSDSLnILZ926z0AoY9pjyRptLvGvpc9",
+    "family": [
+      "CPH2599",
+      "PJH110"
+    ]
+  },
+  "OPPO Reno12": {
+    "image": "original/OPPO/reno12.png",
+    "url": "https://lh3.googleusercontent.com/0A1KFsUw3pPZmPWsjs4S52uOkHdQJy0Qw7ZoFSoZ88GSy-OMeyP6O61boVHVEfZ04REZNnFJa_IM",
+    "family": [
+      "CPH2625",
+      "PJV110"
+    ]
+  },
+  "OPPO Reno13": {
+    "image": "original/OPPO/reno13.png",
+    "url": "https://lh3.googleusercontent.com/OQI4ALWIIqZ_6qf9XSgBLBb5dwjBQNyljuTmhChR7dRbsBqFw02PnBHmqO0XlOoCO4i1bHAOcb-m8g",
+    "family": [
+      "CPH2689",
+      "PKR110"
     ]
   },
   "OPPO Reno3 5G": {
@@ -226,13 +364,6 @@
       "PGAM10"
     ]
   },
-  "OPPO Reno 9A": {
-    "image": "original/OPPO/reno9a.png",
-    "url": "https://lh3.googleusercontent.com/WFNRdJckjAY2V7GzwDG_4DF6L5TeySV1mY62_30L68kOQKEbl7bfEPF8upS_Y9KYDnQUH7LzKxCS",
-    "family": [
-      "CPH2523"
-    ]
-  },
   "OPPO Reno9 Pro 5G": {
     "image": "original/OPPO/reno9pro.png",
     "url": "https://lh3.googleusercontent.com/_I6QWqtSl10jJz2KHntg6ADDdEpWjxDdjY7MKmuWJK667jHFp8Ojl5gXgyTszcfDdc2QMcDobKI-",
@@ -240,51 +371,11 @@
       "PGX110"
     ]
   },
-  "OPPO Reno 10": {
-    "image": "original/OPPO/reno10.png",
-    "url": "https://lh3.googleusercontent.com/gG45X5h8lE2XkF6sdczg2z39lWqp9z6tuXNqE3FemcWyPcgWGgxOboZGKu-uH4iFW4SO8eg6ckns=w100",
+  "OPPO RX17 Neo": {
+    "image": "original/OPPO/rx17neo.png",
+    "url": "https://lh3.googleusercontent.com/FuzMNoLYa5f-XL_X4iuTgHahE4rwu-OjFMjqDbfYTokkOkvG49q52xTVQVE4TwK24iWWv8lypQUy",
     "family": [
-      "CPH2531",
-      "PHW110"
-    ]
-  },
-  "OPPO Reno10 Pro+ 5G": {
-    "image": "original/OPPO/reno10proplus.png",
-    "url": "https://lh3.googleusercontent.com/50PIYlDwpbVyxxUZja70uqaEiBR4Oal99YeMy9qawwmYJRf4f8ciTHnXwstvVPARI55ctZkpPFrV",
-    "family": [
-      "CPH2521",
-      "PHU110"
-    ]
-  },
-  "OPPO Reno 10x Zoom": {
-    "image": "original/OPPO/reno10x.png",
-    "url": "https://lh3.googleusercontent.com/God3GkBJ5vFbKoI7GzlzEVNc-xTUU8m8HGrA_P2C7xdC-XZqUufz0AB60Saz5ZqTdUrT9uxhzfw4KA",
-    "family": [
-      "CPH1919"
-    ]
-  },
-  "OPPO Reno11": {
-    "image": "original/OPPO/reno11.png",
-    "url": "https://lh3.googleusercontent.com/iKFRdtoC3l5YYWdW1cKgTQZb6vgsEabBLjIU7XP4MNjMWKSDSLnILZ926z0AoY9pjyRptLvGvpc9",
-    "family": [
-      "CPH2599",
-      "PJH110"
-    ]
-  },
-  "OPPO Reno12": {
-    "image": "original/OPPO/reno12.png",
-    "url": "https://lh3.googleusercontent.com/0A1KFsUw3pPZmPWsjs4S52uOkHdQJy0Qw7ZoFSoZ88GSy-OMeyP6O61boVHVEfZ04REZNnFJa_IM",
-    "family": [
-      "CPH2625",
-      "PJV110"
-    ]
-  },
-  "OPPO Reno13": {
-    "image": "original/OPPO/reno13.png",
-    "url": "https://lh3.googleusercontent.com/OQI4ALWIIqZ_6qf9XSgBLBb5dwjBQNyljuTmhChR7dRbsBqFw02PnBHmqO0XlOoCO4i1bHAOcb-m8g",
-    "family": [
-      "CPH2689",
-      "PKR110"
+      "CPH1893"
     ]
   }
 }
