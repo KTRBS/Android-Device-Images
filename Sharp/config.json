@@ -178,6 +178,16 @@
     "variant_label": "Docomo",
     "variant_family": [
       "SH-51B"
+    ],
+    "variants": [
+      {
+        "label": "SoftBank",
+        "image": "original/Sharp/r6-softbank.png",
+        "url": "https://lh3.googleusercontent.com/GdyFrQBQXOa2Yy85qMBeuxgjVIaw0_WXHuea0JI2c0DrPOsaVlniJB3a9bBOPNKflgnJqO3L-iC3uA",
+        "family": [
+          "A101SH"
+        ]
+      }
     ]
   },
   "AQUOS R7": {
@@ -667,6 +677,27 @@
     "url": "https://lh3.googleusercontent.com/gMJVJkUKMhvh-RjByQMwlh8Tt1yjQ4pEeQG3nksWaOmYZdxfUispImktbX1CD9uOnhyDXxD3sj8",
     "family": [
       "DM-01J"
+    ]
+  },
+  "Leitz Phone 1": {
+    "image": "original/Sharp/leitz1.png",
+    "url": "https://lh3.googleusercontent.com/r4Y16Iu6AoSdscylGG1A5yopoB3pzkRjrdoKpalPzF4uw1n0SaFpJrcPPPWItxaeDLa3q9yqZJhg",
+    "family": [
+      "LP-01"
+    ]
+  },
+  "Leitz Phone 2": {
+    "image": "original/Sharp/leitz2.png",
+    "url": "https://lh3.googleusercontent.com/HvIIwNv0-U9DDUvfLcsDXr05rdKV48TI7qByGKHKH5-yXrEyPGy4p-zTzw7IyNYfAtyCvAH6z-aN",
+    "family": [
+      "LP-02"
+    ]
+  },
+  "Leitz Phone 3": {
+    "image": "original/Sharp/leitz3.png",
+    "url": "https://lh3.googleusercontent.com/u8xVeaiBENWrHCadpxqVgW5eo5_Z-5UJlOuJgLytd6sWK2YslAiEjFmlrYcjbpBaJ8XVUDUbc-vS9A",
+    "family": [
+      "LP-03"
     ]
   },
   "シンプルスマホ3": {
