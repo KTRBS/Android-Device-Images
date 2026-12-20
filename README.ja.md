@@ -247,7 +247,7 @@ Hand
 </details>
 
 <details>
-<summary>Sharp (59)</summary>
+<summary>Sharp (62)</summary>
 
 Android One 507SH  
 AQUOS Crystal 2  
