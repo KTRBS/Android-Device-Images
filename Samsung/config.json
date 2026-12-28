@@ -241,5 +241,13 @@
       "SM-G525F",
       "SM-G525N"
     ]
+  },
+  "Galaxy A15": {
+    "image": "original/Samsung/a15.png",
+    "url": "https://lh3.googleusercontent.com/tqb82jHIfETNtoiT5ZQAmC6XGZMQhq2HoOKUTEdkBTTCfQ5GE3iGEE6S32BX1SqkrhA-OpoXscQ=s96",
+    "family": [
+      "SM-A155F",
+      "SM-A156B"
+    ]
   }
 }

@@ -37,12 +37,13 @@ arrows We2 A402FC
 </details>
 
 <details>
-<summary>Galaxy (21)</summary>
+<summary>Galaxy (22)</summary>
 
 A03  
 A5 (2017)  
 A07  
 A10  
+A15  
 A70  
 J3 (2017)  
 Note 8  
@@ -247,6 +248,13 @@ Hand
 </details>
 
 <details>
+<summary>realme (1)</summary>
+
+C25s  
+
+</details>
+
+<details>
 <summary>Sharp (62)</summary>
 
 Android One 507SH  
@@ -336,16 +344,19 @@ X300 Pro
 </details>
 
 <details>
-<summary>Xiaomi (11)</summary>
+<summary>Xiaomi (14)</summary>
 
 Mi A1  
 Mi MIX 2S  
+11T Pro  
 17T Pro  
 Pad 5  
+POCO F7  
 Redmi 3S  
 Redmi A3x  
 Redmi Note 10 Pro  
 Redmi Note 11 Pro 5G  
+Redmi Note 13  
 Redmi Note 14 5G  
 Redmi Note 14 Pro+ 5G  
 Redmi Pad Pro  
@@ -353,7 +364,7 @@ Redmi Pad Pro
 </details>
 
 <details>
-<summary>Xperia (12)</summary>
+<summary>Xperia (13)</summary>
 
 1 V  
 1 VI  
@@ -367,6 +378,7 @@ XZ Premium
 XZ1  
 XZs  
 Z5  
+Z3 Compact  
 
 </details>
 

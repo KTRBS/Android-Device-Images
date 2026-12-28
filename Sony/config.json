@@ -113,5 +113,14 @@
       "SO-01H",
       "SOV32"
     ]
+  },
+  "Xperia Z3 Compact": {
+    "image": "original/Sony/z3compact.png",
+    "url": "https://lh3.googleusercontent.com/7vjldrFJDGeKuaJPZq4FzZKY3ZwI9RdlIFlSwIZk8TociRq6Rg6yrlZWWW_HBOSqLc788dw0c9k=w100",
+    "family": [
+      "D5803",
+      "D5833",
+      "SO-02G"
+    ]
   }
 }

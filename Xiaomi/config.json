@@ -89,5 +89,27 @@
     "aliases": [
       "Mi Pad 5"
     ]
+  },
+  "Redmi Note 13": {
+    "image": "original/Xiaomi/redmi-note13.png",
+    "url": "https://lh3.googleusercontent.com/FsL_sD06CeFaKX4ztPGVHVEdS2cL3fcC5mrz7oB7-WW8v4mbsMikquQMoeOjHrxSH8lkfxA0mQ=w100",
+    "family": [
+      "23129RAA4G",
+      "2312DRAABG"
+    ]
+  },
+  "POCO F7": {
+    "image": "original/Xiaomi/poco-f7.png",
+    "url": "https://lh3.googleusercontent.com/FsL_sD06CeFaKX4ztPGVHVEdS2cL3fcC5mrz7oB7-WW8v4mbsMikquQMoeOjHrxSH8lkfxA0mQ=s72",
+    "family": [
+      "25053PC47G"
+    ]
+  },
+  "Xiaomi 11T Pro": {
+    "image": "original/Xiaomi/11tpro.png",
+    "url": "https://lh3.googleusercontent.com/FsL_sD06CeFaKX4ztPGVHVEdS2cL3fcC5mrz7oB7-WW8v4mbsMikquQMoeOjHrxSH8lkfxA0mQ=s72",
+    "family": [
+      "2107113SG"
+    ]
   }
 }
